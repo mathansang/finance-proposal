@@ -2,7 +2,7 @@
   "survey_date": "2026-11-30",
   "period_start": "2026-10-30",
   "period_end": "2026-11-30",
-  "last_refresh": "2026-11-30 07:36:50",
+  "last_refresh": "2026-11-30 10:00:32",
   "message": "갱신 완료 (2026-10-30 ~ 2026-11-30)",
   "rows": [
     {
@@ -377,8 +377,8 @@
       "announce_date": "-",
       "deadline": "-",
       "budget": "-",
-      "note": "공식 게시판 자동전수 제한. 조회기간 2026-10-30~2026-11-30 (이전 hit 공고일이 기간 외)",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000",
+      "note": "공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30",
+      "link": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
       "source": "board",
       "hit": false,
       "bid_no": "R26BK01798197",
@@ -631,7 +631,7 @@
       "announce_date": "2026-11-19",
       "deadline": "2026-11-25",
       "budget": "-",
-      "note": "조회기간 내 공개목록 총 5건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
+      "note": "조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000",
       "source": "modoobid",
       "org_key": "한국주택금융공사",
@@ -702,6 +702,22 @@
       "hit": false,
       "list_link": "https://www.ktcu.or.kr/IN/IPW-INE-100201",
       "official_link": "https://www.ktcu.or.kr/IN/IPW-INE-100201"
+    },
+    {
+      "no": "46",
+      "company": "은행연합회",
+      "public_list": "Y",
+      "title": "공고 없음 (총 3건)",
+      "announce_date": "-",
+      "deadline": "-",
+      "budget": "-",
+      "note": "조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(은행연합회)",
+      "link": "https://www.kfb.or.kr/news/info_notice.php",
+      "source": "board",
+      "org_key": "전국은행연합회",
+      "hit": false,
+      "list_link": "https://www.kfb.or.kr/news/info_notice.php",
+      "official_link": "https://www.kfb.or.kr/news/info_notice.php"
     }
   ],
   "archives": [
@@ -735,6 +751,7 @@
     "가격평가",
     "산금채",
     "자기자본비율",
+    "자본규제",
     "신용리스크",
     "신용평가",
     "IRB",
@@ -745,6 +762,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-11-30 07:36:50 KST",
-  "page_version": "b7e2a42-20261130073650"
+  "page_updated_at": "2026-11-30 10:00:32 KST",
+  "page_version": "095536c-20261130100032"
 }

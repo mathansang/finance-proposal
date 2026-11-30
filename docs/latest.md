@@ -2,7 +2,7 @@
 
 **조사 기준일:** 2026-11-30  
 **조회기간:** 2026-10-30 ~ 2026-11-30  
-**자동갱신:** 2026-11-30 07:36:50  
+**자동갱신:** 2026-11-30 10:00:32  
 
 > 본 문서는 공개목록 자동수집(모두입찰·기관 공개목록) 결과입니다. 예산·마감·RFP·참가요건은 원문 확인 전 **확인 불가**로 표시합니다.
 
@@ -13,10 +13,10 @@
 | 항목 | 내용 |
 |---|---|
 | 조사 기준일 | 2026-11-30 |
-| 조사 대상 기관 수 | 45 |
+| 조사 대상 기관 수 | 46 |
 | 검색 방식 | 모두입찰(modoobid) 공개목록 + 기존 홈페이지 게시판 집계 유지 |
 | 목표분야 hit 공고 수 | **5** |
-| 목표분야 미해당(공고 없음 표기) | 28 |
+| 목표분야 미해당(공고 없음 표기) | 29 |
 | 목표분야 | 시장·신용리스크, ALM, K-ICS, IFRS, 파생·공정가치 등 |
 
 ### 핵심 결론
@@ -73,7 +73,7 @@
 | 22 | 신한라이프 | [https://www.shinhanlife.co.kr/hp/cdhi0510.do](https://www.shinhanlife.co.kr/hp/cdhi0510.do) |
 | 23 | KB라이프 | [https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do](https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do) |
 | 24 | iM라이프 | [https://www.imlifeins.co.kr](https://www.imlifeins.co.kr) |
-| 25 | IBK연금보험 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000) |
+| 25 | IBK연금보험 | [https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006](https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006) |
 | 26 | 삼성화재 | [https://www.samsungfire.com/vh/page/VH.HPIF0100.do](https://www.samsungfire.com/vh/page/VH.HPIF0100.do) |
 | 27 | DB손해보험 | [https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp](https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp) |
 | 28 | 현대해상 | [https://www.hi.co.kr/serviceAction.do?menuId=200000](https://www.hi.co.kr/serviceAction.do?menuId=200000) |
@@ -94,6 +94,7 @@
 | 43 | 기술보증기금 | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030) |
 | 44 | 한국해양진흥공사 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
 | 45 | 한국교직원공제회 | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
+| 46 | 은행연합회 | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
 
 ### 기관별 조회 결과 상세
 
@@ -123,7 +124,7 @@
 | 22 | 신한라이프 | 공시실 입찰공시 (이메일 RFP 병행) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.shinhanlife.co.kr/hp/cdhi0510.do](https://www.shinhanlife.co.kr/hp/cdhi0510.do) |
 | 23 | KB라이프 | — | - | 확인 불가 |  | [https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do](https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do) |
 | 24 | iM라이프 | — | - | 확인 불가 |  | [https://www.imlifeins.co.kr](https://www.imlifeins.co.kr) |
-| 25 | IBK연금보험 | 공고 없음 (총 확인필요) | - | 확인 불가 | 공식 게시판 자동전수 제한. 조회기간 2026-10-30~2026-11-30 (이전 hit 공고일이 기간 외) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000) |
+| 25 | IBK연금보험 | 공고 없음 (총 확인필요) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006](https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006) |
 | 26 | 삼성화재 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.samsungfire.com/vh/page/VH.HPIF0100.do](https://www.samsungfire.com/vh/page/VH.HPIF0100.do) |
 | 27 | DB손해보험 | 공고 없음 (총 2건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp](https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp) |
 | 28 | 현대해상 | — | - | 확인 불가 |  | [https://www.hi.co.kr/serviceAction.do?menuId=200000](https://www.hi.co.kr/serviceAction.do?menuId=200000) |
@@ -139,11 +140,12 @@
 | 38 | 한국예탁결제원 | 공고 없음 (총 5건) | - | 확인 불가 | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice](https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice) |
 | 39 | 예금보험공사 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do](https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do) |
 | 40 | 한국자산관리공사 | 공고 없음 (총 7건) | - | 확인 불가 | 조회기간 내 공개목록 전수 7건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480](https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480) |
-| 41 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-25 | 조회기간 내 공개목록 총 5건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
+| 41 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-25 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
 | 42 | 신용보증기금 | 공고 없음 (총 10건) | - | 확인 불가 | 조회기간 내 공개목록 전수 10건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030) |
 | 43 | 기술보증기금 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030) |
 | 44 | 한국해양진흥공사 | 신규 신용평가시스템 구축 용역 | 2026-11-04 | 2026-11-15 | 조회기간 내 공개목록 총 2건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(해양진흥) · 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
 | 45 | 한국교직원공제회 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
+| 46 | 은행연합회 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(은행연합회) | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
 
 ---
 
@@ -167,4 +169,4 @@
 4. 로그인·회원 전용 게시판만 있는 기관은 자동전수하지 못했으며, 링크가 기관 홈페이지 수준이면 입찰목록 URL을 아직 확보하지 못한 것입니다.
 5. 신용리스크(PD/LGD/IRB·신용평가 등)도 목표분야 키워드에 포함합니다.
 
-**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 45곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.
+**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 46곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.

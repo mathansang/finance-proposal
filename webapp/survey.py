@@ -209,6 +209,11 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "org_key": "한국교직원공제회",
         "prefer_g2b": True,
     },
+    "은행연합회": {
+        "url": "https://www.kfb.or.kr/news/info_notice.php",
+        "fetcher": "kfb",
+        "org_key": "전국은행연합회",
+    },
 }
 
 BID_NO_RE = re.compile(r"(R\d{2}[A-Z]{2}\d{5,})(?:-(\d{3}))?")
@@ -299,7 +304,7 @@ def upgrade_target_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[st
 TARGET_KEYWORDS = [
     "시장리스크", "FRTB", "ALM", "K-ICS", "KICS", "IFRS", "RMS", "리스크관리",
     "헤지회계", "위험회피", "FVO", "파생", "공정가치", "가격평가",
-    "산금채", "자기자본비율",
+    "산금채", "자기자본비율", "자본규제",
     "신용리스크", "신용평가", "IRB", "PD", "LGD", "EAD",
     "부도율", "여신포트폴리오", "스트레스테스트", "스트레스 테스트",
 ]
@@ -308,7 +313,7 @@ TARGET_KEYWORDS = [
 TARGET_KEYWORDS_DISPLAY = [
     "시장리스크", "FRTB", "ALM", "K-ICS", "IFRS", "RMS", "리스크관리",
     "헤지회계", "위험회피", "FVO", "파생", "공정가치", "가격평가",
-    "산금채", "자기자본비율",
+    "산금채", "자기자본비율", "자본규제",
     "신용리스크", "신용평가", "IRB", "PD", "LGD", "EAD",
     "부도율", "여신포트폴리오", "스트레스테스트",
 ]
@@ -509,6 +514,54 @@ def fetch_kobc_notices() -> list[dict[str, Any]]:
         items.append({
             "title": title[:200],
             "posted": m_date.group(1),
+            "link": detail,
+            "source": "official",
+        })
+    return items
+
+
+def fetch_kfb_notices() -> list[dict[str, Any]]:
+    """은행연합회(전국은행연합회) 공지·입찰 게시판."""
+    list_url = "https://www.kfb.or.kr/news/info_notice.php"
+    try:
+        resp = requests.get(list_url, headers=HEADERS, timeout=25)
+        resp.raise_for_status()
+    except requests.RequestException as e:
+        return [{"error": str(e), "title": "", "posted": None}]
+
+    soup = BeautifulSoup(resp.text, "lxml")
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for tr in soup.find_all("tr"):
+        a = tr.find("a", href=True)
+        if not a:
+            continue
+        text = " ".join(tr.get_text(" ", strip=True).split())
+        m_date = re.search(r"(20\d{2})[./-](\d{1,2})[./-](\d{1,2})", text)
+        if not m_date:
+            continue
+        posted = (
+            f"{m_date.group(1)}-"
+            f"{int(m_date.group(2)):02d}-"
+            f"{int(m_date.group(3)):02d}"
+        )
+        title = " ".join((a.get_text() or "").split()).strip()
+        title = re.sub(r"^\[(?:재)?입찰공고\]\s*", "", title).strip()
+        if len(title) < 4:
+            continue
+        href = str(a.get("href") or "")
+        m_idx = re.search(r"readRun\((\d+)\)", href, re.I)
+        if m_idx:
+            detail = f"https://www.kfb.or.kr/news/info_notice_view.php?idx={m_idx.group(1)}"
+        else:
+            detail = list_url
+        key = f"{title}|{posted}"
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({
+            "title": title[:200],
+            "posted": posted,
             "link": detail,
             "source": "official",
         })
@@ -875,6 +928,9 @@ def refresh_survey() -> dict[str, Any]:
         elif fetcher == "kobc":
             official_notices = filter_period(fetch_kobc_notices(), start, end)
             channels.append("공식(해양진흥)")
+        elif fetcher == "kfb":
+            official_notices = filter_period(fetch_kfb_notices(), start, end)
+            channels.append("공식(은행연합회)")
         elif base.get("source") == "board" and not is_aggregator_url(base_link):
             channels.append("공식게시판")
 

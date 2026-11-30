@@ -107,7 +107,10 @@ def publish_docs(
     detail = "git push 실패"
     for attempt in range(2):
         _run(["git", "pull", "--rebase", "--autostash", "origin", "HEAD"], root)
-        pushed = _run(["git", "push", "origin", "HEAD"], root)
+        branch = (_run(["git", "rev-parse", "--abbrev-ref", "HEAD"], root).stdout or "").strip()
+        if not branch or branch == "HEAD":
+            branch = "main"
+        pushed = _run(["git", "push", "origin", f"HEAD:refs/heads/{branch}"], root)
         if pushed.returncode == 0:
             return {
                 "ok": True,

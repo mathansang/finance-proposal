@@ -30,7 +30,7 @@
 | 22 | 신한라이프 | Y | 공시실 입찰공시 (이메일 RFP 병행) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | https://www.shinhanlife.co.kr/hp/cdhi0510.do |
 | 23 | KB라이프 | N |  | - | - | - |  | https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do |
 | 24 | iM라이프 | N |  | - | - | - |  | https://www.imlifeins.co.kr |
-| 25 | IBK연금보험 | Y | 공고 없음 (총 확인필요) | - | - | - | 공식 게시판 자동전수 제한. 조회기간 2026-10-30~2026-11-30 (이전 hit 공고일이 기간 외) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000 |
+| 25 | IBK연금보험 | Y | 공고 없음 (총 확인필요) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006 |
 | 26 | 삼성화재 | Y | 공고 없음 (총 0건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | https://www.samsungfire.com/vh/page/VH.HPIF0100.do |
 | 27 | DB손해보험 | Y | 공고 없음 (총 2건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp |
 | 28 | 현대해상 | N |  | - | - | - |  | https://www.hi.co.kr/serviceAction.do?menuId=200000 |
@@ -46,8 +46,9 @@
 | 38 | 한국예탁결제원 | Y | 공고 없음 (총 5건) | - | - | - | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice |
 | 39 | 예금보험공사 | Y | 공고 없음 (총 2건) | - | - | - | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do |
 | 40 | 한국자산관리공사 | Y | 공고 없음 (총 7건) | - | - | - | 조회기간 내 공개목록 전수 7건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480 |
-| 41 | 한국주택금융공사 | Y | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-25 | - | 조회기간 내 공개목록 총 5건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000 |
+| 41 | 한국주택금융공사 | Y | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-25 | - | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000 |
 | 42 | 신용보증기금 | Y | 공고 없음 (총 10건) | - | - | - | 조회기간 내 공개목록 전수 10건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030 |
 | 43 | 기술보증기금 | Y | 공고 없음 (총 3건) | - | - | - | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030 |
 | 44 | 한국해양진흥공사 | Y | 신규 신용평가시스템 구축 용역 | 2026-11-04 | 2026-11-15 | - | 조회기간 내 공개목록 총 2건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(해양진흥) · 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000 |
 | 45 | 한국교직원공제회 | Y | 공고 없음 (총 4건) | - | - | - | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | https://www.ktcu.or.kr/IN/IPW-INE-100201 |
+| 46 | 은행연합회 | Y | 공고 없음 (총 3건) | - | - | - | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(은행연합회) | https://www.kfb.or.kr/news/info_notice.php |
