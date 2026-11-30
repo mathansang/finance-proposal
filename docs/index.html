@@ -47,6 +47,11 @@
       word-break: keep-all;
     }
     .meta { color: var(--muted); font-size: 0.95rem; margin: 0; word-break: keep-all; }
+    .meta-period {
+      margin-left: 0.35rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
     .asof {
       flex-shrink: 0;
       text-align: right;
@@ -54,15 +59,27 @@
       border: 1px solid var(--line);
       border-left: 3px solid var(--accent);
       padding: 0.65rem 0.9rem;
-      min-width: 11.5rem;
+      min-width: 14rem;
+    }
+    .asof-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.15rem;
     }
     .asof-label {
-      display: block;
       color: var(--muted);
       font-size: 0.75rem;
       font-weight: 600;
       letter-spacing: 0.04em;
-      margin-bottom: 0.15rem;
+    }
+    .asof-schedule {
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
     }
     .asof-value {
       display: block;
@@ -70,6 +87,15 @@
       font-weight: 700;
       font-variant-numeric: tabular-nums;
       letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    th.col-no {
+      width: 12rem;
+    }
+    td.col-no {
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      font-weight: 500;
       white-space: nowrap;
     }
     section {
@@ -237,11 +263,13 @@
         min-width: 0;
         padding: 0.7rem 0.85rem;
       }
+      .asof-top { justify-content: space-between; }
       .asof-value {
         white-space: normal;
         font-size: 0.98rem;
         line-height: 1.35;
       }
+      td.col-no { white-space: normal; }
       section {
         padding: 1rem 0.9rem;
         margin-bottom: 0.9rem;
@@ -327,13 +355,19 @@
       <header class="page-head">
         <div class="page-head-text">
           <h1>금융권 신규프로젝트 공고현황</h1>
-          <p class="meta">조회기간 {{ payload.period_start || "-" }} ~ {{ payload.period_end || "-" }}</p>
+          <p class="meta">
+            조회기간 {{ payload.period_start || "-" }} ~ {{ payload.period_end || "-" }}
+            <span class="meta-period">( 1개월간 )</span>
+          </p>
         </div>
         <div
           class="asof"
           :title="'조사 기준일 ' + (payload.survey_date || '-') + ' · 자동갱신 ' + (payload.last_refresh || '-')"
         >
-          <span class="asof-label">기준일</span>
+          <div class="asof-top">
+            <span class="asof-label">기준일</span>
+            <span class="asof-schedule">매일 01:00 업데이트</span>
+          </div>
           <strong class="asof-value">{{ asof }}</strong>
         </div>
       </header>
@@ -420,15 +454,13 @@
           <table class="responsive">
             <thead>
               <tr>
-                <th>번호</th>
-                <th>기관</th>
+                <th class="col-no">번호</th>
                 <th>조사 링크</th>
               </tr>
             </thead>
             <tbody>
               <tr v-for="(row, i) in institutions" :key="'inst-' + i">
-                <td data-label="번호">{{ i + 1 }}</td>
-                <td data-label="기관">{{ row.company }}</td>
+                <td class="col-no" data-label="번호">{{ i + 1 }}. {{ row.company }}</td>
                 <td class="url" data-label="조사 링크">
                   <a
                     v-if="institutionLink(row)"
