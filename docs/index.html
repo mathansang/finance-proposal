@@ -52,6 +52,14 @@
       color: var(--muted);
       font-size: 0.88rem;
     }
+    .meta-history {
+      margin-left: 0.55rem;
+      color: var(--accent);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .meta-history:hover { text-decoration: underline; }
     .asof {
       flex-shrink: 0;
       text-align: right;
@@ -384,6 +392,7 @@
           <p class="meta">
             조회기간 {{ payload.period_start || "-" }} ~ {{ payload.period_end || "-" }}
             <span class="meta-period">( 1개월간 )</span>
+            <a class="meta-history" href="history.html">이전</a>
           </p>
         </div>
         <div

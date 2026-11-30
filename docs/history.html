@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>목표분야 과거 공고 (5년)</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <style>
+    :root {
+      --bg: #f7f5f1;
+      --ink: #1a1a1a;
+      --muted: #5c5c5c;
+      --line: #d8d2c8;
+      --accent: #0b5fff;
+      --card: #ffffff;
+      --pad-x: 1.25rem;
+      --safe-b: env(safe-area-inset-bottom, 0px);
+      --safe-t: env(safe-area-inset-top, 0px);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: linear-gradient(180deg, #efebe3 0%, var(--bg) 40%);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: calc(2.5rem + var(--safe-t)) var(--pad-x) calc(4rem + var(--safe-b));
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 0.85rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .back:hover { text-decoration: underline; }
+    h1 {
+      font-size: clamp(1.35rem, 4.5vw, 2.1rem);
+      margin: 0 0 0.35rem;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+    }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.1rem; word-break: keep-all; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.1rem;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.1rem;
+      word-break: keep-all;
+    }
+    .section-count strong {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-right: 0.3rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .section-count span { color: var(--muted); font-size: 0.85rem; }
+    .kw-hint {
+      margin: 0 0 0.65rem;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    .kw-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .kw-chip {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #f7f4ee;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 0.28rem 0.7rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      line-height: 1.3;
+    }
+    .kw-chip:hover { border-color: #b9b0a2; }
+    .kw-chip.is-on {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .kw-actions {
+      margin-top: 0.65rem;
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+    .kw-actions button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+    }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      padding: 0.55rem 0.4rem;
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    a {
+      color: var(--accent);
+      text-underline-offset: 2px;
+    }
+    .kw-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+    .kw-tag {
+      display: inline-block;
+      padding: 0.08rem 0.4rem;
+      border-radius: 999px;
+      background: #efe9e0;
+      color: #5c5348;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .empty {
+      color: var(--muted);
+      padding: 0.8rem 0.2rem;
+    }
+    .status {
+      color: var(--muted);
+      padding: 2rem var(--pad-x);
+    }
+    .status.error { color: #b42318; }
+    @media (max-width: 720px) {
+      :root { --pad-x: 0.9rem; }
+      main {
+        padding: calc(1.25rem + var(--safe-t)) var(--pad-x) calc(2.5rem + var(--safe-b));
+      }
+      section { padding: 1rem 0.9rem; }
+      .table-wrap { overflow: visible; }
+      table.responsive,
+      table.responsive thead,
+      table.responsive tbody,
+      table.responsive th,
+      table.responsive td,
+      table.responsive tr {
+        display: block;
+        width: 100%;
+      }
+      table.responsive thead { display: none; }
+      table.responsive tr {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 0.75rem 0.85rem;
+        margin-bottom: 0.7rem;
+        background: #fff;
+      }
+      table.responsive tr:last-child { margin-bottom: 0; }
+      table.responsive td {
+        border: 0;
+        padding: 0.28rem 0;
+        display: grid;
+        grid-template-columns: 4.2rem minmax(0, 1fr);
+        gap: 0.45rem;
+        align-items: start;
+      }
+      table.responsive td::before {
+        content: attr(data-label);
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1.45;
+        padding-top: 0.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <main v-if="payload">
+      <a class="back" href="index.html">← 최신 공고현황</a>
+      <h1>목표분야 과거 공고</h1>
+      <p class="meta">
+        최근 {{ payload.window_years || 5 }}년
+        ({{ payload.cutoff_date || "-" }} ~ )
+        · 누적 {{ payload.count || 0 }}건
+        · 갱신 {{ payload.updated_at || "-" }}
+      </p>
+
+      <section>
+        <div class="section-head">
+          <h2>키워드 필터</h2>
+          <div class="section-count">
+            <strong>{{ filtered.length }}</strong>
+            <span>건 표시</span>
+          </div>
+        </div>
+        <p class="kw-hint">키워드를 눌러 필터합니다. 여러 개 선택 시 하나라도 맞으면 표시됩니다.</p>
+        <div class="kw-filters">
+          <button
+            v-for="kw in keywords"
+            :key="kw"
+            type="button"
+            class="kw-chip"
+            :class="{ 'is-on': selected.includes(kw) }"
+            @click="toggle(kw)"
+          >{{ kw }}</button>
+        </div>
+        <div class="kw-actions">
+          <button type="button" @click="clearSelected" v-if="selected.length">선택 해제</button>
+          <button type="button" @click="selectAll" v-if="selected.length !== keywords.length">전체 선택</button>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>공고 목록</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="responsive">
+            <thead>
+              <tr>
+                <th>기관</th>
+                <th>사업명</th>
+                <th>공고일</th>
+                <th>마감일</th>
+                <th>키워드</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-if="!filtered.length">
+                <td class="empty" colspan="5">조건에 맞는 공고가 없습니다.</td>
+              </tr>
+              <tr v-for="(row, i) in filtered" :key="row.id || (row.company + '-' + i)">
+                <td data-label="기관">{{ row.company }}</td>
+                <td data-label="사업명">
+                  <a
+                    v-if="row.link"
+                    :href="row.link"
+                    target="_blank"
+                    rel="noopener"
+                  >{{ row.title }}</a>
+                  <template v-else>{{ row.title }}</template>
+                </td>
+                <td data-label="공고일">{{ row.announce_date || "-" }}</td>
+                <td data-label="마감일">{{ displayDeadline(row.deadline) }}</td>
+                <td data-label="키워드">
+                  <div class="kw-tags" v-if="(row.keywords || []).length">
+                    <span class="kw-tag" v-for="k in row.keywords" :key="k">{{ k }}</span>
+                  </div>
+                  <template v-else>—</template>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <main v-else-if="error" class="status error">{{ error }}</main>
+    <main v-else class="status">불러오는 중…</main>
+  </div>
+
+  <script>
+    const { createApp, computed, onMounted, ref } = Vue;
+
+    function announceSortKey(value) {
+      const text = String(value || "");
+      const m = text.match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})/);
+      if (!m) return 0;
+      return Number(m[1]) * 10000 + Number(m[2]) * 100 + Number(m[3]);
+    }
+
+    createApp({
+      setup() {
+        const payload = ref(null);
+        const error = ref(null);
+        const selected = ref([]);
+
+        const keywords = computed(() => payload.value?.target_keywords || []);
+        const filtered = computed(() => {
+          const items = (payload.value?.items || []).slice();
+          items.sort((a, b) => announceSortKey(b.announce_date) - announceSortKey(a.announce_date));
+          if (!selected.value.length) return items;
+          const set = new Set(selected.value);
+          return items.filter((row) => (row.keywords || []).some((k) => set.has(k)));
+        });
+
+        function toggle(kw) {
+          const i = selected.value.indexOf(kw);
+          if (i >= 0) selected.value = selected.value.filter((x) => x !== kw);
+          else selected.value = selected.value.concat(kw);
+        }
+        function clearSelected() { selected.value = []; }
+        function selectAll() { selected.value = keywords.value.slice(); }
+
+        function displayDeadline(value) {
+          let text = String(value || "").trim();
+          text = text.replace(/^개찰\s*/, "").replace(/\s*\(마감\)\s*$/, "").trim();
+          const m = text.match(/(20\d{2})[-./](\d{1,2})[-./](\d{1,2})/);
+          if (m) {
+            return m[1] + "-" + String(m[2]).padStart(2, "0") + "-" + String(m[3]).padStart(2, "0");
+          }
+          if (!text || text === "-") return "확인 불가";
+          return text;
+        }
+
+        onMounted(async () => {
+          try {
+            const res = await fetch("history-data.json", { cache: "no-store" });
+            if (!res.ok) throw new Error("history-data.json 로드 실패 (" + res.status + ")");
+            payload.value = await res.json();
+          } catch (e) {
+            error.value = e.message || String(e);
+          }
+        });
+
+        return {
+          payload,
+          error,
+          selected,
+          keywords,
+          filtered,
+          toggle,
+          clearSelected,
+          selectAll,
+          displayDeadline,
+        };
+      },
+    }).mount("#app");
+  </script>
+</body>
+</html>

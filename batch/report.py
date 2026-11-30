@@ -18,6 +18,7 @@ BATCH_DIR = Path(__file__).resolve().parent
 DOCS_DIR = PROPOSAL_ROOT / "docs"
 ARCHIVE_DIR = DOCS_DIR / "archive"
 TEMPLATE_INDEX = BATCH_DIR / "templates" / "index.html"
+TEMPLATE_HISTORY = BATCH_DIR / "templates" / "history.html"
 TEMPLATE_SHINHAN_REDIRECT = BATCH_DIR / "templates" / "redirect-shinhan.html"
 
 
@@ -302,6 +303,8 @@ def build_pages_payload(data: dict[str, Any], archive_names: list[str]) -> dict[
 
 def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, Path]:
     """MD + data.json 기록, Vue 템플릿을 docs/index.html 로 복사."""
+    from batch.history import build_history_payload, merge_history_hits
+
     root = docs_dir or DOCS_DIR
     archive = root / "archive"
     archive.mkdir(parents=True, exist_ok=True)
@@ -327,6 +330,10 @@ def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, 
     index_path = root / "index.html"
     shutil.copyfile(TEMPLATE_INDEX, index_path)
 
+    history_path = root / "history.html"
+    if TEMPLATE_HISTORY.is_file():
+        shutil.copyfile(TEMPLATE_HISTORY, history_path)
+
     shinhan_redirect = root / "redirect-shinhan.html"
     if TEMPLATE_SHINHAN_REDIRECT.is_file():
         shutil.copyfile(TEMPLATE_SHINHAN_REDIRECT, shinhan_redirect)
@@ -335,6 +342,19 @@ def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, 
     payload = build_pages_payload(data, archive_names)
     data_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    # 목표분야 hit 누적 (5년) → history-data.json
+    survey_day = None
+    sd = str(data.get("survey_date") or "").strip()
+    if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", sd):
+        survey_day = date.fromisoformat(sd)
+    history_store = merge_history_hits(data.get("rows") or [], today=survey_day)
+    history_payload = build_history_payload(history_store)
+    history_data_path = root / "history-data.json"
+    history_data_path.write_text(
+        json.dumps(history_payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
@@ -359,5 +379,7 @@ def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, 
         "latest": latest_path,
         "index": index_path,
         "data": data_path,
+        "history": history_path,
+        "history_data": history_data_path,
         "archive_index": archive_index,
     }

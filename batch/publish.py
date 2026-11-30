@@ -53,8 +53,10 @@ def publish_docs(
     paths = [
         "docs",
         "batch/templates",
+        "batch/history.py",
         "results.md",
         "webapp/data/results.json",
+        "webapp/data/history_hits.json",
     ]
     add = _run(["git", "add", "--", *paths], root)
     if add.returncode != 0:
