@@ -1,0 +1,18 @@
+---
+description: proposal 수정 후 GitHub Pages 항상 재배포
+alwaysApply: true
+---
+
+# Pages 재배포
+
+`proposal` 코드·데이터·템플릿·문서를 **수정하면 작업 끝에 항상 재배포**한다.
+
+- 코드: 상위 **data_agents**
+- Pages: **finance-proposal**에 `proposal/` 내용을 예전처럼 루트 미러 (공고 URL 그대로)
+
+```powershell
+python -m batch --push
+python -m batch --skip-fetch --push
+```
+
+배치 없이 소스만 바뀌면 상위 저장소에서 commit/push 후 `python ../scripts/deploy_pages.py`.
