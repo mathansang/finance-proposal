@@ -463,15 +463,15 @@
           <table class="responsive">
             <thead>
               <tr>
-                <th class="col-no" aria-label="번호"></th>
                 <th>기관</th>
+                <th class="col-no" aria-label="번호"></th>
                 <th>링크</th>
               </tr>
             </thead>
             <tbody>
               <tr v-for="(row, i) in institutions" :key="'inst-' + i">
-                <td class="col-no" data-label="">{{ i + 1 }}</td>
                 <td data-label="기관">{{ row.company }}</td>
+                <td class="col-no" data-label="">{{ i + 1 }}</td>
                 <td class="url" data-label="링크">
                   <a
                     v-if="institutionLink(row)"
