@@ -89,25 +89,41 @@
       letter-spacing: -0.01em;
       white-space: nowrap;
     }
-    th.col-no, td.col-no {
-      width: 2.75rem;
-      text-align: right;
+    .inst-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .inst-list > li {
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .inst-list > li:last-child { border-bottom: 0; }
+    .inst-row {
+      display: grid;
+      grid-template-columns: 3.2rem minmax(0, 1fr);
+      gap: 0.85rem;
+      align-items: baseline;
+    }
+    .inst-row + .inst-row { margin-top: 0.28rem; }
+    .inst-no {
       font-variant-numeric: tabular-nums;
       color: var(--muted);
       font-weight: 600;
-      white-space: nowrap;
+      font-size: 0.92rem;
     }
-    table.responsive td[data-label=""]::before {
-      content: none;
+    .inst-name {
+      font-weight: 500;
+      word-break: keep-all;
     }
-    table.responsive td[data-label=""] {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    table.responsive td.col-no[data-label=""] {
-      text-align: left;
+    .inst-link-label {
       color: var(--muted);
       font-size: 0.85rem;
-      padding-bottom: 0.1rem;
+      font-weight: 600;
+    }
+    .inst-link a {
+      word-break: break-all;
+      font-size: 0.88rem;
     }
     section {
       background: var(--card);
@@ -280,7 +296,6 @@
         font-size: 0.98rem;
         line-height: 1.35;
       }
-      td.col-no { white-space: normal; }
       section {
         padding: 1rem 0.9rem;
         margin-bottom: 0.9rem;
@@ -461,35 +476,26 @@
             <span> 조사 기관</span>
           </div>
         </div>
-        <div class="table-wrap">
-          <table class="responsive">
-            <thead>
-              <tr>
-                <th>기관</th>
-                <th class="col-no" aria-label="번호"></th>
-                <th>링크</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr v-for="(row, i) in institutions" :key="'inst-' + i">
-                <td data-label="기관">{{ row.company }}</td>
-                <td class="col-no" data-label="">{{ i + 1 }}</td>
-                <td class="url" data-label="링크">
-                  <a
-                    v-if="institutionLink(row)"
-                    :href="institutionLink(row)"
-                    target="_blank"
-                    rel="noopener"
-                  >
-                    <span class="url-full">{{ institutionLink(row) }}</span>
-                    <span class="url-short">{{ siteHost(institutionLink(row)) || "바로가기" }}</span>
-                  </a>
-                  <template v-else>—</template>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <ul class="inst-list">
+          <li v-for="(row, i) in institutions" :key="'inst-' + i">
+            <div class="inst-row">
+              <span class="inst-no">{{ i + 1 }}</span>
+              <span class="inst-name">{{ row.company }}</span>
+            </div>
+            <div class="inst-row">
+              <span class="inst-link-label">링크</span>
+              <span class="inst-link">
+                <a
+                  v-if="institutionLink(row)"
+                  :href="institutionLink(row)"
+                  target="_blank"
+                  rel="noopener"
+                >{{ siteHost(institutionLink(row)) || institutionLink(row) }}</a>
+                <template v-else>—</template>
+              </span>
+            </div>
+          </li>
+        </ul>
       </section>
 
       <footer>
