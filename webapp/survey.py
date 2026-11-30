@@ -311,6 +311,7 @@ def upgrade_target_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[st
 # 페이지 '목표분야 판별'에 노출하는 기준 키워드와 동일하게 유지
 TARGET_KEYWORDS = [
     "시장리스크", "FRTB", "ALM", "K-ICS", "KICS", "IFRS", "RMS", "리스크관리",
+    "리스크맵", "Risk-Map", "Risk Map",
     "헤지회계", "위험회피", "FVO", "파생", "공정가치", "가격평가",
     "산금채", "자기자본비율", "자본규제",
     "신용리스크", "신용평가", "IRB", "PD", "LGD", "EAD",
@@ -388,15 +389,23 @@ def _parse_date(text: str) -> date | None:
         return None
 
 
+def _norm_kw_text(text: str) -> str:
+    """공백·중점 제거해 '리스크 관리' ↔ '리스크관리' 매칭."""
+    return re.sub(r"[\s·･∙•]+", "", str(text or ""))
+
+
 def _is_target(title: str) -> bool:
     t = title.upper()
+    tn = _norm_kw_text(t)
+    title_n = _norm_kw_text(title)
     for k in TARGET_KEYWORDS:
         ku = k.upper()
+        kn = _norm_kw_text(ku)
         # 짧은 영문 약어(PD/LGD 등)는 단어 경계로 매칭 (PDF 오탐 방지)
         if len(ku) <= 3 and ku.isascii() and ku.isalpha():
             if re.search(rf"(?<![A-Z0-9]){re.escape(ku)}(?![A-Z0-9])", t):
                 return True
-        elif ku in t or k in title:
+        elif ku in t or k in title or kn in tn or kn in title_n:
             return True
     return False
 
