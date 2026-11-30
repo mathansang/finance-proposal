@@ -2,8 +2,8 @@
   "title": "목표분야 과거 공고 (5년)",
   "window_years": 5,
   "cutoff_date": "2021-11-30",
-  "updated_at": "2026-11-30 12:52:13",
-  "count": 6,
+  "updated_at": "2026-11-30 13:05:31",
+  "count": 80,
   "target_keywords": [
     "시장리스크",
     "FRTB",
@@ -37,7 +37,7 @@
       "company": "넥스트증권",
       "title": "파생 백오피스 고도화 구축 사업 공고",
       "announce_date": "2026-11-24",
-      "deadline": "-",
+      "deadline": "확인 불가",
       "link": "https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481",
       "keywords": [
         "파생"
@@ -72,12 +72,64 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "신한금융그룹·신한은행|신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역|2026-11-17",
+      "company": "신한금융그룹·신한은행",
+      "title": "신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역",
+      "announce_date": "2026-11-17",
+      "deadline": "확인 불가",
+      "link": "https://www.shinhangroup.com/kr/pr/notice",
+      "keywords": [
+        "공정가치"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "IBK기업은행|여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅|2026-11-16",
       "company": "IBK기업은행",
       "title": "여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅",
       "announce_date": "2026-11-16",
       "deadline": "2026-11-27",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000",
+      "keywords": [
+        "여신포트폴리오"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "넥스트증권|파생 백오피스 고도화 구축 사업 공고|2026-11-11",
+      "company": "넥스트증권",
+      "title": "파생 백오피스 고도화 구축 사업 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12475",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 12월 발행분 신용평가사 선정|2026-11-09",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 12월 발행분 신용평가사 선정",
+      "announce_date": "2026-11-09",
+      "deadline": "2026-11-17",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01818281&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "IBK기업은행|여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅|2026-11-09",
+      "company": "IBK기업은행",
+      "title": "여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅",
+      "announce_date": "2026-11-09",
+      "deadline": "2026-11-16",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01750676&bidPbancOrd=001",
       "keywords": [
         "여신포트폴리오"
       ],
@@ -109,6 +161,919 @@
         "FVO",
         "가격평가",
         "산금채"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "IBK연금보험|K-ICS검증 용역계약|2026-10-29",
+      "company": "IBK연금보험",
+      "title": "K-ICS검증 용역계약 (재입찰)",
+      "announce_date": "2026-10-29",
+      "deadline": "2026-11-04",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000",
+      "keywords": [
+        "K-ICS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|첨단전략산업기금 편입에 따른 리스크관리 인프라 정합성 점검을 위한 용역|2026-10-21",
+      "company": "한국산업은행",
+      "title": "첨단전략산업기금 편입에 따른 리스크관리 인프라 정합성 점검을 위한 용역",
+      "announce_date": "2026-10-21",
+      "deadline": "2026-12-01",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783542&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|미래 경기전망 및 위기상황 반영을 위한 부도율 추정 모형 개선|2026-10-19",
+      "company": "한국산업은행",
+      "title": "미래 경기전망 및 위기상황 반영을 위한 부도율 추정 모형 개선",
+      "announce_date": "2026-10-19",
+      "deadline": "2026-11-30",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01777242&bidPbancOrd=000",
+      "keywords": [
+        "부도율"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "은행연합회|은행 자본규제체계 상 원칙 수립에 관한 연구용역|2026-10-14",
+      "company": "은행연합회",
+      "title": "은행 자본규제체계 상 원칙 수립에 관한 연구용역",
+      "announce_date": "2026-10-14",
+      "deadline": "-",
+      "link": "https://www.kfb.or.kr/news/info_notice_view.php?idx=3645",
+      "keywords": [
+        "자본규제"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 11월 발행분 신용평가사 선정|2026-10-06",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 11월 발행분 신용평가사 선정",
+      "announce_date": "2026-10-06",
+      "deadline": "2026-10-15",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01756581&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 10월 발행분 신용평가사 선정|2026-09-18",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 10월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2026-09-18",
+      "deadline": "2026-09-27",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01737069&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|일반기업 신용평가모형 전면 재개발|2026-09-15",
+      "company": "한국산업은행",
+      "title": "일반기업 신용평가모형 전면 재개발",
+      "announce_date": "2026-09-15",
+      "deadline": "2026-09-30",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01729747&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 10월 발행분 신용평가사 선정|2026-09-09",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 10월 발행분 신용평가사 선정",
+      "announce_date": "2026-09-09",
+      "deadline": "2026-09-17",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01720815&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|리스크관리 고도화를 위한 자체 BIS비율 산출시스템 개발|2026-09-04",
+      "company": "한국산업은행",
+      "title": "리스크관리 고도화를 위한 자체 BIS비율 산출시스템 개발",
+      "announce_date": "2026-09-04",
+      "deadline": "2026-09-14",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01713413&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|2027년 증권·파생상품시장 개장식 영상제작 대행용역|2026-09-04",
+      "company": "한국거래소",
+      "title": "2027년 증권·파생상품시장 개장식 영상제작 대행용역",
+      "announce_date": "2026-09-04",
+      "deadline": "2026-09-28",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01713351&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|신용평가모형 개편 및 EDCF 외화금고 운용 시스템 개발 통합 감리|2026-09-01",
+      "company": "한국수출입은행",
+      "title": "신용평가모형 개편 및 EDCF 외화금고 운용 시스템 개발 통합 감리",
+      "announce_date": "2026-09-01",
+      "deadline": "2026-10-12",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01697484&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|2027년 증권·파생상품시장 개장식 대행용역|2026-08-31",
+      "company": "한국거래소",
+      "title": "2027년 증권·파생상품시장 개장식 대행용역",
+      "announce_date": "2026-08-31",
+      "deadline": "2026-10-15",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01704528&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "신용보증기금|신용보증기금 유동화수익증권 2026-3 발행을 위한 관계기관 선정(신용평가회사)|2026-08-26",
+      "company": "신용보증기금",
+      "title": "신용보증기금 유동화수익증권 2026-3 발행을 위한 관계기관 선정(신용평가회사)",
+      "announce_date": "2026-08-26",
+      "deadline": "2026-09-02",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01699957&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "신용보증기금|신용보증기금 유동화수익증권 2026-2 발행을 위한 관계기관 선정(신용평가회사)|2026-08-26",
+      "company": "신용보증기금",
+      "title": "신용보증기금 유동화수익증권 2026-2 발행을 위한 관계기관 선정(신용평가회사)",
+      "announce_date": "2026-08-26",
+      "deadline": "2026-09-02",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01699797&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 9월 발행분 신용평가사 선정|2026-08-19",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 9월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2026-08-19",
+      "deadline": "2026-08-25",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01688886&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|신국제회계기준(IFRS 18) 도입을 위한 공동 자문 용역|2026-08-07",
+      "company": "한국거래소",
+      "title": "신국제회계기준(IFRS 18) 도입을 위한 공동 자문 용역(재공고)",
+      "announce_date": "2026-08-07",
+      "deadline": "2026-08-18",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01672511&bidPbancOrd=000",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 9월 발행분 신용평가사 선정|2026-08-06",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 9월 발행분 신용평가사 선정",
+      "announce_date": "2026-08-06",
+      "deadline": "2026-08-18",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01669251&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|일반기업 신용평가모형 전면 재개발|2026-08-03",
+      "company": "한국산업은행",
+      "title": "일반기업 신용평가모형 전면 재개발",
+      "announce_date": "2026-08-03",
+      "deadline": "2026-09-13",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01661797&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|한국수출입은행 조기경보시스템 및 신용평가시스템 적합성 검증 용역|2026-07-16",
+      "company": "한국수출입은행",
+      "title": "(재공고) 한국수출입은행 조기경보시스템 및 신용평가시스템 적합성 검증 용역",
+      "announce_date": "2026-07-16",
+      "deadline": "2026-07-27",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01634809&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|신국제회계기준(IFRS 18) 도입을 위한 공동 자문 용역|2026-07-14",
+      "company": "한국거래소",
+      "title": "신국제회계기준(IFRS 18) 도입을 위한 공동 자문 용역",
+      "announce_date": "2026-07-14",
+      "deadline": "2026-07-27",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01632322&bidPbancOrd=000",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 8월 발행분 신용평가사 선정|2026-07-08",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 8월 발행분 신용평가사 선정",
+      "announce_date": "2026-07-08",
+      "deadline": "2026-07-20",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01623139&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 7월 발행분 신용평가사 선정|2026-06-12",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 7월 발행분 신용평가사 선정",
+      "announce_date": "2026-06-12",
+      "deadline": "2026-06-21",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01576981&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|신용평가모형 개편 컨설팅 및 시스템 개발 용역|2026-06-10",
+      "company": "한국수출입은행",
+      "title": "(재공고) 신용평가모형 개편 컨설팅 및 시스템 개발 용역",
+      "announce_date": "2026-06-10",
+      "deadline": "2026-06-22",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01570386&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|IFRS 18 도입 및 회계정책 고도화 자문 용역|2026-06-10",
+      "company": "한국산업은행",
+      "title": "IFRS 18 도입 및 회계정책 고도화 자문 용역",
+      "announce_date": "2026-06-10",
+      "deadline": "2026-07-20",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01571280&bidPbancOrd=000",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|한국수출입은행 조기경보시스템 및 신용평가시스템 적합성 검증 용역|2026-06-01",
+      "company": "한국수출입은행",
+      "title": "한국수출입은행 조기경보시스템 및 신용평가시스템 적합성 검증 용역",
+      "announce_date": "2026-06-01",
+      "deadline": "2026-07-13",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01539379&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국교직원공제회|한국교직원공제회 상품검증 및 리스크관리용역 통합입찰|2026-06-01",
+      "company": "한국교직원공제회",
+      "title": "한국교직원공제회 상품검증 및 리스크관리용역 통합입찰",
+      "announce_date": "2026-06-01",
+      "deadline": "2026-06-12",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01553077&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국해양진흥공사|신용평가시스템 고도화를 위한 ISP 용역|2026-05-28",
+      "company": "한국해양진흥공사",
+      "title": "신용평가시스템 고도화를 위한 ISP 용역",
+      "announce_date": "2026-05-28",
+      "deadline": "2026-06-07",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01546707&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|한국산업은행 보유(고유계정) 원화 및 외화채권의 공정가치 평가가격 정보제공기관 선정 입찰 공고|2026-05-21",
+      "company": "한국산업은행",
+      "title": "한국산업은행 보유(고유계정) 원화 및 외화채권의 공정가치 평가가격 정보제공기관 선정 입찰 공고",
+      "announce_date": "2026-05-21",
+      "deadline": "2026-05-31",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01536158&bidPbancOrd=000",
+      "keywords": [
+        "공정가치"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 6월 발행분 신용평가사 선정|2026-05-11",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 6월 발행분 신용평가사 선정",
+      "announce_date": "2026-05-11",
+      "deadline": "2026-05-19",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01513914&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|(변경공고) 한국수출입은행 K-IFRS 제1118호 및 제1116호 도입 용역|2026-05-06",
+      "company": "한국수출입은행",
+      "title": "(변경공고) 한국수출입은행 K-IFRS 제1118호 및 제1116호 도입 용역",
+      "announce_date": "2026-05-06",
+      "deadline": "2026-06-22",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01486972&bidPbancOrd=001",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "신용보증기금|신보유동화수익증권 2026-1 발행을 위한 관계기관(신용평가회사) 선정|2026-05-06",
+      "company": "신용보증기금",
+      "title": "신보유동화수익증권 2026-1 발행을 위한 관계기관(신용평가회사) 선정",
+      "announce_date": "2026-05-06",
+      "deadline": "2026-05-13",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01505350&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "예금보험공사|예금보험공사 단기사채 발행을 위한 신용평가사 선정|2026-04-30",
+      "company": "예금보험공사",
+      "title": "예금보험공사 단기사채 발행을 위한 신용평가사 선정",
+      "announce_date": "2026-04-30",
+      "deadline": "2026-05-14",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01498786&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|신용평가모형 개편 컨설팅 및 시스템 개발 용역|2026-04-27",
+      "company": "한국수출입은행",
+      "title": "신용평가모형 개편 컨설팅 및 시스템 개발 용역",
+      "announce_date": "2026-04-27",
+      "deadline": "2026-06-08",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01479844&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국수출입은행|신용평가모형 개편 컨설팅 및 시스템 개발 용역|2026-04-21",
+      "company": "한국수출입은행",
+      "title": "신용평가모형 개편 컨설팅 및 시스템 개발 용역",
+      "announce_date": "2026-04-21",
+      "deadline": "2026-06-08",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01479844&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "금융감독원|XBRL 재무공시의 IFRS18 적용 등을 위한 DART 시스템 개선 사업|2026-04-21",
+      "company": "금융감독원",
+      "title": "XBRL 재무공시의 IFRS18 적용 등을 위한 DART 시스템 개선 사업",
+      "announce_date": "2026-04-21",
+      "deadline": "2026-05-06",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01477473&bidPbancOrd=000",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 5월 발행분 신용평가사 선정|2026-04-17",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 5월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2026-04-17",
+      "deadline": "2026-04-23",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01473376&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|파생시스템 메모리 용량 증설 사업|2026-04-17",
+      "company": "한국거래소",
+      "title": "파생시스템 메모리 용량 증설 사업(재공고)",
+      "announce_date": "2026-04-17",
+      "deadline": "2026-04-23",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01473703&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|파생시스템 메모리 용량 증설 사업|2026-04-09",
+      "company": "한국거래소",
+      "title": "파생시스템 메모리 용량 증설 사업",
+      "announce_date": "2026-04-09",
+      "deadline": "2026-04-16",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01453772&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 5월 발행분 신용평가사 선정|2026-04-08",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 5월 발행분 신용평가사 선정",
+      "announce_date": "2026-04-08",
+      "deadline": "2026-04-16",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01449645&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|리스크관리 고도화를 위한 자체 BIS비율 산출 시스템 개발 요건정의 컨설팅|2026-04-08",
+      "company": "한국산업은행",
+      "title": "리스크관리 고도화를 위한 자체 BIS비율 산출 시스템 개발 요건정의 컨설팅",
+      "announce_date": "2026-04-08",
+      "deadline": "2026-05-18",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01449739&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|기술자산 유동화금융을 위한 가치평가 방법론 및 운영·리스크관리방안 연구|2026-03-19",
+      "company": "기술보증기금",
+      "title": "기술자산 유동화금융을 위한 가치평가 방법론 및 운영·리스크관리방안 연구",
+      "announce_date": "2026-03-19",
+      "deadline": "2026-03-30",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01406127&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 4월 발행분 신용평가사 선정|2026-03-11",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 4월 발행분 신용평가사 선정",
+      "announce_date": "2026-03-11",
+      "deadline": "2026-03-19",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01385638&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "금융감독원|XBRL 재무공시의 IFRS18 적용 등을 위한 DART 시스템 개선 사업|2026-03-10",
+      "company": "금융감독원",
+      "title": "XBRL 재무공시의 IFRS18 적용 등을 위한 DART 시스템 개선 사업",
+      "announce_date": "2026-03-10",
+      "deadline": "2026-04-20",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01380775&bidPbancOrd=000",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|파생결합증권 통합정보플랫폼 운영을 위한 정보관리자 선정|2026-03-06",
+      "company": "한국거래소",
+      "title": "파생결합증권 통합정보플랫폼 운영을 위한 정보관리자 선정",
+      "announce_date": "2026-03-06",
+      "deadline": "2026-03-16",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01375331&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|KRX 파생상품시장 개장 30주년 기념행사 대행용역|2026-03-06",
+      "company": "한국거래소",
+      "title": "KRX 파생상품시장 개장 30주년 기념행사 대행용역",
+      "announce_date": "2026-03-06",
+      "deadline": "2026-03-17",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01374973&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|2026년 기술신용평가사 자격시험 시험문제 출제용역|2026-02-27",
+      "company": "기술보증기금",
+      "title": "(재공고) 2026년 기술신용평가사 자격시험 시험문제 출제용역",
+      "announce_date": "2026-02-27",
+      "deadline": "2026-03-09",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01360388&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|2026년 기술신용평가사 자격시험 시험관리용역|2026-02-27",
+      "company": "기술보증기금",
+      "title": "(재공고) 2026년 기술신용평가사 자격시험 시험관리용역",
+      "announce_date": "2026-02-27",
+      "deadline": "2026-03-09",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01360409&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|파생결합증권 통합정보플랫폼 운영을 위한 정보관리자 선정|2026-02-20",
+      "company": "한국거래소",
+      "title": "파생결합증권 통합정보플랫폼 운영을 위한 정보관리자 선정",
+      "announce_date": "2026-02-20",
+      "deadline": "2026-03-05",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01345007&bidPbancOrd=000",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 3월 발행분 신용평가사 선정|2026-02-11",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 3월 발행분 신용평가사 선정",
+      "announce_date": "2026-02-11",
+      "deadline": "2026-02-19",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01330817&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|2026년 기술신용평가사 자격시험 시험문제 출제용역|2026-02-10",
+      "company": "기술보증기금",
+      "title": "2026년 기술신용평가사 자격시험 시험문제 출제용역",
+      "announce_date": "2026-02-10",
+      "deadline": "2026-02-23",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01327876&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|2026년 기술신용평가사 자격시험 시험관리용역|2026-02-10",
+      "company": "기술보증기금",
+      "title": "2026년 기술신용평가사 자격시험 시험관리용역",
+      "announce_date": "2026-02-10",
+      "deadline": "2026-02-23",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01327801&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2026년 2월 발행분 신용평가사 선정|2026-01-14",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2026년 2월 발행분 신용평가사 선정",
+      "announce_date": "2026-01-14",
+      "deadline": "2026-01-21",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01273043&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "기술보증기금|(긴급) 기술신용평가사 자격검정사이트 유지관리 용역|2026-01-06",
+      "company": "기술보증기금",
+      "title": "(재공고)(긴급) 기술신용평가사 자격검정사이트 유지관리 용역",
+      "announce_date": "2026-01-06",
+      "deadline": "2026-01-20",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01261040&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2025년 11월 발행분 신용평가사 선정|2025-10-21",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2025년 11월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2025-10-21",
+      "deadline": "2025-10-27",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK01104754&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2025년 4월 발행분 신용평가사 선정|2025-04-09",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2025년 4월 발행분 신용평가사 선정",
+      "announce_date": "2025-04-09",
+      "deadline": "2025-04-15",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK00776446&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2025년 3월 발행분 신용평가사 선정|2025-02-17",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2025년 3월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2025-02-17",
+      "deadline": "2025-02-24",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK00650034&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국산업은행|한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정|2024-10-31",
+      "company": "한국산업은행",
+      "title": "한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정",
+      "announce_date": "2024-10-31",
+      "deadline": "2024-11-12",
+      "link": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=2737576",
+      "keywords": [
+        "위험회피",
+        "FVO",
+        "가격평가",
+        "산금채"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2024년 7월 발행분 신용평가사 선정|2024-06-20",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2024년 7월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2024-06-20",
+      "deadline": "2024-06-26",
+      "link": "https://www.kjebi.com/search/smart/bid-result/detail/20240628528-001-0-000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 11월 발행분 신용평가사 선정|2023-10-16",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 11월 발행분 신용평가사 선정",
+      "announce_date": "2023-10-16",
+      "deadline": "2023-10-24",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 10월 발행분 신용평가사 선정|2023-09-12",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 10월 발행분 신용평가사 선정",
+      "announce_date": "2023-09-12",
+      "deadline": "2023-09-20",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 6월 발행분 신용평가사 선정|2023-05-17",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 6월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2023-05-17",
+      "deadline": "2023-05-23",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 6월 발행분 신용평가사 선정|2023-05-09",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 6월 발행분 신용평가사 선정",
+      "announce_date": "2023-05-09",
+      "deadline": "2023-05-17",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 5월 발행분 신용평가사 선정|2023-04-11",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 5월 발행분 신용평가사 선정",
+      "announce_date": "2023-04-11",
+      "deadline": "2023-04-19",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 4월 발행분 신용평가사 선정|2023-03-07",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 4월 발행분 신용평가사 선정",
+      "announce_date": "2023-03-07",
+      "deadline": "2023-03-15",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 3월 발행분 신용평가사 선정|2023-02-14",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 3월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2023-02-14",
+      "deadline": "2023-02-22",
+      "link": "https://www.kjebi.com/search/smart/bid-result/detail/20230220925-000-0-000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 2월 발행분 신용평가사 선정|2023-01-06",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 2월 발행분 신용평가사 선정",
+      "announce_date": "2023-01-06",
+      "deadline": "2023-01-16",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 1월 발행분 신용평가사 선정|2022-12-06",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 1월 발행분 신용평가사 선정",
+      "announce_date": "2022-12-06",
+      "deadline": "2022-12-14",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2022년 6월 발행분 신용평가사 선정|2022-05-10",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2022년 6월 발행분 신용평가사 선정",
+      "announce_date": "2022-05-10",
+      "deadline": "2022-05-18",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|한국주택금융공사 국내 신용평가등급 취득을 위한 신용평가 계약-2|2022-05-06",
+      "company": "한국주택금융공사",
+      "title": "한국주택금융공사 국내 신용평가등급 취득을 위한 신용평가 계약-2",
+      "announce_date": "2022-05-06",
+      "deadline": "2022-05-17",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|한국주택금융공사 국내 신용평가등급 취득을 위한 신용평가 계약-1|2022-05-06",
+      "company": "한국주택금융공사",
+      "title": "한국주택금융공사 국내 신용평가등급 취득을 위한 신용평가 계약-1",
+      "announce_date": "2022-05-06",
+      "deadline": "2022-05-17",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
