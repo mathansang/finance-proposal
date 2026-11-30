@@ -97,11 +97,13 @@
       font-weight: 600;
       white-space: nowrap;
     }
-    table.responsive td.col-no[data-label=""]::before {
+    table.responsive td[data-label=""]::before {
       content: none;
     }
-    table.responsive td.col-no[data-label=""] {
+    table.responsive td[data-label=""] {
       grid-template-columns: minmax(0, 1fr);
+    }
+    table.responsive td.col-no[data-label=""] {
       text-align: left;
       color: var(--muted);
       font-size: 0.85rem;
