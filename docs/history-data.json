@@ -1,9 +1,9 @@
 {
-  "title": "목표분야 과거 공고 (5년)",
-  "window_years": 5,
-  "cutoff_date": "2021-11-30",
-  "updated_at": "2026-11-30 13:15:46",
-  "count": 133,
+  "title": "목표분야 과거 공고 (6년)",
+  "window_years": 6,
+  "cutoff_date": "2020-11-30",
+  "updated_at": "2026-11-30 13:20:59",
+  "count": 147,
   "target_keywords": [
     "시장리스크",
     "FRTB",
@@ -478,6 +478,19 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "우정사업조달센터|우체국금융 시장리스크 산출방식 체계 및 부가적 관리지표 개선 연구용역|2026-07-28",
+      "company": "우정사업조달센터",
+      "title": "우체국금융 시장리스크 산출방식 체계 및 부가적 관리지표 개선 연구용역",
+      "announce_date": "2026-07-28",
+      "deadline": "2026-08-11",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01655019&bidPbancOrd=000",
+      "keywords": [
+        "시장리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "NH농협금융·NH농협은행|(증권)장외파생거래 자동화 솔루션 시스템 도입|2026-07-27",
       "company": "NH농협금융·NH농협은행",
       "title": "[재공고] (증권)장외파생거래 자동화 솔루션 시스템 도입",
@@ -634,6 +647,20 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "서민금융진흥원|시장리스크 관리시스템 ASP 도입 용역|2026-05-19",
+      "company": "서민금융진흥원",
+      "title": "시장리스크 관리시스템 ASP 도입 용역 (재공고)",
+      "announce_date": "2026-05-19",
+      "deadline": "2026-06-02",
+      "link": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3104148",
+      "keywords": [
+        "시장리스크",
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "한국주택금융공사|KHFC MBS 2026년 6월 발행분 신용평가사 선정|2026-05-11",
       "company": "한국주택금융공사",
       "title": "KHFC MBS 2026년 6월 발행분 신용평가사 선정",
@@ -681,6 +708,20 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01505350&bidPbancOrd=000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "서민금융진흥원|시장리스크 관리시스템 ASP 도입 용역|2026-05-06",
+      "company": "서민금융진흥원",
+      "title": "시장리스크 관리시스템 ASP 도입 용역",
+      "announce_date": "2026-05-06",
+      "deadline": "2026-05-20",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01504922&bidPbancOrd=000",
+      "keywords": [
+        "시장리스크",
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -1198,6 +1239,32 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "한국주택금융공사|시장리스크 측정시스템 고도화 용역 감리|2025-07-09",
+      "company": "한국주택금융공사",
+      "title": "시장리스크 측정시스템 고도화 용역 감리",
+      "announce_date": "2025-07-09",
+      "deadline": "2025-07-24",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "시장리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|시장리스크 측정시스템 고도화|2025-07-02",
+      "company": "한국주택금융공사",
+      "title": "시장리스크 측정시스템 고도화",
+      "announce_date": "2025-07-02",
+      "deadline": "2025-07-25",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK00883418&bidPbancOrd=000",
+      "keywords": [
+        "시장리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "NH농협금융·NH농협은행|NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고|2025-05-30",
       "company": "NH농협금융·NH농협은행",
       "title": "(재공고) NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고",
@@ -1370,6 +1437,19 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "수협은행|리스크관리 고도화 프로젝트|2024-07-19",
+      "company": "수협은행",
+      "title": "리스크관리 고도화 프로젝트 (재공고)",
+      "announce_date": "2024-07-19",
+      "deadline": "2024-08-01",
+      "link": "https://biz.suhyup-bank.com/ib20/mnu/CBM00970?boardGroup=0&boardTable=0&num=5713",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "KB금융그룹·KB국민은행|ALM 시스템 SAS S/W 사용 계약 입찰 공고|2024-07-18",
       "company": "KB금융그룹·KB국민은행",
       "title": "ALM 시스템 SAS S/W 사용 계약 입찰 공고",
@@ -1378,6 +1458,19 @@
       "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=133741&bbsMode=view",
       "keywords": [
         "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "수협은행|리스크관리 고도화 프로젝트|2024-07-08",
+      "company": "수협은행",
+      "title": "리스크관리 고도화 프로젝트",
+      "announce_date": "2024-07-08",
+      "deadline": "2024-07-18",
+      "link": "https://biz.suhyup-bank.com/ib20/mnu/CBM00970?boardGroup=0&boardTable=0&num=5701",
+      "keywords": [
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -1769,6 +1862,97 @@
       "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=114699&bbsMode=view",
       "keywords": [
         "헤지회계"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "수협은행|신용리스크 내부등급법 승인 프로젝트 사업 업체 선정|2021-08-11",
+      "company": "수협은행",
+      "title": "신용리스크 내부등급법 승인 프로젝트 사업 업체 선정",
+      "announce_date": "2021-08-11",
+      "deadline": "2021-09-01",
+      "link": "https://www.suhyup-bank.com/ib20/mnu/PBM01055?boardGroup=0&boardTable=0&num=4419",
+      "keywords": [
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[IT감리] 바젤3 시장리스크 위험가중자산 산출 프로세스 구축 감리용역 구매를 위한 제안요청 공고|2021-06-08",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[IT감리] 바젤3 시장리스크 위험가중자산 산출 프로세스 구축 감리용역 구매를 위한 제안요청 공고",
+      "announce_date": "2021-06-08",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592",
+      "keywords": [
+        "시장리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|IT감리] 바젤3 시장리스크 위험가중자산 산출 프로세스 구축 감리용역 구매를 위한 제안요청 공고|2021-06-08",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "IT감리] 바젤3 시장리스크 위험가중자산 산출 프로세스 구축 감리용역 구매를 위한 제안요청 공고",
+      "announce_date": "2021-06-08",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=112665&bbsMode=view",
+      "keywords": [
+        "시장리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|ML 기반 기업신용평가 전략모델 개발」을 위한 업체 선정 입찰 공고|2021-06-07",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ML 기반 기업신용평가 전략모델 개발」을 위한 업체 선정 입찰 공고",
+      "announce_date": "2021-06-07",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=112657&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|ML 기반 기업신용평가 전략모델 개발」을 위한 업체 선정 입찰 공고|2021-04-19",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ML 기반 기업신용평가 전략모델 개발」을 위한 업체 선정 입찰 공고",
+      "announce_date": "2021-04-19",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=111902&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|신탁펀드 고객자산 리스크관리 시스템 구축을 위한 IT자원 구매 제안요청|2021-02-18",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "신탁펀드 고객자산 리스크관리 시스템 구축을 위한 IT자원 구매 제안요청 재공고",
+      "announce_date": "2021-02-18",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=111191&bbsMode=view",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|신탁펀드 고객자산 리스크관리 시스템 구축을 위한 IT자원 구매 제안요청 공고|2021-02-08",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "신탁펀드 고객자산 리스크관리 시스템 구축을 위한 IT자원 구매 제안요청 공고",
+      "announce_date": "2021-02-08",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=111072&bbsMode=view",
+      "keywords": [
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"

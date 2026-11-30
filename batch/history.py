@@ -1,4 +1,4 @@
-"""목표분야 hit 누적 이력 (파일 기반, 일일 append, 5년 보관)."""
+"""목표분야 hit 누적 이력 (파일 기반, 일일 append, 6년 보관)."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from typing import Any
 
 PROPOSAL_ROOT = Path(__file__).resolve().parent.parent
 HISTORY_PATH = PROPOSAL_ROOT / "webapp" / "data" / "history_hits.json"
-HISTORY_YEARS = 5
+HISTORY_YEARS = 6
 
 
 def _parse_date(text: str) -> date | None:
@@ -151,7 +151,7 @@ def merge_history_hits(
     """
     오늘 조사 hit를 이력 파일에 append.
     - 동일 id면 링크/마감/키워드만 갱신 (재조회 전체 대체 아님)
-    - announce_date 기준 5년 이전 항목 제거
+    - announce_date 기준 6년 이전 항목 제거
     """
     end = today or date.today()
     seen_on = end.isoformat()
@@ -239,7 +239,7 @@ def build_history_payload(history: dict[str, Any] | None = None) -> dict[str, An
     data = history if history is not None else load_history()
     items = data.get("items") or []
     return {
-        "title": "목표분야 과거 공고 (5년)",
+        "title": f"목표분야 과거 공고 ({HISTORY_YEARS}년)",
         "window_years": data.get("window_years") or HISTORY_YEARS,
         "cutoff_date": data.get("cutoff_date") or _cutoff().isoformat(),
         "updated_at": data.get("updated_at"),

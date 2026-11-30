@@ -128,6 +128,39 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
         "prefer_g2b": True,
     },
+    # 카드·캐피탈·상호금융·공공금융
+    "수협은행": {
+        "url": "https://suhyup.co.kr/bbs/suhyup/23/artclList.do",
+        "org_key": "수협은행",
+        "prefer_g2b": True,
+    },
+    "신한카드": {
+        "url": "https://www.shinhancard.com",
+        "org_key": "신한카드",
+    },
+    "KB국민카드": {
+        "url": "https://card.kbcard.com/SVC/DVIEW/HSEMCXCRSCTC0001",
+        "org_key": "KB국민카드",
+    },
+    "KDB캐피탈": {
+        "url": "https://www.kdbcap.co.kr",
+        "org_key": "KDB캐피탈",
+        "prefer_g2b": True,
+    },
+    "우리금융지주": {
+        "url": "https://www.woorifg.com",
+        "org_key": "우리금융지주",
+    },
+    "서민금융진흥원": {
+        "url": "https://www.kinfa.or.kr",
+        "org_key": "서민금융진흥원",
+        "prefer_g2b": True,
+    },
+    "우정사업조달센터": {
+        "url": "https://www.g2b.go.kr",
+        "org_key": "우정사업조달센터",
+        "prefer_g2b": True,
+    },
     # 손해
     "삼성화재": {
         "url": "https://www.samsungfire.com/vh/page/VH.HPIF0100.do",
