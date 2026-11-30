@@ -52,18 +52,23 @@ def matched_display_keywords(title: str) -> list[str]:
     alias = {
         "KICS": "K-ICS",
         "스트레스 테스트": "스트레스테스트",
+        "리스크맵": "리스크관리",
+        "Risk-Map": "리스크관리",
+        "Risk Map": "리스크관리",
     }
     found: list[str] = []
     seen: set[str] = set()
     t = str(title or "")
     tu = t.upper()
+    tn = re.sub(r"[\s·･∙•]+", "", tu)
     for k in TARGET_KEYWORDS:
         ku = k.upper()
+        kn = re.sub(r"[\s·･∙•]+", "", ku)
         hit = False
         if len(ku) <= 3 and ku.isascii() and ku.isalpha():
             if re.search(rf"(?<![A-Z0-9]){re.escape(ku)}(?![A-Z0-9])", tu):
                 hit = True
-        elif ku in tu or k in t:
+        elif ku in tu or k in t or kn in tn:
             hit = True
         if not hit:
             continue

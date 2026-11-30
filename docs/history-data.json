@@ -2,8 +2,8 @@
   "title": "목표분야 과거 공고 (5년)",
   "window_years": 5,
   "cutoff_date": "2021-11-30",
-  "updated_at": "2026-11-30 13:05:31",
-  "count": 80,
+  "updated_at": "2026-11-30 13:15:46",
+  "count": 133,
   "target_keywords": [
     "시장리스크",
     "FRTB",
@@ -166,6 +166,19 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "NH농협금융·NH농협은행|NH농협은행 개인카드 규제 신용평가시스템 개선 프로젝트 입찰 공고|2026-11-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행 개인카드 규제 신용평가시스템 개선 프로젝트 입찰 공고",
+      "announce_date": "2026-11-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=6",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "IBK연금보험|K-ICS검증 용역계약|2026-10-29",
       "company": "IBK연금보험",
       "title": "K-ICS검증 용역계약 (재입찰)",
@@ -174,6 +187,32 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01798197&bidPbancOrd=000",
       "keywords": [
         "K-ICS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "IBK연금보험|K-ICS 검증 용역계약 입찰 공고|2026-10-29",
+      "company": "IBK연금보험",
+      "title": "(재공고) K-ICS 검증 용역계약 입찰 공고",
+      "announce_date": "2026-10-29",
+      "deadline": "-",
+      "link": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
+      "keywords": [
+        "K-ICS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|K-IFRS 종업원급여 계리평가 인증업무」업체 선정을 위한 제안요청 공고|2026-10-26",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "K-IFRS 종업원급여 계리평가 인증업무」업체 선정을 위한 제안요청 공고",
+      "announce_date": "2026-10-26",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=146833&bbsMode=view",
+      "keywords": [
+        "IFRS"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -205,6 +244,19 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "IBK연금보험|K-ICS 검증 용역계약 입찰 공고|2026-10-19",
+      "company": "IBK연금보험",
+      "title": "K-ICS 검증 용역계약 입찰 공고",
+      "announce_date": "2026-10-19",
+      "deadline": "-",
+      "link": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
+      "keywords": [
+        "K-ICS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "은행연합회|은행 자본규제체계 상 원칙 수립에 관한 연구용역|2026-10-14",
       "company": "은행연합회",
       "title": "은행 자본규제체계 상 원칙 수립에 관한 연구용역",
@@ -226,6 +278,19 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01756581&bidPbancOrd=000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "신용보증기금|직무만족도 조사 고도화 및 인적리스크 관리 연구용역|2026-09-29",
+      "company": "신용보증기금",
+      "title": "직무만족도 조사 고도화 및 인적리스크 관리 연구용역",
+      "announce_date": "2026-09-29",
+      "deadline": "2026-10-15",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01748782&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -387,6 +452,19 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "KB금융그룹·KB국민은행|ALM 시스템 SAS S/W 사용계약 입찰 공고|2026-08-06",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ALM 시스템 SAS S/W 사용계약 입찰 공고",
+      "announce_date": "2026-08-06",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=145882&bbsMode=view",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "한국산업은행|일반기업 신용평가모형 전면 재개발|2026-08-03",
       "company": "한국산업은행",
       "title": "일반기업 신용평가모형 전면 재개발",
@@ -395,6 +473,19 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01661797&bidPbancOrd=000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|(증권)장외파생거래 자동화 솔루션 시스템 도입|2026-07-27",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[재공고] (증권)장외파생거래 자동화 솔루션 시스템 도입",
+      "announce_date": "2026-07-27",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=18",
+      "keywords": [
+        "파생"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -421,6 +512,19 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01632322&bidPbancOrd=000",
       "keywords": [
         "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|(증권)장외파생거래 자동화 솔루션 시스템 도입|2026-07-10",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(증권)장외파생거래 자동화 솔루션 시스템 도입",
+      "announce_date": "2026-07-10",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=21",
+      "keywords": [
+        "파생"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -509,7 +613,7 @@
       "title": "신용평가시스템 고도화를 위한 ISP 용역",
       "announce_date": "2026-05-28",
       "deadline": "2026-06-07",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01546707&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2605S01546707000/2026",
       "keywords": [
         "신용평가"
       ],
@@ -538,6 +642,19 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01513914&bidPbancOrd=000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|CCP리스크 관리 성능평가 및 검증체계 구축을 위한 연구용역|2026-05-08",
+      "company": "한국거래소",
+      "title": "CCP리스크 관리 성능평가 및 검증체계 구축을 위한 연구용역(재공고)",
+      "announce_date": "2026-05-08",
+      "deadline": "2026-05-18",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01509833&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -588,6 +705,32 @@
       "announce_date": "2026-04-27",
       "deadline": "2026-06-08",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01479844&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국거래소|CCP리스크 관리 성능평가 및 검증체계 구축을 위한 연구용역|2026-04-24",
+      "company": "한국거래소",
+      "title": "CCP리스크 관리 성능평가 및 검증체계 구축을 위한 연구용역",
+      "announce_date": "2026-04-24",
+      "deadline": "2026-05-06",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01487935&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)기술신용평가 프로세스 고도화』 제한경쟁입찰 공고|2026-04-23",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)기술신용평가 프로세스 고도화』 제한경쟁입찰 공고",
+      "announce_date": "2026-04-23",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=35",
       "keywords": [
         "신용평가"
       ],
@@ -686,12 +829,38 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "IBK연금보험|파생상품 회계처리 고도화 컨설팅 용역 입찰 공고|2026-04-06",
+      "company": "IBK연금보험",
+      "title": "파생상품 회계처리 고도화 컨설팅 용역 입찰 공고",
+      "announce_date": "2026-04-06",
+      "deadline": "-",
+      "link": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "기술보증기금|기술자산 유동화금융을 위한 가치평가 방법론 및 운영·리스크관리방안 연구|2026-03-19",
       "company": "기술보증기금",
       "title": "기술자산 유동화금융을 위한 가치평가 방법론 및 운영·리스크관리방안 연구",
       "announce_date": "2026-03-19",
       "deadline": "2026-03-30",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01406127&bidPbancOrd=000",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국해양진흥공사|세무법령 관련 세무리스크 관리방안 수립 용역|2026-03-17",
+      "company": "한국해양진흥공사",
+      "title": "세무법령 관련 세무리스크 관리방안 수립 용역",
+      "announce_date": "2026-03-17",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2603S01380750001/2026",
       "keywords": [
         "리스크관리"
       ],
@@ -746,6 +915,32 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01374973&bidPbancOrd=000",
       "keywords": [
         "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "하나증권|모험자본 리스크관리 시스템 구축 (컨설팅, 개발)|2026-03-04",
+      "company": "하나증권",
+      "title": "모험자본 리스크관리 시스템 구축 (컨설팅, 개발)",
+      "announce_date": "2026-03-04",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=305&startDate=00000000&endDate=20261130&searchType=title&srchWord=리스크관리&srchCate1=&srchCate2=&curPage=1",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협금융 리스크맵(Risk-Map) 구축 프로젝트|2026-03-04",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협금융 리스크맵(Risk-Map) 구축 프로젝트",
+      "announce_date": "2026-03-04",
+      "deadline": "-",
+      "link": "https://www.nhfngroup.com/boardList.do?command=view&page=1&boardId=5177627&boardSeq=5828807&id=",
+      "keywords": [
+        "리스크관리"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -868,12 +1063,238 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "NH농협금융·NH농협은행|NH농협은행「소매 규제 신용평가모형 및 PD개선 프로젝트」입찰 공고(일정변경)|2025-10-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행「소매 규제 신용평가모형 및 PD개선 프로젝트」입찰 공고(일정변경)",
+      "announce_date": "2025-10-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=65",
+      "keywords": [
+        "신용평가",
+        "PD"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|상호금융특별회계 신용리스크 관리시스템 고도화 입찰 공고|2025-10-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(재공고) 상호금융특별회계 신용리스크 관리시스템 고도화 입찰 공고",
+      "announce_date": "2025-10-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=65",
+      "keywords": [
+        "리스크관리",
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|(그룹)기업 규제 신용평가모델 개발 및 비재무 객관화」를 위한 업체 선정 공고|2025-09-29",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "(그룹)기업 규제 신용평가모델 개발 및 비재무 객관화」를 위한 업체 선정 재입찰 공고",
+      "announce_date": "2025-09-29",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=141211&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협은행「소매 규제 신용평가모형 및 PD개선 프로젝트」입찰 공고|2025-09-22",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행「소매 규제 신용평가모형 및 PD개선 프로젝트」입찰 공고",
+      "announce_date": "2025-09-22",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=67",
+      "keywords": [
+        "신용평가",
+        "PD"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|상호금융특별회계 신용리스크 관리시스템 고도화 입찰공고|2025-09-18",
+      "company": "NH농협금융·NH농협은행",
+      "title": "상호금융특별회계 신용리스크 관리시스템 고도화 입찰공고",
+      "announce_date": "2025-09-18",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=68",
+      "keywords": [
+        "리스크관리",
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|(그룹)기업 규제 신용평가 모델 개발 및 비재무 객관화」를 위한 업체 선정 입찰 공고|2025-09-18",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "(그룹)기업 규제 신용평가 모델 개발 및 비재무 객관화」를 위한 업체 선정 입찰 공고",
+      "announce_date": "2025-09-18",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=141044&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|상호금융특별회계 신용리스크 관리시스템 고도화 입찰공고|2025-09-03",
+      "company": "NH농협금융·NH농협은행",
+      "title": "상호금융특별회계 신용리스크 관리시스템 고도화 입찰공고",
+      "announce_date": "2025-09-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=70",
+      "keywords": [
+        "리스크관리",
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "하나금융그룹·하나은행|바젤III PSMOR 대응 운영리스크 관리 체계 개선 개발을 위한 제안 공고|2025-08-12",
+      "company": "하나금융그룹·하나은행",
+      "title": "바젤III PSMOR 대응 운영리스크 관리 체계 개선 개발을 위한 제안 공고",
+      "announce_date": "2025-08-12",
+      "deadline": "-",
+      "link": "https://www.kebhana.com/cont/news/news01/news0101/1510278_118324.jsp",
+      "keywords": [
+        "리스크관리"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(손해)IFRS17 시스템 인프라 증설(Oracle Exadata)』 일반경쟁입찰|2025-08-08",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(손해)IFRS17 시스템 인프라 증설(Oracle Exadata)』 일반경쟁입찰",
+      "announce_date": "2025-08-08",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=74",
+      "keywords": [
+        "IFRS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|ALM시스템 SAS S/W 사용계약 입찰 공고|2025-07-21",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ALM시스템 SAS S/W 사용계약 입찰 공고",
+      "announce_date": "2025-07-21",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=140154&bbsMode=view",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고|2025-05-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(재공고) NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고",
+      "announce_date": "2025-05-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=82",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고|2025-05-19",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행 「데이터 기반 기업신용평가시스템 개선」 제한경쟁입찰 공고",
+      "announce_date": "2025-05-19",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=84",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협은행 「부도 관리시스템 고도화 및 소매LGD 개선 프로젝트」 제한경쟁입찰 공고|2025-05-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행 「부도 관리시스템 고도화 및 소매LGD 개선 프로젝트」 제한경쟁입찰 공고",
+      "announce_date": "2025-05-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=84",
+      "keywords": [
+        "LGD"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(손해)K-ICS 연산서버 증설(Dell x86)』 일반경쟁입찰|2025-05-09",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(손해)K-ICS 연산서버 증설(Dell x86)』 일반경쟁입찰",
+      "announce_date": "2025-05-09",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=85",
+      "keywords": [
+        "K-ICS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)FX파생상품 백오피스시스템 플랫폼 전환 구축』 제한경쟁입찰 공고|2025-05-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)FX파생상품 백오피스시스템 플랫폼 전환 구축』 제한경쟁입찰 공고",
+      "announce_date": "2025-05-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=86",
+      "keywords": [
+        "파생"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "한국주택금융공사|KHFC MBS 2025년 4월 발행분 신용평가사 선정|2025-04-09",
       "company": "한국주택금융공사",
       "title": "KHFC MBS 2025년 4월 발행분 신용평가사 선정",
       "announce_date": "2025-04-09",
       "deadline": "2025-04-15",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK00776446&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|「소매기업카드 신용평가시스템 개선·개발 프로젝트」제한경쟁입찰 공고|2025-03-27",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(재공고) 「소매기업카드 신용평가시스템 개선·개발 프로젝트」제한경쟁입찰 공고",
+      "announce_date": "2025-03-27",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=91",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|「소매기업카드 신용평가시스템 개선·개발 프로젝트」제한경쟁입찰 공고|2025-03-17",
+      "company": "NH농협금융·NH농협은행",
+      "title": "「소매기업카드 신용평가시스템 개선·개발 프로젝트」제한경쟁입찰 공고",
+      "announce_date": "2025-03-17",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=92",
       "keywords": [
         "신용평가"
       ],
@@ -889,6 +1310,19 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R25BK00650034&bidPbancOrd=000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|IFRS 노후서버 교체 구매 입찰공고|2025-02-04",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "IFRS 노후서버 교체 구매 입찰공고",
+      "announce_date": "2025-02-04",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=137497&bbsMode=view",
+      "keywords": [
+        "IFRS"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -910,6 +1344,45 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "NH농협금융·NH농협은행|NH농협은행 「소매 신용리스크 측정요소 개선 사전검토 컨설팅」 입찰공고|2024-09-20",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행 「소매 신용리스크 측정요소 개선 사전검토 컨설팅」 입찰공고",
+      "announce_date": "2024-09-20",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=111",
+      "keywords": [
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권)외화 ALM 구축』 일반경쟁입찰|2024-07-24",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권)외화 ALM 구축』 일반경쟁입찰",
+      "announce_date": "2024-07-24",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=118",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|ALM 시스템 SAS S/W 사용 계약 입찰 공고|2024-07-18",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ALM 시스템 SAS S/W 사용 계약 입찰 공고",
+      "announce_date": "2024-07-18",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=133741&bbsMode=view",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "한국주택금융공사|KHFC MBS 2024년 7월 발행분 신용평가사 선정|2024-06-20",
       "company": "한국주택금융공사",
       "title": "KHFC MBS 2024년 7월 발행분 신용평가사 선정(재공고)",
@@ -918,6 +1391,98 @@
       "link": "https://www.kjebi.com/search/smart/bid-result/detail/20240628528-001-0-000",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "하나증권|신용리스크 관리 시스템 구축 컨설팅|2024-06-03",
+      "company": "하나증권",
+      "title": "신용리스크 관리 시스템 구축 컨설팅",
+      "announce_date": "2024-06-03",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=248&startDate=00000000&endDate=20261130&searchType=title&srchWord=리스크관리&srchCate1=&srchCate2=&curPage=1",
+      "keywords": [
+        "리스크관리",
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|신용리스크 위험가중자산(내부자본 포함) 적합성 검증」제안요청 공고|2024-03-21",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "신용리스크 위험가중자산(내부자본 포함) 적합성 검증」제안요청 공고",
+      "announce_date": "2024-03-21",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=129778&bbsMode=view",
+      "keywords": [
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|신용리스크 산출시스템용 SAS S/W 사용계약 입찰 공고|2024-03-11",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "신용리스크 산출시스템용 SAS S/W 사용계약 입찰 공고",
+      "announce_date": "2024-03-11",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=129331&bbsMode=view",
+      "keywords": [
+        "신용리스크"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|기업집단신용평가시스템 클라우드 전환개발 제안요청|2023-12-01",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "기업집단신용평가시스템 클라우드 전환개발 제안요청 재공고",
+      "announce_date": "2023-12-01",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=127084&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|기업집단신용평가시스템 클라우드 전환개발 제안요청 공고|2023-11-23",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "기업집단신용평가시스템 클라우드 전환개발 제안요청 공고",
+      "announce_date": "2023-11-23",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=126888&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "하나증권|RMS 노후 교체 사업 (스토리지)|2023-10-18",
+      "company": "하나증권",
+      "title": "RMS 노후 교체 사업 (스토리지)",
+      "announce_date": "2023-10-18",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=232&startDate=00000000&endDate=20261130&searchType=title&srchWord=RMS&srchCate1=&srchCate2=&curPage=1",
+      "keywords": [
+        "RMS"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "하나증권|RMS 노후 교체 사업 (서버)|2023-10-18",
+      "company": "하나증권",
+      "title": "RMS 노후 교체 사업 (서버)",
+      "announce_date": "2023-10-18",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=231&startDate=00000000&endDate=20261130&searchType=title&srchWord=RMS&srchCate1=&srchCate2=&curPage=1",
+      "keywords": [
+        "RMS"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -942,6 +1507,58 @@
       "announce_date": "2023-09-12",
       "deadline": "2023-09-20",
       "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 9월 발행분 신용평가사 선정|2023-08-10",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 9월 발행분 신용평가사 선정",
+      "announce_date": "2023-08-10",
+      "deadline": "2023-08-18",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2023년 7월 발행분 신용평가사 선정|2023-06-13",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2023년 7월 발행분 신용평가사 선정",
+      "announce_date": "2023-06-13",
+      "deadline": "2023-06-21",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|소매 신용평가 규제모델 개발」을 위한 업체 선정 입찰 공고|2023-05-30",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "소매 신용평가 규제모델 개발」을 위한 업체 선정 입찰 공고",
+      "announce_date": "2023-05-30",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=122656&bbsMode=view",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|소매 신용평가 규제모델 개발」을 위한 업체 선정 입찰 공고|2023-05-18",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "소매 신용평가 규제모델 개발」을 위한 업체 선정 입찰 공고",
+      "announce_date": "2023-05-18",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=122447&bbsMode=view",
       "keywords": [
         "신용평가"
       ],
@@ -1027,11 +1644,76 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "KB금융그룹·KB국민은행|ALM-Treasury BS관리 최적화를 위한 ALM 시스템 고도화 구매 제안요청|2022-12-27",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ALM-Treasury BS관리 최적화를 위한 ALM 시스템 고도화 구매 제안요청 재공고",
+      "announce_date": "2022-12-27",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=119709&bbsMode=view",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|ALM-Treasury BS관리 최적화를 위한 ALM 시스템 고도화 구매 제안요청 공고|2022-12-19",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "ALM-Treasury BS관리 최적화를 위한 ALM 시스템 고도화 구매 제안요청 공고",
+      "announce_date": "2022-12-19",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=119650&bbsMode=view",
+      "keywords": [
+        "ALM"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "한국주택금융공사|KHFC MBS 2023년 1월 발행분 신용평가사 선정|2022-12-06",
       "company": "한국주택금융공사",
       "title": "KHFC MBS 2023년 1월 발행분 신용평가사 선정",
       "announce_date": "2022-12-06",
       "deadline": "2022-12-14",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2022년 12월 발행분 신용평가사 선정|2022-11-07",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2022년 12월 발행분 신용평가사 선정",
+      "announce_date": "2022-11-07",
+      "deadline": "2022-11-15",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2022년 11월 발행분 신용평가사 선정|2022-10-11",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2022년 11월 발행분 신용평가사 선정",
+      "announce_date": "2022-10-11",
+      "deadline": "2022-10-19",
+      "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "한국주택금융공사|KHFC MBS 2022년 10월 발행분 신용평가사 선정|2022-09-15",
+      "company": "한국주택금융공사",
+      "title": "KHFC MBS 2022년 10월 발행분 신용평가사 선정(재공고)",
+      "announce_date": "2022-09-15",
+      "deadline": "2022-09-27",
       "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
       "keywords": [
         "신용평가"
@@ -1074,6 +1756,19 @@
       "link": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
       "keywords": [
         "신용평가"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|『개방형 포트폴리오 헤지회계 방법론』관련 컨설팅 업체 선정 입찰공고|2021-12-03",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "『개방형 포트폴리오 헤지회계 방법론』관련 컨설팅 업체 선정 입찰공고",
+      "announce_date": "2021-12-03",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=114699&bbsMode=view",
+      "keywords": [
+        "헤지회계"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
