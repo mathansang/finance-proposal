@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.util
 import subprocess
 import sys
 from pathlib import Path
@@ -34,6 +35,16 @@ def has_remote(repo: Path | None = None, name: str = "origin") -> bool:
     root = repo or _git_root(PROPOSAL_ROOT) or AGENTS_ROOT
     r = _run(["git", "remote", "get-url", name], root)
     return r.returncode == 0 and bool((r.stdout or "").strip())
+
+
+def _load_deploy_pages():
+    path = AGENTS_ROOT / "scripts" / "deploy_pages.py"
+    spec = importlib.util.spec_from_file_location("deploy_pages", path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"deploy_pages 로드 실패: {path}")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
 
 
 def _commit_to_agents(
@@ -140,7 +151,7 @@ def _push_agents() -> dict[str, str | bool]:
     }
 
 
-def _deploy_pages(message: str | None = None) -> dict[str, str | bool]:
+def _deploy_pages(*, message: str | None = None, stamp: bool = False) -> dict[str, str | bool]:
     script = AGENTS_ROOT / "scripts" / "deploy_pages.py"
     if not script.is_file():
         return {
@@ -148,10 +159,11 @@ def _deploy_pages(message: str | None = None) -> dict[str, str | bool]:
             "pushed": False,
             "detail": f"배포 스크립트 없음: {script}",
         }
-    # 동일 인터프리터로 실행
     cmd = [sys.executable, str(script)]
     if message:
         cmd.extend(["--message", message])
+    if not stamp:
+        cmd.append("--no-stamp")
     r = subprocess.run(
         cmd,
         cwd=str(AGENTS_ROOT),
@@ -175,8 +187,9 @@ def publish_docs(
     message: str | None = None,
 ) -> dict[str, str | bool]:
     """
-    1) proposal 변경을 data_agents에 커밋
-    2) push=True 이면 data_agents origin push + finance-proposal Pages 배포
+    1) page 업데이트 시각 stamp
+    2) proposal 변경을 data_agents에 커밋
+    3) push=True 이면 data_agents origin push + finance-proposal Pages 배포
 
     Returns:
         ok, committed, pushed, detail
@@ -184,13 +197,25 @@ def publish_docs(
     del repo  # API 호환
     msg = message or "docs: update finance bid survey (daily batch)"
 
+    try:
+        meta = _load_deploy_pages().stamp_page_meta()
+    except Exception as e:  # noqa: BLE001
+        return {
+            "ok": False,
+            "committed": False,
+            "pushed": False,
+            "detail": f"page meta stamp 실패: {e}",
+        }
+
     commit_result = _commit_to_agents(message=msg)
     if not commit_result["ok"]:
         return commit_result
 
     if not push:
         if commit_result["committed"]:
-            commit_result["detail"] = "커밋 완료 (--push 미사용)"
+            commit_result["detail"] = (
+                f"커밋 완료 (--push 미사용); page_updated_at={meta.get('page_updated_at')}"
+            )
         return commit_result
 
     parts: list[str] = []
@@ -198,6 +223,7 @@ def publish_docs(
         parts.append(str(commit_result["detail"]))
     elif commit_result["detail"]:
         parts.append(str(commit_result["detail"]))
+    parts.append(f"page_updated_at={meta.get('page_updated_at')}")
 
     agents_push = _push_agents()
     parts.append(str(agents_push["detail"]))
@@ -209,7 +235,8 @@ def publish_docs(
             "detail": " | ".join(parts),
         }
 
-    pages = _deploy_pages(message=f"pages: {msg}")
+    # 이미 stamp·commit 했으므로 배포 시 재stamp 하지 않음
+    pages = _deploy_pages(message=f"pages: {msg}", stamp=False)
     parts.append(str(pages["detail"]))
     return {
         "ok": bool(pages["ok"]),
