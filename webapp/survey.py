@@ -101,6 +101,10 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://next-securities.com/content/Getcontent.do?content=4000503",
         "fetcher": "nextsec",
     },
+    "LS증권": {
+        "url": "https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp",
+        "fetcher": "lssec",
+    },
     # 생명
     "삼성생명": {
         "url": "https://nepass.samsunglife.com/login",
@@ -518,6 +522,62 @@ def fetch_kobc_notices() -> list[dict[str, Any]]:
         items.append({
             "title": title[:200],
             "posted": m_date.group(1),
+            "link": detail,
+            "source": "official",
+        })
+    return items
+
+
+def fetch_lssec_notices() -> list[dict[str, Any]]:
+    """LS증권 IR 입찰공고 (목록 + 상세 작성일)."""
+    list_url = "https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp"
+    try:
+        resp = requests.get(list_url, headers=HEADERS, timeout=25)
+        resp.raise_for_status()
+    except requests.RequestException as e:
+        return [{"error": str(e), "title": "", "posted": None}]
+
+    soup = BeautifulSoup(resp.text, "lxml")
+    candidates: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for a in soup.find_all("a", href=True):
+        href = str(a.get("href") or "").strip()
+        if "view.jsp" not in href or "board_seq=" not in href:
+            continue
+        title = " ".join((a.get_text() or "").split()).strip()
+        title = re.sub(r'^"+|"+$', "", title)
+        title = re.sub(r"\s*(?:재)?입찰공고\s*$", "", title).strip(' "')
+        if len(title) < 4:
+            continue
+        detail = urljoin(list_url, href)
+        if detail in seen:
+            continue
+        seen.add(detail)
+        candidates.append((title, detail))
+        if len(candidates) >= 15:
+            break
+
+    items: list[dict[str, Any]] = []
+    for title, detail in candidates:
+        posted = None
+        try:
+            dresp = requests.get(detail, headers=HEADERS, timeout=15)
+            dresp.raise_for_status()
+            m_date = re.search(
+                r"(20\d{2})[./-](\d{1,2})[./-](\d{1,2})",
+                BeautifulSoup(dresp.text, "lxml").get_text(" ", strip=True),
+            )
+            if m_date:
+                posted = (
+                    f"{m_date.group(1)}-"
+                    f"{int(m_date.group(2)):02d}-"
+                    f"{int(m_date.group(3)):02d}"
+                )
+        except requests.RequestException:
+            posted = None
+        items.append({
+            "title": title[:200],
+            "posted": posted,
             "link": detail,
             "source": "official",
         })
@@ -982,6 +1042,9 @@ def refresh_survey() -> dict[str, Any]:
         elif fetcher == "nextsec":
             official_notices = filter_period(fetch_nextsec_notices(), start, end)
             channels.append("공식(넥스트증권)")
+        elif fetcher == "lssec":
+            official_notices = filter_period(fetch_lssec_notices(), start, end)
+            channels.append("공식(LS증권)")
         elif base.get("source") == "board" and not is_aggregator_url(base_link):
             channels.append("공식게시판")
 

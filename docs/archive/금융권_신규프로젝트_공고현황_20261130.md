@@ -2,7 +2,7 @@
 
 **조사 기준일:** 2026-11-30  
 **조회기간:** 2026-10-30 ~ 2026-11-30  
-**자동갱신:** 2026-11-30 11:00:45  
+**자동갱신:** 2026-11-30 12:27:10  
 
 > 본 문서는 공개목록 자동수집(모두입찰·기관 공개목록) 결과입니다. 예산·마감·RFP·참가요건은 원문 확인 전 **확인 불가**로 표시합니다.
 
@@ -13,7 +13,7 @@
 | 항목 | 내용 |
 |---|---|
 | 조사 기준일 | 2026-11-30 |
-| 조사 대상 기관 수 | 47 |
+| 조사 대상 기관 수 | 48 |
 | 검색 방식 | 모두입찰(modoobid) 공개목록 + 기존 홈페이지 게시판 집계 유지 |
 | 목표분야 hit 공고 수 | **6** |
 | 목표분야 미해당(공고 없음 표기) | 29 |
@@ -97,6 +97,7 @@
 | 45 | 한국교직원공제회 | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
 | 46 | 은행연합회 | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
 | 47 | 넥스트증권 | [https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
+| 48 | LS증권 | [https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp](https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp) |
 
 ### 기관별 조회 결과 상세
 
@@ -136,7 +137,7 @@
 | 32 | 롯데손해보험 | 공개 게시판 미흡 · RFP PDF 게시 사례 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.lotteins.co.kr/web/C/D/cdl0220.jsp](https://www.lotteins.co.kr/web/C/D/cdl0220.jsp) |
 | 33 | 금융감독원 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(금감원) · 모두입찰(보조) | [https://www.fss.or.kr/fss/bbs/B0000191/list.do?menuNo=200222](https://www.fss.or.kr/fss/bbs/B0000191/list.do?menuNo=200222) |
 | 34 | 금융위원회 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.fsc.go.kr/no010104](https://www.fsc.go.kr/no010104) |
-| 35 | 한국은행 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786](https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786) |
+| 35 | 한국은행 | 공고 없음 (총 5건) | - | 확인 불가 | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786](https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786) |
 | 36 | 한국거래소 | 공고 없음 (총 5건) | - | 확인 불가 | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://info.krx.co.kr/board/KRX06040000T3/bbs](https://info.krx.co.kr/board/KRX06040000T3/bbs) |
 | 37 | 금융결제원 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.kftc.or.kr/notice/bidAll](https://www.kftc.or.kr/notice/bidAll) |
 | 38 | 한국예탁결제원 | 공고 없음 (총 5건) | - | 확인 불가 | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice](https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice) |
@@ -149,6 +150,7 @@
 | 45 | 한국교직원공제회 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
 | 46 | 은행연합회 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(은행연합회) | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
 | 47 | 넥스트증권 | 파생 백오피스 고도화 구축 사업 공고 | 2026-11-24 | 확인 불가 | 조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(넥스트증권) | [https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
+| 48 | LS증권 | — | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp](https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp) |
 
 ---
 
@@ -173,4 +175,4 @@
 4. 로그인·회원 전용 게시판만 있는 기관은 자동전수하지 못했으며, 링크가 기관 홈페이지 수준이면 입찰목록 URL을 아직 확보하지 못한 것입니다.
 5. 신용리스크(PD/LGD/IRB·신용평가 등)도 목표분야 키워드에 포함합니다.
 
-**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 47곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.
+**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 48곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.

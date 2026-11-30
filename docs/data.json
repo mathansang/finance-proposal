@@ -2,7 +2,7 @@
   "survey_date": "2026-11-30",
   "period_start": "2026-10-30",
   "period_end": "2026-11-30",
-  "last_refresh": "2026-11-30 11:00:45",
+  "last_refresh": "2026-11-30 12:27:10",
   "message": "갱신 완료 (2026-10-30 ~ 2026-11-30)",
   "rows": [
     {
@@ -527,11 +527,11 @@
       "no": "35",
       "company": "한국은행",
       "public_list": "Y",
-      "title": "공고 없음 (총 4건)",
+      "title": "공고 없음 (총 5건)",
       "announce_date": "-",
       "deadline": "-",
       "budget": "-",
-      "note": "조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조)",
+      "note": "조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조)",
       "link": "https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786",
       "source": "modoobid",
       "org_key": "한국은행",
@@ -733,6 +733,21 @@
       "hit": true,
       "list_link": "https://next-securities.com/content/Getcontent.do?content=4000503",
       "official_link": "https://next-securities.com/content/Getcontent.do?content=4000503"
+    },
+    {
+      "no": "48",
+      "company": "LS증권",
+      "public_list": "Y",
+      "title": "",
+      "announce_date": "-",
+      "deadline": "-",
+      "budget": "-",
+      "note": "공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30",
+      "link": "https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp",
+      "source": "board",
+      "hit": false,
+      "list_link": "https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp",
+      "official_link": "https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp"
     }
   ],
   "archives": [
@@ -777,6 +792,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-11-30 11:00:45 KST",
-  "page_version": "e068faf-20261130110045"
+  "page_updated_at": "2026-11-30 12:27:10 KST",
+  "page_version": "567a6be-20261130122710"
 }
