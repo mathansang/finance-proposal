@@ -2,7 +2,7 @@
 
 **조사 기준일:** 2026-11-30  
 **조회기간:** 2026-10-30 ~ 2026-11-30  
-**자동갱신:** 2026-11-30 10:00:32  
+**자동갱신:** 2026-11-30 11:00:45  
 
 > 본 문서는 공개목록 자동수집(모두입찰·기관 공개목록) 결과입니다. 예산·마감·RFP·참가요건은 원문 확인 전 **확인 불가**로 표시합니다.
 
@@ -13,15 +13,15 @@
 | 항목 | 내용 |
 |---|---|
 | 조사 기준일 | 2026-11-30 |
-| 조사 대상 기관 수 | 46 |
+| 조사 대상 기관 수 | 47 |
 | 검색 방식 | 모두입찰(modoobid) 공개목록 + 기존 홈페이지 게시판 집계 유지 |
-| 목표분야 hit 공고 수 | **5** |
+| 목표분야 hit 공고 수 | **6** |
 | 목표분야 미해당(공고 없음 표기) | 29 |
 | 목표분야 | 시장·신용리스크, ALM, K-ICS, IFRS, 파생·공정가치 등 |
 
 ### 핵심 결론
 
-조회기간 내 목표분야(시장·신용리스크·ALM·K-ICS·IFRS·파생·공정가치 등) **관련 공고 5건**이 자동 탐지되었습니다. 접수 가능 여부는 원문 마감일 확인이 필요합니다.
+조회기간 내 목표분야(시장·신용리스크·ALM·K-ICS·IFRS·파생·공정가치 등) **관련 공고 6건**이 자동 탐지되었습니다. 접수 가능 여부는 원문 마감일 확인이 필요합니다.
 
 ---
 
@@ -29,11 +29,12 @@
 
 | 번호 | 기관 | 사업명 | 예산 | 마감 | 분야 | 참여 방식 | 공고 링크 |
 |---|---|---|---:|---|---|---|---|
-| 1 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 확인 불가 | 2026-11-25 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
-| 2 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 | [링크](redirect-shinhan.html?boardNo=33538) |
-| 3 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 확인 불가 | 2026-11-27 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
-| 4 | 한국해양진흥공사 | 신규 신용평가시스템 구축 용역 | 확인 불가 | 2026-11-15 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
-| 5 | 한국산업은행 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 확인 불가 | 2026-11-13 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000) |
+| 1 | 넥스트증권 | 파생 백오피스 고도화 구축 사업 공고 | 확인 불가 | 확인 불가 | 확인 불가 | 확인 불가 | [링크](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
+| 2 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 확인 불가 | 2026-11-25 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
+| 3 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 확인 불가 | 2026-11-30 | 확인 불가 | 확인 불가 | [링크](redirect-shinhan.html?boardNo=33538) |
+| 4 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 확인 불가 | 2026-11-27 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
+| 5 | 한국해양진흥공사 | 신규 신용평가시스템 구축 용역 | 확인 불가 | 2026-11-15 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
+| 6 | 한국산업은행 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 확인 불가 | 2026-11-13 | 확인 불가 | 확인 불가 | [링크](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000) |
 
 ---
 
@@ -95,19 +96,20 @@
 | 44 | 한국해양진흥공사 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
 | 45 | 한국교직원공제회 | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
 | 46 | 은행연합회 | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
+| 47 | 넥스트증권 | [https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
 
 ### 기관별 조회 결과 상세
 
 | 번호 | 기관 | 사업명/결과 | 공고일 | 마감일 | 비고 | 링크 |
 |---:|---|---|---|---|---|---|
 | 1 | KB금융그룹·KB국민은행 | 공고 없음 (총 33건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://omoney.kbstar.com/quics?page=C018592](https://omoney.kbstar.com/quics?page=C018592) |
-| 2 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 2026-11-17 | 확인 불가 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(신한) | [redirect-shinhan.html?boardNo=33538](redirect-shinhan.html?boardNo=33538) |
+| 2 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 2026-11-17 | 2026-11-30 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(신한) | [redirect-shinhan.html?boardNo=33538](redirect-shinhan.html?boardNo=33538) |
 | 3 | 하나금융그룹·하나은행 | 공고 없음 (총 16건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://banking.kebhana.com/cont/news/news01/index.jsp](https://banking.kebhana.com/cont/news/news01/index.jsp) |
 | 4 | 우리금융그룹·우리은행 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.woorifis.com/kor/company/announceList](https://www.woorifis.com/kor/company/announceList) |
 | 5 | NH농협금융·NH농협은행 | 공고 없음 (총 59건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
-| 6 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | 조회기간 내 공개목록 총 42건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
+| 6 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | 조회기간 내 공개목록 총 43건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
 | 7 | 한국산업은행 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 2026-11-02 | 2026-11-13 | 조회기간 내 공개목록 총 15건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000) |
-| 8 | 한국수출입은행 | 공고 없음 (총 10건) | - | 확인 불가 | 조회기간 내 공개목록 전수 10건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030) |
+| 8 | 한국수출입은행 | 공고 없음 (총 11건) | - | 확인 불가 | 조회기간 내 공개목록 전수 11건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030) |
 | 9 | 미래에셋증권 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959](https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959) |
 | 10 | 한국투자증권 | 공개 입찰게시판 미확인 (고객공지·비공개 RFP 위주) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://securities.koreainvestment.com/main/customer/notice/Notice.jsp](https://securities.koreainvestment.com/main/customer/notice/Notice.jsp) |
 | 11 | NH투자증권 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-10-30~2026-11-30 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
@@ -146,6 +148,7 @@
 | 44 | 한국해양진흥공사 | 신규 신용평가시스템 구축 용역 | 2026-11-04 | 2026-11-15 | 조회기간 내 공개목록 총 2건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(해양진흥) · 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000) |
 | 45 | 한국교직원공제회 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
 | 46 | 은행연합회 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 공식(은행연합회) | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
+| 47 | 넥스트증권 | 파생 백오피스 고도화 구축 사업 공고 | 2026-11-24 | 확인 불가 | 조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(넥스트증권) | [https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
 
 ---
 
@@ -153,11 +156,12 @@
 
 | 순위 | 사업명 | 직접/협력 참여 | 적합도 | 판단 근거 |
 |---|---|---|---|---|
-| 1 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
-| 2 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
-| 3 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
-| 4 | 신규 신용평가시스템 구축 용역 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
-| 5 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 1 | 파생 백오피스 고도화 구축 사업 공고 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 2 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 3 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 4 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 5 | 신규 신용평가시스템 구축 용역 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
+| 6 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 확인 불가 | 자동탐지 | 키워드 매칭 · 원문·참가요건 미검증 |
 
 ---
 
@@ -169,4 +173,4 @@
 4. 로그인·회원 전용 게시판만 있는 기관은 자동전수하지 못했으며, 링크가 기관 홈페이지 수준이면 입찰목록 URL을 아직 확보하지 못한 것입니다.
 5. 신용리스크(PD/LGD/IRB·신용평가 등)도 목표분야 키워드에 포함합니다.
 
-**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 46곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.
+**검색 한계 명시:** 조사 기준일 2026-11-30, 조회기간 2026-10-30~2026-11-30, 기관 47곳. 자동수집으로 확인하지 못한 기관·사이트는 '미검색'과 동일하게 취급하지 말고 누락 가능성으로 해석해야 합니다.

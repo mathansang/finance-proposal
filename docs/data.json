@@ -2,7 +2,7 @@
   "survey_date": "2026-11-30",
   "period_start": "2026-10-30",
   "period_end": "2026-11-30",
-  "last_refresh": "2026-11-30 10:00:32",
+  "last_refresh": "2026-11-30 11:00:45",
   "message": "갱신 완료 (2026-10-30 ~ 2026-11-30)",
   "rows": [
     {
@@ -26,7 +26,7 @@
       "public_list": "Y",
       "title": "신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고",
       "announce_date": "2026-11-17",
-      "deadline": "-",
+      "deadline": "2026-11-30",
       "budget": "-",
       "note": "조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(신한)",
       "link": "redirect-shinhan.html?boardNo=33538",
@@ -89,7 +89,7 @@
       "announce_date": "2026-11-16",
       "deadline": "2026-11-27",
       "budget": "-",
-      "note": "조회기간 내 공개목록 총 42건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
+      "note": "조회기간 내 공개목록 총 43건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000",
       "source": "modoobid",
       "org_key": "중소기업은행",
@@ -117,11 +117,11 @@
       "no": "8",
       "company": "한국수출입은행",
       "public_list": "Y",
-      "title": "공고 없음 (총 10건)",
+      "title": "공고 없음 (총 11건)",
       "announce_date": "-",
       "deadline": "-",
       "budget": "-",
-      "note": "조회기간 내 공개목록 전수 10건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조)",
+      "note": "조회기간 내 공개목록 전수 11건, 목표분야 미해당 (2026-10-30~2026-11-30) · 수집우선: 모두입찰(보조)",
       "link": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030",
       "source": "modoobid",
       "org_key": "한국수출입은행",
@@ -718,6 +718,21 @@
       "hit": false,
       "list_link": "https://www.kfb.or.kr/news/info_notice.php",
       "official_link": "https://www.kfb.or.kr/news/info_notice.php"
+    },
+    {
+      "no": "47",
+      "company": "넥스트증권",
+      "public_list": "Y",
+      "title": "파생 백오피스 고도화 구축 사업 공고",
+      "announce_date": "2026-11-24",
+      "deadline": "-",
+      "budget": "-",
+      "note": "조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-10-30~2026-11-30) · 수집우선: 공식(넥스트증권)",
+      "link": "https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481",
+      "source": "board",
+      "hit": true,
+      "list_link": "https://next-securities.com/content/Getcontent.do?content=4000503",
+      "official_link": "https://next-securities.com/content/Getcontent.do?content=4000503"
     }
   ],
   "archives": [
@@ -762,6 +777,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-11-30 10:00:32 KST",
-  "page_version": "095536c-20261130100032"
+  "page_updated_at": "2026-11-30 11:00:45 KST",
+  "page_version": "e068faf-20261130110045"
 }

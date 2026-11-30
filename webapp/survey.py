@@ -97,6 +97,10 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     "IBK투자증권": {
         "url": "https://www.ibksystem.co.kr/board?brdId=BRD002",
     },
+    "넥스트증권": {
+        "url": "https://next-securities.com/content/Getcontent.do?content=4000503",
+        "fetcher": "nextsec",
+    },
     # 생명
     "삼성생명": {
         "url": "https://nepass.samsunglife.com/login",
@@ -520,6 +524,50 @@ def fetch_kobc_notices() -> list[dict[str, Any]]:
     return items
 
 
+def fetch_nextsec_notices() -> list[dict[str, Any]]:
+    """넥스트증권 고객센터 사업 공고."""
+    list_url = "https://next-securities.com/content/Getcontent.do?content=4000503"
+    try:
+        resp = requests.get(list_url, headers=HEADERS, timeout=25)
+        resp.raise_for_status()
+    except requests.RequestException as e:
+        return [{"error": str(e), "title": "", "posted": None}]
+
+    soup = BeautifulSoup(resp.text, "lxml")
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for tr in soup.find_all("tr"):
+        a = tr.find("a", href=True)
+        if not a:
+            continue
+        text = " ".join(tr.get_text(" ", strip=True).split())
+        m_date = re.search(r"(20\d{2})[./-](\d{1,2})[./-](\d{1,2})", text)
+        if not m_date:
+            continue
+        posted = (
+            f"{m_date.group(1)}-"
+            f"{int(m_date.group(2)):02d}-"
+            f"{int(m_date.group(3)):02d}"
+        )
+        title = " ".join((a.get_text() or "").split()).strip()
+        title = re.sub(r"^\[(?:재)?공고\]\s*", "", title).strip()
+        if len(title) < 4:
+            continue
+        href = str(a.get("href") or "").strip()
+        detail = urljoin("https://next-securities.com", href) if href else list_url
+        key = f"{title}|{posted}"
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({
+            "title": title[:200],
+            "posted": posted,
+            "link": detail,
+            "source": "official",
+        })
+    return items
+
+
 def fetch_kfb_notices() -> list[dict[str, Any]]:
     """은행연합회(전국은행연합회) 공지·입찰 게시판."""
     list_url = "https://www.kfb.or.kr/news/info_notice.php"
@@ -931,6 +979,9 @@ def refresh_survey() -> dict[str, Any]:
         elif fetcher == "kfb":
             official_notices = filter_period(fetch_kfb_notices(), start, end)
             channels.append("공식(은행연합회)")
+        elif fetcher == "nextsec":
+            official_notices = filter_period(fetch_nextsec_notices(), start, end)
+            channels.append("공식(넥스트증권)")
         elif base.get("source") == "board" and not is_aggregator_url(base_link):
             channels.append("공식게시판")
 
