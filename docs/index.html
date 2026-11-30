@@ -89,13 +89,12 @@
       letter-spacing: -0.01em;
       white-space: nowrap;
     }
-    th.col-no {
-      width: 12rem;
-    }
-    td.col-no {
+    th.col-no, td.col-no {
+      width: 2.75rem;
+      text-align: right;
       font-variant-numeric: tabular-nums;
-      color: var(--ink);
-      font-weight: 500;
+      color: var(--muted);
+      font-weight: 600;
       white-space: nowrap;
     }
     table.responsive td.col-no[data-label=""]::before {
@@ -103,6 +102,10 @@
     }
     table.responsive td.col-no[data-label=""] {
       grid-template-columns: minmax(0, 1fr);
+      text-align: left;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-bottom: 0.1rem;
     }
     section {
       background: var(--card);
@@ -461,12 +464,14 @@
             <thead>
               <tr>
                 <th class="col-no" aria-label="번호"></th>
+                <th>기관</th>
                 <th>링크</th>
               </tr>
             </thead>
             <tbody>
               <tr v-for="(row, i) in institutions" :key="'inst-' + i">
-                <td class="col-no" data-label="">{{ i + 1 }}. {{ row.company }}</td>
+                <td class="col-no" data-label="">{{ i + 1 }}</td>
+                <td data-label="기관">{{ row.company }}</td>
                 <td class="url" data-label="링크">
                   <a
                     v-if="institutionLink(row)"
