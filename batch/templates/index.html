@@ -190,6 +190,13 @@
       vertical-align: top;
     }
     th { color: var(--muted); font-weight: 600; }
+    th.col-date,
+    td.col-date {
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      word-break: keep-all;
+      overflow-wrap: normal;
+    }
     a {
       color: var(--accent);
       text-underline-offset: 2px;
@@ -421,8 +428,8 @@
               <tr>
                 <th>기관</th>
                 <th>사업명</th>
-                <th>공고일</th>
-                <th>마감일</th>
+                <th class="col-date">공고일</th>
+                <th class="col-date">마감일</th>
               </tr>
             </thead>
             <tbody>
@@ -462,8 +469,8 @@
                     </div>
                   </div>
                 </td>
-                <td data-label="공고일">{{ row.announce_date || "-" }}</td>
-                <td data-label="마감일">{{ displayDeadline(row.deadline) }}</td>
+                <td class="col-date" data-label="공고일">{{ row.announce_date || "-" }}</td>
+                <td class="col-date" data-label="마감일">{{ displayDeadline(row.deadline) }}</td>
               </tr>
             </tbody>
           </table>
