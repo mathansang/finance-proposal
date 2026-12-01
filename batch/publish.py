@@ -1,4 +1,8 @@
-"""변경분 commit(data_agents) + Pages 배포(finance-proposal)."""
+"""docs/ 변경분 git commit/push.
+
+- data_agents monorepo: data_agents에 커밋/푸시 후 finance-proposal 미러 배포
+- finance-proposal 단독(미러본): 이 저장소 origin에 직접 커밋/푸시 (Pages /docs)
+"""
 
 from __future__ import annotations
 
@@ -23,7 +27,7 @@ def _run(cmd: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:
     )
 
 
-def _git_root(start: Path) -> Path | None:
+def _git_toplevel(start: Path) -> Path | None:
     r = _run(["git", "rev-parse", "--show-toplevel"], start)
     if r.returncode != 0:
         return None
@@ -31,8 +35,15 @@ def _git_root(start: Path) -> Path | None:
     return Path(top) if top else None
 
 
+def is_monorepo() -> bool:
+    """data_agents 레이아웃이면 True (scripts/deploy_pages.py + proposal/)."""
+    return (AGENTS_ROOT / "scripts" / "deploy_pages.py").is_file() and (
+        AGENTS_ROOT / "proposal"
+    ).is_dir()
+
+
 def has_remote(repo: Path | None = None, name: str = "origin") -> bool:
-    root = repo or _git_root(PROPOSAL_ROOT) or AGENTS_ROOT
+    root = repo or _git_toplevel(PROPOSAL_ROOT) or PROPOSAL_ROOT
     r = _run(["git", "remote", "get-url", name], root)
     return r.returncode == 0 and bool((r.stdout or "").strip())
 
@@ -47,13 +58,35 @@ def _load_deploy_pages():
     return mod
 
 
-def _commit_to_agents(
+def _stamp_page_meta_standalone() -> dict[str, str]:
+    """finance-proposal 단독 실행 시 report 메타로 data.json stamp."""
+    # batch 패키지 경로
+    if str(PROPOSAL_ROOT) not in sys.path:
+        sys.path.insert(0, str(PROPOSAL_ROOT))
+    from batch.report import _page_build_meta  # noqa: WPS433
+
+    import json
+
+    data_path = PROPOSAL_ROOT / "docs" / "data.json"
+    meta = _page_build_meta(PROPOSAL_ROOT)
+    payload = json.loads(data_path.read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("docs/data.json 형식 오류")
+    payload.update(meta)
+    data_path.write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return meta
+
+
+def _commit_paths(
     *,
+    root: Path,
+    paths: list[str],
     message: str,
 ) -> dict[str, str | bool]:
-    """proposal 산출물/소스를 data_agents 저장소에 스테이징·커밋."""
-    root = _git_root(PROPOSAL_ROOT) or AGENTS_ROOT
-    if not (root / ".git").exists() and _run(["git", "rev-parse", "--git-dir"], root).returncode != 0:
+    if _run(["git", "rev-parse", "--git-dir"], root).returncode != 0:
         return {
             "ok": False,
             "committed": False,
@@ -61,17 +94,6 @@ def _commit_to_agents(
             "detail": f"git 저장소가 아닙니다: {root}",
         }
 
-    # Pages 산출물 + Vue 템플릿 + 배치가 갱신하는 데이터 (data_agents 기준 경로)
-    paths = [
-        "proposal/docs",
-        "proposal/batch/templates",
-        "proposal/batch/history.py",
-        "proposal/results.md",
-        "proposal/webapp/data/results.json",
-        "proposal/webapp/data/history_hits.json",
-        "proposal/webapp/survey.py",
-        "proposal/batch/seed_chatgpt_checklist.py",
-    ]
     add = _run(["git", "add", "--", *paths], root)
     if add.returncode != 0:
         return {
@@ -103,12 +125,11 @@ def _commit_to_agents(
         "ok": True,
         "committed": True,
         "pushed": False,
-        "detail": "data_agents 커밋 완료",
+        "detail": "커밋 완료",
     }
 
 
-def _push_agents() -> dict[str, str | bool]:
-    root = _git_root(PROPOSAL_ROOT) or AGENTS_ROOT
+def _push_origin(root: Path) -> dict[str, str | bool]:
     if not has_remote(root):
         return {
             "ok": True,
@@ -116,7 +137,7 @@ def _push_agents() -> dict[str, str | bool]:
             "pushed": False,
             "detail": (
                 "origin remote가 없습니다. "
-                "`git remote add origin <data_agents url>` 후 다시 --push 하세요."
+                "`git remote add origin <url>` 후 다시 --push 하세요."
             ),
         }
 
@@ -132,7 +153,7 @@ def _push_agents() -> dict[str, str | bool]:
                 "ok": True,
                 "committed": True,
                 "pushed": True,
-                "detail": "data_agents push 완료",
+                "detail": "origin push 완료",
             }
         detail = (pushed.stderr or pushed.stdout or "git push 실패").strip()
         if attempt == 0 and (
@@ -180,23 +201,58 @@ def _deploy_pages(*, message: str | None = None, stamp: bool = False) -> dict[st
     }
 
 
-def publish_docs(
-    *,
-    repo: Path | None = None,  # 호환용 (무시: 항상 data_agents 루트 사용)
-    push: bool = True,
-    message: str | None = None,
-) -> dict[str, str | bool]:
-    """
-    1) page 업데이트 시각 stamp
-    2) proposal 변경을 data_agents에 커밋
-    3) push=True 이면 data_agents origin push + finance-proposal Pages 배포
+def _publish_standalone(*, push: bool, message: str) -> dict[str, str | bool]:
+    """finance-proposal(또는 proposal 단독 git)에서 실행."""
+    root = _git_toplevel(PROPOSAL_ROOT) or PROPOSAL_ROOT
+    try:
+        meta = _stamp_page_meta_standalone()
+    except Exception as e:  # noqa: BLE001
+        return {
+            "ok": False,
+            "committed": False,
+            "pushed": False,
+            "detail": f"page meta stamp 실패: {e}",
+        }
 
-    Returns:
-        ok, committed, pushed, detail
-    """
-    del repo  # API 호환
-    msg = message or "docs: update finance bid survey (daily batch)"
+    paths = [
+        "docs",
+        "batch/templates",
+        "batch/history.py",
+        "results.md",
+        "webapp/data/results.json",
+        "webapp/data/history_hits.json",
+        "webapp/survey.py",
+        "batch/seed_chatgpt_checklist.py",
+        ".github/workflows/daily-survey.yml",
+    ]
+    commit_result = _commit_paths(root=root, paths=paths, message=message)
+    if not commit_result["ok"]:
+        return commit_result
 
+    detail_parts = [
+        str(commit_result["detail"]),
+        f"page_updated_at={meta.get('page_updated_at')}",
+    ]
+    if not push:
+        return {
+            "ok": True,
+            "committed": bool(commit_result["committed"]),
+            "pushed": False,
+            "detail": " | ".join(detail_parts) + " (--push 미사용)",
+        }
+
+    pushed = _push_origin(root)
+    detail_parts.append(str(pushed["detail"]))
+    return {
+        "ok": bool(pushed["ok"]),
+        "committed": bool(commit_result["committed"]),
+        "pushed": bool(pushed.get("pushed")),
+        "detail": " | ".join(detail_parts),
+    }
+
+
+def _publish_monorepo(*, push: bool, message: str) -> dict[str, str | bool]:
+    """data_agents/proposal 에서 실행."""
     try:
         meta = _load_deploy_pages().stamp_page_meta()
     except Exception as e:  # noqa: BLE001
@@ -207,25 +263,35 @@ def publish_docs(
             "detail": f"page meta stamp 실패: {e}",
         }
 
-    commit_result = _commit_to_agents(message=msg)
+    root = _git_toplevel(PROPOSAL_ROOT) or AGENTS_ROOT
+    paths = [
+        "proposal/docs",
+        "proposal/batch/templates",
+        "proposal/batch/history.py",
+        "proposal/results.md",
+        "proposal/webapp/data/results.json",
+        "proposal/webapp/data/history_hits.json",
+        "proposal/webapp/survey.py",
+        "proposal/batch/seed_chatgpt_checklist.py",
+        "proposal/.github/workflows/daily-survey.yml",
+    ]
+    commit_result = _commit_paths(root=root, paths=paths, message=message)
     if not commit_result["ok"]:
         return commit_result
 
+    parts = [
+        str(commit_result["detail"]),
+        f"page_updated_at={meta.get('page_updated_at')}",
+    ]
     if not push:
-        if commit_result["committed"]:
-            commit_result["detail"] = (
-                f"커밋 완료 (--push 미사용); page_updated_at={meta.get('page_updated_at')}"
-            )
-        return commit_result
+        return {
+            "ok": True,
+            "committed": bool(commit_result["committed"]),
+            "pushed": False,
+            "detail": " | ".join(parts) + " (--push 미사용)",
+        }
 
-    parts: list[str] = []
-    if commit_result["committed"]:
-        parts.append(str(commit_result["detail"]))
-    elif commit_result["detail"]:
-        parts.append(str(commit_result["detail"]))
-    parts.append(f"page_updated_at={meta.get('page_updated_at')}")
-
-    agents_push = _push_agents()
+    agents_push = _push_origin(root)
     parts.append(str(agents_push["detail"]))
     if not agents_push["ok"]:
         return {
@@ -235,8 +301,7 @@ def publish_docs(
             "detail": " | ".join(parts),
         }
 
-    # 이미 stamp·commit 했으므로 배포 시 재stamp 하지 않음
-    pages = _deploy_pages(message=f"pages: {msg}", stamp=False)
+    pages = _deploy_pages(message=f"pages: {message}", stamp=False)
     parts.append(str(pages["detail"]))
     return {
         "ok": bool(pages["ok"]),
@@ -244,3 +309,22 @@ def publish_docs(
         "pushed": bool(agents_push.get("pushed") or pages.get("pushed")),
         "detail": " | ".join(parts),
     }
+
+
+def publish_docs(
+    *,
+    repo: Path | None = None,
+    push: bool = True,
+    message: str | None = None,
+) -> dict[str, str | bool]:
+    """
+    docs/ 등 변경을 커밋하고, push=True면 origin(및 monorepo면 Pages 미러)에 반영.
+
+    Returns:
+        ok, committed, pushed, detail
+    """
+    del repo  # API 호환
+    msg = message or "docs: update finance bid survey (daily batch)"
+    if is_monorepo():
+        return _publish_monorepo(push=push, message=msg)
+    return _publish_standalone(push=push, message=msg)
