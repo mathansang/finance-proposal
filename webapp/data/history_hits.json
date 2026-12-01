@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 09:59:24",
+  "updated_at": "2026-12-01 10:03:48",
   "window_years": 6,
   "cutoff_date": "2020-12-01",
   "added": 0,
@@ -1484,6 +1484,7 @@
       "deadline": "-",
       "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=129778&bbsMode=view",
       "keywords": [
+        "RWA",
         "신용리스크"
       ],
       "first_seen": "2026-11-30",
@@ -1861,7 +1862,8 @@
       "deadline": "-",
       "link": "https://omoney.kbstar.com/quics?page=C018592",
       "keywords": [
-        "시장리스크"
+        "시장리스크",
+        "RWA"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
@@ -1874,7 +1876,8 @@
       "deadline": "-",
       "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=112665&bbsMode=view",
       "keywords": [
-        "시장리스크"
+        "시장리스크",
+        "RWA"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"

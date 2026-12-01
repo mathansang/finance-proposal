@@ -55,6 +55,7 @@ def matched_display_keywords(title: str) -> list[str]:
         "리스크맵": "리스크관리",
         "Risk-Map": "리스크관리",
         "Risk Map": "리스크관리",
+        "위험가중자산": "RWA",
     }
     found: list[str] = []
     seen: set[str] = set()
@@ -167,8 +168,11 @@ def merge_history_hits(
             announce = str(raw.get("announce_date") or "")
             iid = _item_key(company, title, announce)
             raw = {**raw, "id": iid}
-        if "keywords" not in raw or not raw.get("keywords"):
-            raw = {**raw, "keywords": matched_display_keywords(str(raw.get("title") or ""))}
+        # 목표 키워드 목록 변경 시 제목 기준으로 재매칭
+        raw = {
+            **raw,
+            "keywords": matched_display_keywords(str(raw.get("title") or "")),
+        }
         by_id[iid] = raw
 
     added = 0

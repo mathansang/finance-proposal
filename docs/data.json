@@ -885,6 +885,7 @@
   "target_keywords": [
     "시장리스크",
     "FRTB",
+    "RWA",
     "ALM",
     "K-ICS",
     "IFRS",
@@ -909,6 +910,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-12-01 09:59:24 KST",
-  "page_version": "32bf114-20261201095924"
+  "page_updated_at": "2026-12-01 10:03:48 KST",
+  "page_version": "af54855-20261201100348"
 }
