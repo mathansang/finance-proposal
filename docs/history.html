@@ -236,7 +236,7 @@
             class="kw-chip"
             :class="{ 'is-on': selected.includes(kw) }"
             @click="toggle(kw)"
-          >{{ kw }}</button>
+          >{{ kw }}({{ keywordCounts[kw] || 0 }})</button>
         </div>
         <div class="kw-actions">
           <button type="button" @click="clearSelected" v-if="selected.length">선택 해제</button>
@@ -309,6 +309,19 @@
         const selected = ref([]);
 
         const keywords = computed(() => payload.value?.target_keywords || []);
+        const keywordCounts = computed(() => {
+          const counts = Object.create(null);
+          for (const kw of keywords.value) counts[kw] = 0;
+          for (const row of payload.value?.items || []) {
+            const seen = new Set();
+            for (const k of row.keywords || []) {
+              if (!(k in counts) || seen.has(k)) continue;
+              seen.add(k);
+              counts[k] += 1;
+            }
+          }
+          return counts;
+        });
         const filtered = computed(() => {
           const items = (payload.value?.items || []).slice();
           items.sort((a, b) => announceSortKey(b.announce_date) - announceSortKey(a.announce_date));
@@ -351,6 +364,7 @@
           error,
           selected,
           keywords,
+          keywordCounts,
           filtered,
           toggle,
           clearSelected,
