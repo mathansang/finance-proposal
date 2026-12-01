@@ -2,7 +2,7 @@
   "survey_date": "2026-12-01",
   "period_start": "2026-11-01",
   "period_end": "2026-12-01",
-  "last_refresh": "2026-12-01 09:46:51",
+  "last_refresh": "2026-12-01 09:52:40",
   "message": "갱신 완료 (2026-11-01 ~ 2026-12-01)",
   "rows": [
     {
@@ -87,7 +87,7 @@
       "public_list": "Y",
       "title": "여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅",
       "announce_date": "2026-11-16",
-      "deadline": "2026-11-27",
+      "deadline": "2026-11-16",
       "budget": "-",
       "note": "조회기간 내 공개목록 총 37건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000",
@@ -103,7 +103,7 @@
       "public_list": "Y",
       "title": "한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정",
       "announce_date": "2026-11-02",
-      "deadline": "2026-11-13",
+      "deadline": "2026-11-02",
       "budget": "-",
       "note": "조회기간 내 공개목록 총 13건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000",
@@ -725,7 +725,7 @@
       "public_list": "Y",
       "title": "파생 백오피스 고도화 구축 사업 공고",
       "announce_date": "2026-11-24",
-      "deadline": "-",
+      "deadline": "2026-11-27",
       "budget": "-",
       "note": "조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 공식(넥스트증권)",
       "link": "https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481",
@@ -909,6 +909,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-12-01 09:48:04 KST",
-  "page_version": "78f1622-20261201094804"
+  "page_updated_at": "2026-12-01 09:52:40 KST",
+  "page_version": "ce0d7c0-20261201095240"
 }

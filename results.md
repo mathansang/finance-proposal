@@ -11,8 +11,8 @@
 | 3 | 하나금융그룹·하나은행 | Y | 공고 없음 (총 16건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://banking.kebhana.com/cont/news/news01/index.jsp |
 | 4 | 우리금융그룹·우리은행 | Y | 공고 없음 (총 7건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://www.woorifis.com/kor/company/announceList |
 | 5 | NH농협금융·NH농협은행 | Y | 공고 없음 (총 59건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://www.nonghyup.com/ecenter/bid/bidList.do |
-| 6 | IBK기업은행 | Y | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | - | 조회기간 내 공개목록 총 37건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000 |
-| 7 | 한국산업은행 | Y | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 2026-11-02 | 2026-11-13 | - | 조회기간 내 공개목록 총 13건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000 |
+| 6 | IBK기업은행 | Y | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-16 | - | 조회기간 내 공개목록 총 37건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000 |
+| 7 | 한국산업은행 | Y | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 2026-11-02 | 2026-11-02 | - | 조회기간 내 공개목록 총 13건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000 |
 | 8 | 한국수출입은행 | Y | 공고 없음 (총 14건) | - | - | - | 조회기간 내 공개목록 전수 14건, 목표분야 미해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) | https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030 |
 | 9 | 미래에셋증권 | Y | 공고 없음 (총 0건) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959 |
 | 10 | 한국투자증권 | Y | 공개 입찰게시판 미확인 (고객공지·비공개 RFP 위주) | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://securities.koreainvestment.com/main/customer/notice/Notice.jsp |
@@ -52,7 +52,7 @@
 | 44 | 한국해양진흥공사 | Y | 신규 신용평가시스템 구축 용역 | 2026-11-04 | 2026-11-15 | - | 조회기간 내 공개목록 총 2건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 공식(해양진흥) · 모두입찰(보조) · 나라장터(원문) | https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783501&bidPbancOrd=000 |
 | 45 | 한국교직원공제회 | Y | 공고 없음 (총 3건) | - | - | - | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-11-01~2026-12-01) · 수집우선: 모두입찰(보조) | https://www.ktcu.or.kr/IN/IPW-INE-100201 |
 | 46 | 은행연합회 | Y | 공고 없음 (총 3건) | - | - | - | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-11-01~2026-12-01) · 수집우선: 공식(은행연합회) | https://www.kfb.or.kr/news/info_notice.php |
-| 47 | 넥스트증권 | Y | 파생 백오피스 고도화 구축 사업 공고 | 2026-11-24 | - | - | 조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 공식(넥스트증권) | https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481 |
+| 47 | 넥스트증권 | Y | 파생 백오피스 고도화 구축 사업 공고 | 2026-11-24 | 2026-11-27 | - | 조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-11-01~2026-12-01) · 수집우선: 공식(넥스트증권) | https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481 |
 | 48 | LS증권 | Y |  | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp |
 | 49 | 수협은행 | Y | 공고 없음 | - | - | - | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-01~2026-12-01 | https://suhyup.co.kr/bbs/suhyup/23/artclList.do |
 | 50 | 신한카드 | N |  | - | - | - |  | https://www.shinhancard.com |

@@ -413,7 +413,8 @@ def period_last_month(today: date | None = None) -> tuple[date, date]:
 
 
 def _parse_date(text: str) -> date | None:
-    m = re.search(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})", text)
+    # 2026-11-27 / 2026.11.27 / 2026. 11. 27 (점·하이픈 뒤 공백 허용)
+    m = re.search(r"(20\d{2})\s*[-./]\s*(\d{1,2})\s*[-./]\s*(\d{1,2})", text)
     if not m:
         return None
     try:
@@ -816,6 +817,8 @@ def parse_deadline_from_text(text: str) -> str | None:
     if not text:
         return None
     compact = re.sub(r"[ \t]+", " ", text)
+    # 일정 표는 줄 단위로도 본다 (날짜 먼저 / 키워드 먼저 모두)
+    lines = [ln.strip() for ln in re.split(r"[\n\r]+", compact) if ln.strip()]
 
     # 모두입찰 라벨: 마감일 2026-11-26 / 마감일 —
     m = re.search(r"마감일\s*(?:\||:|：)?\s*([^\n|]{1,24})", compact)
@@ -835,18 +838,42 @@ def parse_deadline_from_text(text: str) -> str | None:
     if m:
         return _fmt_deadline(_fmt_ymd(m.group(1), m.group(2), m.group(3)), m.group(4), m.group(5))
 
-    # 점/하이픈 + 시각: 마감 2026.11.04.(수) 18:00
+    # 점/하이픈 + 시각: 마감 2026.11.04.(수) 18:00 / 2026. 11. 27
     m = re.search(
         r"(?:제출기한|접수\s*마감|입찰\s*마감|투찰\s*마감|마감일(?:시)?|마감)\s*[:：]?\s*"
-        r"(20\d{2})[./-](\d{1,2})[./-](\d{1,2})"
+        r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})"
         r"(?:[.\s]*\([^)]*\))?\s*(?:(\d{1,2}):(\d{2}))?",
         compact,
     )
     if m:
         return _fmt_deadline(_fmt_ymd(m.group(1), m.group(2), m.group(3)), m.group(4), m.group(5))
 
+    # 날짜 먼저 + 마감/제출 키워드
+    # 예: 2026. 11. 27(금): 제안서 제출/ 입찰 마감(15시)
+    date_then_due = re.compile(
+        r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})"
+        r"(?:\s*\([^)]*\))?\s*[:：]?\s*"
+        r".{0,80}?(?:제안서\s*제출|제출기한|입찰\s*마감|접수\s*마감|투찰\s*마감|마감일(?:시)?)",
+        re.DOTALL,
+    )
+    found_dates: list[str] = []
+    for ln in lines:
+        m = date_then_due.search(ln)
+        if m:
+            found_dates.append(_fmt_ymd(m.group(1), m.group(2), m.group(3)))
+    if not found_dates:
+        m = date_then_due.search(compact)
+        if m:
+            found_dates.append(_fmt_ymd(m.group(1), m.group(2), m.group(3)))
+    if found_dates:
+        # 추진일정에 공고일·마감이 같이 있으면 마지막(보통 마감) 사용
+        return found_dates[-1]
+
     # 개찰일 대용 (마감 비공개일 때) — 날짜만 표시
-    m = re.search(r"개찰일\s*(?:\||:|：)?\s*(20\d{2}[-./]\d{1,2}[-./]\d{1,2})", compact)
+    m = re.search(
+        r"개찰일\s*(?:\||:|：)?\s*(20\d{2}\s*[-./]\s*\d{1,2}\s*[-./]\s*\d{1,2})",
+        compact,
+    )
     if m:
         d = _parse_date(m.group(1))
         if d:
