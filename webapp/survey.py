@@ -812,74 +812,183 @@ def _fmt_deadline(ymd: str, hour: str | int | None = None, minute: str | int | N
     return ymd
 
 
+# 마감·제출 계열 (점수 높을수록 우선). 개찰은 최후 수단.
+_DUE_KEYWORD_SCORES: list[tuple[str, int]] = [
+    (r"투찰\s*마감(?:일(?:시)?)?", 100),
+    (r"입찰\s*마감(?:일(?:시)?)?", 100),
+    (r"접수\s*마감(?:일(?:시)?)?", 95),
+    (r"제안서?\s*제출(?:\s*마감)?", 95),
+    (r"제출\s*기한", 95),
+    (r"제출\s*마감(?:일(?:시)?)?", 95),
+    (r"마감\s*일(?:시)?", 90),
+    (r"마감\s*시한", 90),
+    (r"마감", 70),
+    (r"개찰\s*일(?:시)?", 40),
+    (r"개찰", 35),
+]
+
+
+def _deadline_body_text(text: str) -> str:
+    """이전글/다음글·목록 등 본문 밖 노이즈를 잘라낸다."""
+    cut = re.split(
+        r"(?:^|\n)\s*(?:이전\s*글|다음\s*글|이전글|다음글|목록\s*보기|게시글\s*목록)\b",
+        text,
+        maxsplit=1,
+    )[0]
+    return cut
+
+
+def _deadline_keyword_score(fragment: str) -> int:
+    best = 0
+    for pat, score in _DUE_KEYWORD_SCORES:
+        if re.search(pat, fragment):
+            best = max(best, score)
+    return best
+
+
+def _ymd_from_match_groups(y: str, m: str, d: str) -> str | None:
+    try:
+        return date(int(y), int(m), int(d)).isoformat()
+    except ValueError:
+        return None
+
+
 def parse_deadline_from_text(text: str) -> str | None:
-    """상세 본문/텍스트에서 마감·제출기한·개찰일 추출."""
+    """상세 본문/텍스트에서 마감·제출기한·개찰일 추출.
+
+    지원 예:
+    - 마감일 2026-11-26 / 마감일시: 2026.11.27 15:00
+    - 입찰 마감: 2026년 11월 27일(금) 15시
+    - 2026. 11. 27(금): 제안서 제출/ 입찰 마감(15시)
+    - 2026년 11월 27일까지 접수 / ~ 2026.11.27. 17:00까지
+    """
     if not text:
         return None
-    compact = re.sub(r"[ \t]+", " ", text)
-    # 일정 표는 줄 단위로도 본다 (날짜 먼저 / 키워드 먼저 모두)
-    lines = [ln.strip() for ln in re.split(r"[\n\r]+", compact) if ln.strip()]
 
-    # 모두입찰 라벨: 마감일 2026-11-26 / 마감일 —
-    m = re.search(r"마감일\s*(?:\||:|：)?\s*([^\n|]{1,24})", compact)
-    if m:
-        raw = m.group(1).strip()
+    body = _deadline_body_text(text)
+    compact = re.sub(r"[ \t]+", " ", body)
+    lines = [ln.strip() for ln in re.split(r"[\n\r]+", compact) if ln.strip()]
+    # 줄이 과도하게 길면(한 줄 HTML) 문장 단위로도 쪼갠다
+    if len(lines) <= 2 and len(compact) > 240:
+        lines = [p.strip() for p in re.split(r"(?<=[.\u3002])\s+|\s*[;/|]\s*", compact) if p.strip()]
+
+    candidates: list[tuple[int, str]] = []  # (score, ymd)
+
+    def add(ymd: str | None, score: int) -> None:
+        if not ymd or score <= 0:
+            return
+        candidates.append((score, ymd))
+
+    # 1) 라벨 뒤 자유 텍스트 날짜: 마감일|마감일시|제출기한 …
+    label = re.compile(
+        r"(?P<label>투찰\s*마감(?:일(?:시)?)?|입찰\s*마감(?:일(?:시)?)?|접수\s*마감(?:일(?:시)?)?|"
+        r"제안서?\s*제출(?:\s*마감)?|제출\s*기한|제출\s*마감(?:일(?:시)?)?|"
+        r"마감\s*일(?:시)?|마감\s*시한|마감일|개찰\s*일(?:시)?|개찰일)"
+        r"\s*(?:\||:|：|=)?\s*(?P<raw>[^\n|]{1,40})"
+    )
+    for m in label.finditer(compact):
+        score = _deadline_keyword_score(m.group("label"))
+        raw = m.group("raw").strip()
+        if re.fullmatch(r"[-—–−ㅡ]+", raw) or raw in ("없음", "해당없음", "미정"):
+            continue
         d = _parse_date(raw)
         if d:
-            return d.isoformat()
+            add(d.isoformat(), score + 5)
 
-    # 한글 제출기한/마감: 2026년 11월 30일(월) 17시
-    m = re.search(
-        r"(?:제출기한|접수\s*마감|입찰\s*마감|투찰\s*마감|제안서\s*제출|마감일(?:시)?|마감)\s*[:：]?\s*"
+    # 2) 키워드 → 한글 년월일
+    kw_kor = re.compile(
+        r"(?P<kw>투찰\s*마감(?:일(?:시)?)?|입찰\s*마감(?:일(?:시)?)?|접수\s*마감(?:일(?:시)?)?|"
+        r"제안서?\s*제출(?:\s*마감)?|제출\s*기한|제출\s*마감(?:일(?:시)?)?|"
+        r"마감\s*일(?:시)?|마감\s*시한|마감|개찰\s*일(?:시)?|개찰)"
+        r"\s*[:：]?\s*"
         r"(20\d{2})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일"
-        r"(?:\s*\([^)]*\))?\s*(?:(\d{1,2})\s*시(?:\s*(\d{1,2})\s*분)?)?",
-        compact,
     )
-    if m:
-        return _fmt_deadline(_fmt_ymd(m.group(1), m.group(2), m.group(3)), m.group(4), m.group(5))
+    for m in kw_kor.finditer(compact):
+        add(_ymd_from_match_groups(m.group(2), m.group(3), m.group(4)), _deadline_keyword_score(m.group("kw")))
 
-    # 점/하이픈 + 시각: 마감 2026.11.04.(수) 18:00 / 2026. 11. 27
-    m = re.search(
-        r"(?:제출기한|접수\s*마감|입찰\s*마감|투찰\s*마감|마감일(?:시)?|마감)\s*[:：]?\s*"
+    # 3) 키워드 → 점/하이픈 날짜
+    kw_dot = re.compile(
+        r"(?P<kw>투찰\s*마감(?:일(?:시)?)?|입찰\s*마감(?:일(?:시)?)?|접수\s*마감(?:일(?:시)?)?|"
+        r"제안서?\s*제출(?:\s*마감)?|제출\s*기한|제출\s*마감(?:일(?:시)?)?|"
+        r"마감\s*일(?:시)?|마감\s*시한|마감|개찰\s*일(?:시)?|개찰)"
+        r"\s*[:：]?\s*"
         r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})"
-        r"(?:[.\s]*\([^)]*\))?\s*(?:(\d{1,2}):(\d{2}))?",
-        compact,
     )
-    if m:
-        return _fmt_deadline(_fmt_ymd(m.group(1), m.group(2), m.group(3)), m.group(4), m.group(5))
+    for m in kw_dot.finditer(compact):
+        add(_ymd_from_match_groups(m.group(2), m.group(3), m.group(4)), _deadline_keyword_score(m.group("kw")))
 
-    # 날짜 먼저 + 마감/제출 키워드
-    # 예: 2026. 11. 27(금): 제안서 제출/ 입찰 마감(15시)
-    date_then_due = re.compile(
+    # 4) 날짜 먼저 + 마감/제출 키워드 (추진일정 불릿)
+    #    2026. 11. 27(금): 제안서 제출/ 입찰 마감(15시)
+    #    2026년 11월 27일(금) 제안서 제출
+    date_then_due_dot = re.compile(
         r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})"
+        r"(?:[.\s]*\([^)]*\))?\s*[:：]?\s*"
+        r"(?P<rest>.{0,100})"
+    )
+    date_then_due_kor = re.compile(
+        r"(20\d{2})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일"
         r"(?:\s*\([^)]*\))?\s*[:：]?\s*"
-        r".{0,80}?(?:제안서\s*제출|제출기한|입찰\s*마감|접수\s*마감|투찰\s*마감|마감일(?:시)?)",
-        re.DOTALL,
+        r"(?P<rest>.{0,100})"
     )
-    found_dates: list[str] = []
     for ln in lines:
-        m = date_then_due.search(ln)
-        if m:
-            found_dates.append(_fmt_ymd(m.group(1), m.group(2), m.group(3)))
-    if not found_dates:
-        m = date_then_due.search(compact)
-        if m:
-            found_dates.append(_fmt_ymd(m.group(1), m.group(2), m.group(3)))
-    if found_dates:
-        # 추진일정에 공고일·마감이 같이 있으면 마지막(보통 마감) 사용
-        return found_dates[-1]
+        # 공고만 있는 줄은 제외
+        if re.search(r"입찰\s*공고|공고일|게시일", ln) and not re.search(
+            r"마감|제출|기한|개찰|접수", ln
+        ):
+            continue
+        for rx in (date_then_due_dot, date_then_due_kor):
+            m = rx.search(ln)
+            if not m:
+                continue
+            score = _deadline_keyword_score(m.group("rest"))
+            if score <= 0:
+                continue
+            add(_ymd_from_match_groups(m.group(1), m.group(2), m.group(3)), score)
 
-    # 개찰일 대용 (마감 비공개일 때) — 날짜만 표시
-    m = re.search(
-        r"개찰일\s*(?:\||:|：)?\s*(20\d{2}\s*[-./]\s*\d{1,2}\s*[-./]\s*\d{1,2})",
-        compact,
+    # 5) '~ 날짜 까지' / '날짜까지 접수·제출'
+    until_pat = re.compile(
+        r"(?:~|-|～)?\s*"
+        r"(?:(?P<y1>20\d{2})\s*[./-]\s*(?P<m1>\d{1,2})\s*[./-]\s*(?P<d1>\d{1,2})"
+        r"|(?P<y2>20\d{2})\s*년\s*(?P<m2>\d{1,2})\s*월\s*(?P<d2>\d{1,2})\s*일)"
+        r"(?:[.\s]*\([^)]*\))?\s*"
+        r"(?:(?P<h>\d{1,2})\s*[:：시]\s*(?P<min>\d{1,2})?\s*분?)?\s*"
+        r"까지(?:\s*(?:접수|제출|마감|투찰|입찰))?"
     )
-    if m:
-        d = _parse_date(m.group(1))
-        if d:
-            return d.isoformat()
+    for m in until_pat.finditer(compact):
+        y = m.group("y1") or m.group("y2")
+        mo = m.group("m1") or m.group("m2")
+        d = m.group("d1") or m.group("d2")
+        # 주변에 마감 맥락이 있으면 가산
+        start = max(0, m.start() - 30)
+        end = min(len(compact), m.end() + 20)
+        ctx = compact[start:end]
+        score = 60 + min(30, _deadline_keyword_score(ctx))
+        add(_ymd_from_match_groups(y, mo, d), score)
 
-    return None
+    # 6) 기간 끝날짜: 마감/접수 맥락의 2026.11.24 ~ 2026.11.27
+    range_pat = re.compile(
+        r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})\s*"
+        r"(?:~|-|～|부터)\s*"
+        r"(20\d{2})\s*[./-]\s*(\d{1,2})\s*[./-]\s*(\d{1,2})"
+    )
+    for m in range_pat.finditer(compact):
+        start = max(0, m.start() - 40)
+        end = min(len(compact), m.end() + 40)
+        ctx = compact[start:end]
+        score = _deadline_keyword_score(ctx)
+        if score <= 0 and not re.search(r"접수|제출|기간|일정", ctx):
+            continue
+        add(_ymd_from_match_groups(m.group(4), m.group(5), m.group(6)), max(score, 55))
+
+    if not candidates:
+        return None
+
+    # 개찰만 있으면 쓰되, 마감·제출 후보가 있으면 개찰 제외
+    strong = [c for c in candidates if c[0] >= 70]
+    pool = strong or candidates
+    # 동점 시 더 늦은 날짜(통상 마감) 우선
+    pool.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    return pool[0][1]
 
 
 def normalize_deadline(value: Any) -> str:
