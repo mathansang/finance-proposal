@@ -4,8 +4,8 @@ name: daily-survey
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
-      timezone: "Asia/Seoul"
+    # 임시 5분 간격 UTC (발화 확인 후 원복)
+    - cron: "0,5,10,15,20,25,30,35,40,45,50,55 * * * *"
   workflow_dispatch:
 
 permissions:

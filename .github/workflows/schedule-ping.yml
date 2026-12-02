@@ -1,10 +1,10 @@
-# Fresh scheduler probe. Uses timezone-aware cron (Asia/Seoul), every 5 minutes.
+# Scheduler probe — UTC explicit minutes, no timezone key.
 name: schedule-ping
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
-      timezone: "Asia/Seoul"
+    # every 5 min UTC (:00,:05,...) — same wall clock as KST+9
+    - cron: "0,5,10,15,20,25,30,35,40,45,50,55 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "schedule-ping ok"
-          echo "event=${{ github.event_name }}"
-          echo "utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          echo "actor=${{ github.actor }}"
+          echo "schedule-ping ok event=${{ github.event_name }} actor=${{ github.actor }}"
+          date -u +%Y-%m-%dT%H:%M:%SZ
