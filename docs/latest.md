@@ -2,7 +2,7 @@
 
 **조사 기준일:** 2026-12-02  
 **조회기간:** 2026-11-02 ~ 2026-12-02  
-**자동갱신:** 2026-12-02 15:32:42  
+**자동갱신:** 2026-12-02 10:35:17  
 
 > 본 문서는 공개목록 자동수집(모두입찰·기관 공개목록) 결과입니다. 예산·마감·RFP·참가요건은 원문 확인 전 **확인 불가**로 표시합니다.
 
@@ -115,9 +115,9 @@
 | 3 | 하나금융그룹·하나은행 | 공고 없음 (총 16건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://banking.kebhana.com/cont/news/news01/index.jsp](https://banking.kebhana.com/cont/news/news01/index.jsp) |
 | 4 | 우리금융그룹·우리은행 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://www.woorifis.com/kor/company/announceList](https://www.woorifis.com/kor/company/announceList) |
 | 5 | NH농협금융·NH농협은행 | 공고 없음 (총 59건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
-| 6 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | 조회기간 내 공개목록 총 39건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
+| 6 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | 조회기간 내 공개목록 총 38건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
 | 7 | 한국산업은행 | 한국산업은행 위험회피회계 및 FVO 적용 대상 원·외화 산금채 가격평가기관 선정 | 2026-11-02 | 2026-11-13 | 조회기간 내 공개목록 총 14건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01802616&bidPbancOrd=000) |
-| 8 | 한국수출입은행 | 공고 없음 (총 16건) | - | 확인 불가 | 조회기간 내 공개목록 전수 16건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030) |
+| 8 | 한국수출입은행 | 공고 없음 (총 15건) | - | 확인 불가 | 조회기간 내 공개목록 전수 15건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030) |
 | 9 | 미래에셋증권 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959](https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959) |
 | 10 | 한국투자증권 | 공개 입찰게시판 미확인 (고객공지·비공개 RFP 위주) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://securities.koreainvestment.com/main/customer/notice/Notice.jsp](https://securities.koreainvestment.com/main/customer/notice/Notice.jsp) |
 | 11 | NH투자증권 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-02~2026-12-02 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
@@ -148,7 +148,7 @@
 | 36 | 한국거래소 | 공고 없음 (총 5건) | - | 확인 불가 | 조회기간 내 공개목록 전수 5건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://info.krx.co.kr/board/KRX06040000T3/bbs](https://info.krx.co.kr/board/KRX06040000T3/bbs) |
 | 37 | 금융결제원 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.kftc.or.kr/notice/bidAll](https://www.kftc.or.kr/notice/bidAll) |
 | 38 | 한국예탁결제원 | 공고 없음 (총 6건) | - | 확인 불가 | 조회기간 내 공개목록 전수 6건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice](https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice) |
-| 39 | 예금보험공사 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do](https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do) |
+| 39 | 예금보험공사 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do](https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do) |
 | 40 | 한국자산관리공사 | 공고 없음 (총 7건) | - | 확인 불가 | 조회기간 내 공개목록 전수 7건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480](https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480) |
 | 41 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-26 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
 | 42 | 신용보증기금 | 공고 없음 (총 10건) | - | 확인 불가 | 조회기간 내 공개목록 전수 10건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030) |
