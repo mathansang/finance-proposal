@@ -461,20 +461,14 @@
         <div class="section-head">
           <h2>{{ viewMode === 'all' ? '전체 공고 (추출 전)' : '목표분야 해당 공고' }}</h2>
           <div class="section-count">
-            <strong>{{ hits.length }}</strong>
-            <button
-              type="button"
-              class="count-link"
-              :class="{ 'is-active': viewMode === 'hits' }"
-              @click="viewMode = 'hits'"
-            >Items</button>
+            <strong>{{ listRows.length }}</strong>
+            <span>Items</span>
             <span class="count-sep">/</span>
             <button
               type="button"
               class="count-link"
-              :class="{ 'is-active': viewMode === 'all' }"
-              @click="viewMode = 'all'"
-            >전체</button>
+              @click="viewMode = viewMode === 'all' ? 'hits' : 'all'"
+            >{{ viewMode === 'all' ? '필터' : '전체' }}</button>
           </div>
         </div>
         <div class="table-wrap">

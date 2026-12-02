@@ -330,15 +330,20 @@ def upgrade_notice_to_g2b(notice: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-def upgrade_target_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """목표분야 hit만 나라장터 원문 링크로 교체."""
+def upgrade_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """중계 링크를 나라장터 원문 링크로 교체 (전체 공고, 목표분야 여부와 무관)."""
     out: list[dict[str, Any]] = []
     for n in notices:
-        if _is_target(str(n.get("title") or "")) and is_aggregator_url(n.get("link")):
+        if is_aggregator_url(n.get("link")):
             out.append(upgrade_notice_to_g2b(n))
         else:
             out.append(n)
     return out
+
+
+def upgrade_target_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """하위호환: 전체 공고에 나라장터 승격 적용."""
+    return upgrade_notices_to_g2b(notices)
 
 
 # 페이지 '목표분야 판별'에 노출하는 기준 키워드와 동일하게 유지
@@ -1291,9 +1296,9 @@ def refresh_survey() -> dict[str, Any]:
                 secondary_notices.extend(filter_period(fetch_modoobid(k), start, end))
             if secondary_notices:
                 channels.append("모두입찰(보조)")
-                # 공공기관: 중계 hit → 나라장터 원문 링크로 승격
+                # 공공기관: 중계 공고 전부 → 나라장터 원문 링크로 승격
                 if prefer_g2b:
-                    secondary_notices = upgrade_target_notices_to_g2b(secondary_notices)
+                    secondary_notices = upgrade_notices_to_g2b(secondary_notices)
                     if any(n.get("source") == "g2b" for n in secondary_notices):
                         channels.append("나라장터(원문)")
 
@@ -1313,7 +1318,13 @@ def refresh_survey() -> dict[str, Any]:
                     row["link"] = list_link
                     if is_aggregator_url(row.get("link")) and official_url:
                         row["link"] = official_url
-                if row.get("hit") and prefer_g2b and is_aggregator_url(row.get("link")):
+                # 필터·전체 동일: prefer_g2b면 중계 링크를 나라장터로 승격
+                title = str(row.get("title") or "")
+                if (
+                    prefer_g2b
+                    and not title.startswith("공고 없음")
+                    and is_aggregator_url(row.get("link"))
+                ):
                     upgraded = upgrade_notice_to_g2b(row)
                     row["link"] = upgraded.get("link") or row["link"]
                     if upgraded.get("deadline") and upgraded["deadline"] != "-":
@@ -1321,6 +1332,8 @@ def refresh_survey() -> dict[str, Any]:
                     if upgraded.get("bid_no"):
                         row["bid_no"] = upgraded["bid_no"]
                         row["bid_ord"] = upgraded.get("bid_ord") or "000"
+                    if upgraded.get("source"):
+                        row["source"] = upgraded["source"]
                 row["note"] = (row.get("note") or "") + f" · 수집우선: {channel_note}"
                 if official_url:
                     row["official_link"] = official_url
@@ -1340,8 +1353,8 @@ def refresh_survey() -> dict[str, Any]:
             row["official_link"] = official_url
             if not row.get("hit"):
                 row["link"] = official_url
-        # 기존 hit가 중계·공공일감이면 나라장터 원문으로 승격
-        if row.get("hit") and is_aggregator_url(row.get("link")):
+        # 중계·공공일감이면 나라장터 원문으로 승격 (hit 여부와 무관)
+        if is_aggregator_url(row.get("link")) and str(row.get("title") or "").strip() and not str(row.get("title") or "").startswith("공고 없음"):
             upgraded = upgrade_notice_to_g2b(row)
             row["link"] = upgraded.get("link") or row["link"]
             if upgraded.get("deadline") and upgraded["deadline"] != "-":
@@ -1349,6 +1362,8 @@ def refresh_survey() -> dict[str, Any]:
             if upgraded.get("bid_no"):
                 row["bid_no"] = upgraded["bid_no"]
                 row["bid_ord"] = upgraded.get("bid_ord") or "000"
+            if upgraded.get("source"):
+                row["source"] = upgraded["source"]
         if row.get("hit"):
             ad = _parse_date(row.get("announce_date") or "")
             if ad and not (start <= ad <= end):
