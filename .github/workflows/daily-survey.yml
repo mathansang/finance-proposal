@@ -6,8 +6,6 @@ on:
   schedule:
     # 임시 검증: 매일 10:50 KST = 01:50 UTC (원래 01:00 KST = 16:00 UTC)
     - cron: "50 1 * * *"
-    # 오늘 재검증용 — 11:20 KST = 02:20 UTC (확인 후 제거)
-    - cron: "20 2 * * *"
   workflow_dispatch:
 
 permissions:
