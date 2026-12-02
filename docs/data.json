@@ -2,7 +2,7 @@
   "survey_date": "2026-12-02",
   "period_start": "2026-11-02",
   "period_end": "2026-12-02",
-  "last_refresh": "2026-12-02 10:35:17",
+  "last_refresh": "2026-12-02 15:32:42",
   "message": "갱신 완료 (2026-11-02 ~ 2026-12-02)",
   "rows": [
     {
@@ -89,7 +89,7 @@
       "announce_date": "2026-11-16",
       "deadline": "2026-11-27",
       "budget": "-",
-      "note": "조회기간 내 공개목록 총 38건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
+      "note": "조회기간 내 공개목록 총 39건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문)",
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000",
       "source": "modoobid",
       "org_key": "중소기업은행",
@@ -117,11 +117,11 @@
       "no": "8",
       "company": "한국수출입은행",
       "public_list": "Y",
-      "title": "공고 없음 (총 15건)",
+      "title": "공고 없음 (총 16건)",
       "announce_date": "-",
       "deadline": "-",
       "budget": "-",
-      "note": "조회기간 내 공개목록 전수 15건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조)",
+      "note": "조회기간 내 공개목록 전수 16건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조)",
       "link": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030",
       "source": "modoobid",
       "org_key": "한국수출입은행",
@@ -595,11 +595,11 @@
       "no": "39",
       "company": "예금보험공사",
       "public_list": "Y",
-      "title": "공고 없음 (총 2건)",
+      "title": "공고 없음 (총 3건)",
       "announce_date": "-",
       "deadline": "-",
       "budget": "-",
-      "note": "조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조)",
+      "note": "조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조)",
       "link": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do",
       "source": "modoobid",
       "org_key": "예금보험공사",
@@ -911,6 +911,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-12-02 10:35:17 KST",
-  "page_version": "73c536a-20261202103517"
+  "page_updated_at": "2026-12-02 15:32:42 KST",
+  "page_version": "ef5d8ea-20261202153242"
 }
