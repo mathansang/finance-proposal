@@ -1,5 +1,4 @@
-﻿# finance-proposal 에 미러되면 여기서 매일 배치 실행 (예전과 동일)
-# data_agents 루트에도 동일 워크플로가 있으나, monorepo에서 수동/백업용
+﻿# finance-proposal 에 미러되어 매일 배치 실행 (Pages 저장소 스케줄)
 name: daily-survey
 
 on:
