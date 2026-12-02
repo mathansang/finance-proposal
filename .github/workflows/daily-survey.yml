@@ -1,11 +1,11 @@
-# finance-proposal 에 미러되면 여기서 매일 배치 실행 (예전과 동일)
+﻿# finance-proposal 에 미러되면 여기서 매일 배치 실행 (예전과 동일)
 # data_agents 루트에도 동일 워크플로가 있으나, monorepo에서 수동/백업용
 name: daily-survey
 
 on:
   schedule:
-    # 임시 검증: 5분마다 (원래 01:00 KST). 발화 확인 후 원복.
     - cron: "*/5 * * * *"
+      timezone: "Asia/Seoul"
   workflow_dispatch:
 
 permissions:
@@ -45,3 +45,4 @@ jobs:
         run: python -m batch --push
         env:
           TZ: Asia/Seoul
+
