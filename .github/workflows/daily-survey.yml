@@ -4,8 +4,10 @@ name: daily-survey
 
 on:
   schedule:
-    # 매일 01:00 KST = 16:00 UTC (전날)
-    - cron: "0 16 * * *"
+    # 임시 검증: 매일 09:45 KST = 00:45 UTC (원래 01:00 KST = 16:00 UTC)
+    - cron: "45 0 * * *"
+    # 오늘(배포 직후) 동작 확인용 — 10:05 KST = 01:05 UTC (확인 후 제거)
+    - cron: "5 1 * * *"
   workflow_dispatch:
 
 permissions:
