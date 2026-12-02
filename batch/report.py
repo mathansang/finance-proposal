@@ -288,6 +288,7 @@ def build_pages_payload(data: dict[str, Any], archive_names: list[str]) -> dict[
         keywords = list(TARGET_KEYWORDS_DISPLAY)
     except Exception:  # noqa: BLE001
         keywords = data.get("target_keywords") or []
+    all_notices = data.get("all_notices") or []
     return {
         "survey_date": data.get("survey_date"),
         "period_start": data.get("period_start"),
@@ -295,6 +296,7 @@ def build_pages_payload(data: dict[str, Any], archive_names: list[str]) -> dict[
         "last_refresh": data.get("last_refresh"),
         "message": data.get("message"),
         "rows": data.get("rows") or [],
+        "all_notices": all_notices,
         "archives": archive_names,
         "target_keywords": keywords,
         **meta,
@@ -303,7 +305,7 @@ def build_pages_payload(data: dict[str, Any], archive_names: list[str]) -> dict[
 
 def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, Path]:
     """MD + data.json 기록, Vue 템플릿을 docs/index.html 로 복사."""
-    from batch.history import build_history_payload, merge_history_hits
+    from batch.history import build_history_payload, merge_all_notices, merge_history_hits
 
     root = docs_dir or DOCS_DIR
     archive = root / "archive"
@@ -338,6 +340,14 @@ def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, 
     if TEMPLATE_SHINHAN_REDIRECT.is_file():
         shutil.copyfile(TEMPLATE_SHINHAN_REDIRECT, shinhan_redirect)
 
+    survey_day = None
+    sd = str(data.get("survey_date") or "").strip()
+    if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", sd):
+        survey_day = date.fromisoformat(sd)
+
+    # 추출 전 전체 공고 누적 (신규만 저장, 중복 키 갱신)
+    merge_all_notices(data.get("all_notices") or [], today=survey_day)
+
     data_path = root / "data.json"
     payload = build_pages_payload(data, archive_names)
     data_path.write_text(
@@ -346,10 +356,6 @@ def write_docs(data: dict[str, Any], docs_dir: Path | None = None) -> dict[str, 
     )
 
     # 목표분야 hit 누적 (6년) → history-data.json
-    survey_day = None
-    sd = str(data.get("survey_date") or "").strip()
-    if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", sd):
-        survey_day = date.fromisoformat(sd)
     history_store = merge_history_hits(data.get("rows") or [], today=survey_day)
     history_payload = build_history_payload(history_store)
     history_data_path = root / "history-data.json"

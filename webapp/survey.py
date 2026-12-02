@@ -1093,45 +1093,91 @@ def keep_latest_notices(notices: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return [best[k] for k in order]
 
 
+def _notice_to_row(
+    base: dict[str, Any],
+    notice: dict[str, Any],
+    *,
+    no: str,
+    total: int,
+    period_note: str,
+    enrich_deadline: bool,
+) -> dict[str, Any]:
+    title = str(notice.get("title") or "").strip()
+    is_hit = _is_target(title)
+    row = deepcopy(base)
+    row["no"] = no
+    row["title"] = title
+    row["announce_date"] = notice.get("posted") or "-"
+    row["deadline"] = notice.get("deadline") or "-"
+    row["budget"] = "-"
+    row["list_link"] = base.get("link") or ""
+    row["link"] = notice.get("link") or base.get("link") or ""
+    if notice.get("board_no") is not None:
+        row["board_no"] = notice.get("board_no")
+    if notice.get("bid_no"):
+        row["bid_no"] = notice.get("bid_no")
+        row["bid_ord"] = notice.get("bid_ord") or "000"
+    if notice.get("source"):
+        row["source"] = notice.get("source")
+    row["hit"] = is_hit
+    if is_hit:
+        row["note"] = f"조회기간 내 공개목록 총 {total}건 중 목표분야 해당 ({period_note})"
+        if enrich_deadline:
+            enrich_hit_deadline(row)
+    else:
+        row["note"] = f"조회기간 내 공개목록 총 {total}건 중 목표분야 미해당 ({period_note})"
+    return row
+
+
 def build_rows_for_company(
     base: dict[str, Any],
     notices: list[dict[str, Any]],
     start: date,
     end: date,
-) -> list[dict[str, Any]]:
-    """기간 내 공고 → 목표분야 hit 행 또는 공고 없음 행."""
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """기간 내 공고 → (결과 rows, 추출 전 전체 공고 rows)."""
     hits = keep_latest_notices(
         [n for n in notices if _is_target(n.get("title", ""))]
     )
     total = len(notices)
     period_note = f"{start.isoformat()}~{end.isoformat()}"
+    base_no = str(base["no"]).split("-")[0]
+
+    # 추출 전 전체 목록 (키워드 필터 없이 기간 내 공고 전부)
+    all_rows: list[dict[str, Any]] = []
+    for i, n in enumerate(notices):
+        title = str(n.get("title") or "").strip()
+        if not title:
+            continue
+        no = base_no if i == 0 else f"{base_no}-{i}"
+        all_rows.append(
+            _notice_to_row(
+                base,
+                n,
+                no=no,
+                total=total,
+                period_note=period_note,
+                enrich_deadline=False,
+            )
+        )
 
     if hits:
         rows = []
         for i, h in enumerate(hits):
-            row = deepcopy(base)
-            suffix = "" if i == 0 else f"-{i}"
-            row["no"] = f"{base['no'].split('-')[0]}{suffix}" if i else base["no"].split("-")[0]
-            if i and "-" not in str(base["no"]):
-                row["no"] = f"{base['no']}-{i}"
-            elif i:
-                row["no"] = f"{base['no'].split('-')[0]}-{i}"
-            row["title"] = h["title"]
-            row["announce_date"] = h.get("posted") or "-"
-            row["deadline"] = h.get("deadline") or "-"
-            row["budget"] = "-"
-            row["note"] = f"조회기간 내 공개목록 총 {total}건 중 목표분야 해당 ({period_note})"
-            row["list_link"] = base.get("link") or ""
-            row["link"] = h.get("link") or base.get("link") or ""
-            if h.get("board_no") is not None:
-                row["board_no"] = h.get("board_no")
-            row["hit"] = True
-            enrich_hit_deadline(row)
+            no = base_no if i == 0 else f"{base_no}-{i}"
+            row = _notice_to_row(
+                base,
+                h,
+                no=no,
+                total=total,
+                period_note=period_note,
+                enrich_deadline=True,
+            )
             rows.append(row)
-        return rows
+        return rows, all_rows
 
     row = deepcopy(base)
-    row["no"] = str(base["no"]).split("-")[0]
+    row["no"] = base_no
     row["hit"] = False
     row["list_link"] = base.get("link") or ""
     if base.get("public_list") == "N":
@@ -1146,7 +1192,7 @@ def build_rows_for_company(
         row["deadline"] = "-"
         row["budget"] = "-"
         row["note"] = f"조회기간 내 공개목록 전수 {total}건, 목표분야 미해당 ({period_note})"
-    return [row]
+    return [row], all_rows
 
 
 def refresh_survey() -> dict[str, Any]:
@@ -1166,6 +1212,7 @@ def refresh_survey() -> dict[str, Any]:
 
     _set_state(total=len(order))
     new_rows: list[dict[str, Any]] = []
+    all_notices: list[dict[str, Any]] = []
 
     for idx, company in enumerate(order, start=1):
         base = companies[company]
@@ -1252,18 +1299,20 @@ def refresh_survey() -> dict[str, Any]:
 
         if official_notices or secondary_notices:
             notices = merge_notices_prefer_official(official_notices, secondary_notices)
-            built = build_rows_for_company(base, notices, start, end)
+            built, raw_notices = build_rows_for_company(base, notices, start, end)
             list_link = official_url or (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}" if org_keys else base_link
             )
             channel_note = " · ".join(channels) if channels else "수집"
-            for row in built:
+
+            def _annotate(row: dict[str, Any], *, force_list_link: bool = False) -> None:
                 row["list_link"] = list_link
-                if not row.get("hit"):
+                if force_list_link or (
+                    not row.get("hit") and str(row.get("title") or "").startswith("공고 없음")
+                ):
                     row["link"] = list_link
                     if is_aggregator_url(row.get("link")) and official_url:
                         row["link"] = official_url
-                # hit가 아직 중계면 한 번 더 나라장터 승격 시도
                 if row.get("hit") and prefer_g2b and is_aggregator_url(row.get("link")):
                     upgraded = upgrade_notice_to_g2b(row)
                     row["link"] = upgraded.get("link") or row["link"]
@@ -1275,7 +1324,13 @@ def refresh_survey() -> dict[str, Any]:
                 row["note"] = (row.get("note") or "") + f" · 수집우선: {channel_note}"
                 if official_url:
                     row["official_link"] = official_url
+
+            for row in built:
+                _annotate(row)
+            for row in raw_notices:
+                _annotate(row)
             new_rows.extend(built)
+            all_notices.extend(raw_notices)
             continue
 
         # 공식 자동수집 미연동 게시판: 기존 집계 유지 (중계로 대체하지 않음)
@@ -1325,6 +1380,11 @@ def refresh_survey() -> dict[str, Any]:
     data["survey_date"] = end.isoformat()
     data["last_refresh"] = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     data["rows"] = new_rows
+    data["all_notices"] = sorted(
+        all_notices,
+        key=lambda r: str(r.get("announce_date") or ""),
+        reverse=True,
+    )
     data["status"] = "idle"
     data["message"] = f"갱신 완료 ({start} ~ {end})"
     save_data(data)
