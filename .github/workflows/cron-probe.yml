@@ -1,0 +1,24 @@
+# 임시: GitHub schedule 발화 여부만 확인 (5분마다). 확인 후 삭제.
+name: cron-probe
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cron-probe
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe
+        run: |
+          echo "cron-probe fired at $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          echo "event=${{ github.event_name }}"
