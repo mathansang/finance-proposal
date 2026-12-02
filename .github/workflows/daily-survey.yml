@@ -3,9 +3,9 @@ name: daily-survey
 
 on:
   schedule:
-    # 임시: 5분마다 (발화 확인용). 확인 후 원복.
+    # 매일 01:00 KST (= UTC 16:00)
     # 주의: pages 미러 커밋은 mathansang 신원 유지 필요 (NO_USER면 cron 사망)
-    - cron: "*/5 * * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
 
 permissions:
