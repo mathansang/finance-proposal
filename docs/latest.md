@@ -2,7 +2,7 @@
 
 **조사 기준일:** 2026-12-07  
 **조회기간:** 2026-11-07 ~ 2026-12-07  
-**자동갱신:** 2026-12-07 10:22:58  
+**자동갱신:** 2026-12-07 10:39:23  
 
 > 본 문서는 공개목록 자동수집(모두입찰·기관 공개목록) 결과입니다. 예산·마감·RFP·참가요건은 원문 확인 전 **확인 불가**로 표시합니다.
 
@@ -16,7 +16,7 @@
 | 조사 대상 기관 수 | 55 |
 | 검색 방식 | 모두입찰(modoobid) 공개목록 + 기존 홈페이지 게시판 집계 유지 |
 | 목표분야 hit 공고 수 | **4** |
-| 목표분야 미해당(공고 없음 표기) | 35 |
+| 목표분야 미해당(공고 없음 표기) | 36 |
 | 목표분야 | 시장·신용리스크, ALM, K-ICS, IFRS, 파생·공정가치 등 |
 
 ### 핵심 결론
@@ -50,7 +50,7 @@
 |---:|---|---|
 | 1 | KB금융그룹·KB국민은행 | [https://omoney.kbstar.com/quics?page=C018592](https://omoney.kbstar.com/quics?page=C018592) |
 | 2 | 신한금융그룹·신한은행 | [redirect-shinhan.html?boardNo=33538](redirect-shinhan.html?boardNo=33538) |
-| 3 | 하나금융그룹·하나은행 | [https://banking.kebhana.com/cont/news/news01/index.jsp](https://banking.kebhana.com/cont/news/news01/index.jsp) |
+| 3 | 하나금융그룹·하나은행 | [https://www.kebhana.com/cont/news/news01/index.jsp](https://www.kebhana.com/cont/news/news01/index.jsp) |
 | 4 | 우리금융그룹·우리은행 | [https://www.woorifis.com/kor/company/announceList](https://www.woorifis.com/kor/company/announceList) |
 | 5 | NH농협금융·NH농협은행 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
 | 6 | IBK기업은행 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
@@ -109,54 +109,54 @@
 | 번호 | 기관 | 사업명/결과 | 공고일 | 마감일 | 비고 | 링크 |
 |---:|---|---|---|---|---|---|
 | 1 | KB금융그룹·KB국민은행 | 공고 없음 (총 24건) | - | 확인 불가 | 조회기간 내 공개목록 전수 24건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(KB) | [https://omoney.kbstar.com/quics?page=C018592](https://omoney.kbstar.com/quics?page=C018592) |
-| 2 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 2026-11-17 | 2026-11-30 | 조회기간 내 공개목록 총 7건 중 목표분야 해당 (2026-11-05~2026-12-05) · 수집우선: 공식(신한) · 조회기간 2026-11-06~2026-12-06 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 | [redirect-shinhan.html?boardNo=33538](redirect-shinhan.html?boardNo=33538) |
-| 3 | 하나금융그룹·하나은행 | 공고 없음 (총 16건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://banking.kebhana.com/cont/news/news01/index.jsp](https://banking.kebhana.com/cont/news/news01/index.jsp) |
-| 4 | 우리금융그룹·우리은행 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.woorifis.com/kor/company/announceList](https://www.woorifis.com/kor/company/announceList) |
-| 5 | NH농협금융·NH농협은행 | 공고 없음 (총 59건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
+| 2 | 신한금융그룹·신한은행 | 신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고 | 2026-11-17 | 2026-11-30 | 조회기간 내 공개목록 총 7건 중 목표분야 해당 (2026-11-05~2026-12-05) · 수집우선: 공식(신한) · 조회기간 2026-11-06~2026-12-06 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 | [redirect-shinhan.html?boardNo=33538](redirect-shinhan.html?boardNo=33538) |
+| 3 | 하나금융그룹·하나은행 | 공고 없음 (총 4건) | - | 확인 불가 | 조회기간 내 공개목록 전수 4건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(hana) | [https://www.kebhana.com/cont/news/news01/index.jsp](https://www.kebhana.com/cont/news/news01/index.jsp) |
+| 4 | 우리금융그룹·우리은행 | 공고 없음 (총 7건) | - | 확인 불가 | 조회기간 내 공개목록 전수 7건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(woori) | [https://www.woorifis.com/kor/company/announceList](https://www.woorifis.com/kor/company/announceList) |
+| 5 | NH농협금융·NH농협은행 | 공고 없음 (총 64건) | - | 확인 불가 | 조회기간 내 공개목록 전수 64건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(nh) | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
 | 6 | IBK기업은행 | 여신포트폴리오 체계 개편 및 시스템 재구축을 위한 컨설팅 | 2026-11-16 | 2026-11-27 | 조회기간 내 공개목록 총 30건 중 목표분야 해당 (2026-11-07~2026-12-07) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831664&bidPbancOrd=000) |
 | 7 | 한국산업은행 | 공고 없음 (총 13건) | - | 확인 불가 | 조회기간 내 공개목록 전수 13건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0210&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0210&reportFormRootNo=B1030) |
 | 8 | 한국수출입은행 | 공고 없음 (총 12건) | - | 확인 불가 | 조회기간 내 공개목록 전수 12건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 모두입찰(보조) · 나라장터(원문) | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030) |
-| 9 | 미래에셋증권 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959](https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959) |
+| 9 | 미래에셋증권 | 공고 없음 (총 1건) | - | 확인 불가 | 조회기간 내 공개목록 전수 1건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(mirae) | [https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959](https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959) |
 | 10 | 한국투자증권 | 공개 입찰게시판 미확인 (고객공지·비공개 RFP 위주) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://securities.koreainvestment.com/main/customer/notice/Notice.jsp](https://securities.koreainvestment.com/main/customer/notice/Notice.jsp) |
-| 11 | NH투자증권 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
+| 11 | NH투자증권 | 공고 없음 (총 1건) | - | 확인 불가 | 조회기간 내 공개목록 전수 1건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(nhsec) | [https://www.nonghyup.com/ecenter/bid/bidList.do](https://www.nonghyup.com/ecenter/bid/bidList.do) |
 | 12 | 삼성증권 | 회사공고 게시판 확인 (자동전수 미연동) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.samsungsecurities.co.kr/kor/invest/notice.do](https://www.samsungsecurities.co.kr/kor/invest/notice.do) |
 | 13 | KB증권 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://bbs.kbsec.com/BBS/45](https://bbs.kbsec.com/BBS/45) |
-| 14 | 신한투자증권 | 공고 없음 (총 8건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir](https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir) |
-| 15 | 하나증권 | 공고 없음 (총 1건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.hanaw.com/corebbs5/bidAnnuce/list/list.cmd](https://www.hanaw.com/corebbs5/bidAnnuce/list/list.cmd) |
+| 14 | 신한투자증권 | 공고 없음 (총 8건) | - | 확인 불가 | 조회기간 내 공개목록 전수 8건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(shinhansec) | [https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir](https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir) |
+| 15 | 하나증권 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(hanaw) | [https://www.hanaw.com/corebbs5/bidAnnuce/list/list.cmd](https://www.hanaw.com/corebbs5/bidAnnuce/list/list.cmd) |
 | 16 | 키움증권 | — | - | 확인 불가 |  | [https://www3.kiwoom.com/h/ir/info/VAnnounceInfoView](https://www3.kiwoom.com/h/ir/info/VAnnounceInfoView) |
-| 17 | 메리츠증권 | 공고 없음 (총 1건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://home.imeritz.com/bbs/BbsList.go?bbsGrpId=bascGrp&bbsId=bidding](https://home.imeritz.com/bbs/BbsList.go?bbsGrpId=bascGrp&bbsId=bidding) |
-| 18 | IBK투자증권 | 공고 없음 (총 2건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.ibksystem.co.kr/board?brdId=BRD002](https://www.ibksystem.co.kr/board?brdId=BRD002) |
+| 17 | 메리츠증권 | 공고 없음 (총 1건) | - | 확인 불가 | 조회기간 내 공개목록 전수 1건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(meritzsec) | [https://home.imeritz.com/bbs/BbsList.go?bbsGrpId=bascGrp&bbsId=bidding](https://home.imeritz.com/bbs/BbsList.go?bbsGrpId=bascGrp&bbsId=bidding) |
+| 18 | IBK투자증권 | 공고 없음 (총 15건) | - | 확인 불가 | 조회기간 내 공개목록 전수 15건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(ibksystem) | [https://www.ibksystem.co.kr/board?brdId=BRD002](https://www.ibksystem.co.kr/board?brdId=BRD002) |
 | 19 | 삼성생명 | 전자구매(NEPASS) 로그인형 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://nepass.samsunglife.com/login](https://nepass.samsunglife.com/login) |
 | 20 | 한화생명 | 전자구매(HGAPS) 로그인형 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://gaps.hanwhalife.com/cmm/form/login](https://gaps.hanwhalife.com/cmm/form/login) |
 | 21 | 교보생명 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://keps.kyobo.co.kr:447/epro/spLogin.do](https://keps.kyobo.co.kr:447/epro/spLogin.do) |
 | 22 | 신한라이프 | 공시실 입찰공시 (이메일 RFP 병행) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.shinhanlife.co.kr/hp/cdhi0510.do](https://www.shinhanlife.co.kr/hp/cdhi0510.do) |
 | 23 | KB라이프 | — | - | 확인 불가 |  | [https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do](https://www.kblife.co.kr/customer-common/managementPublicNoticeOffice.do) |
 | 24 | iM라이프 | — | - | 확인 불가 |  | [https://www.imlifeins.co.kr](https://www.imlifeins.co.kr) |
-| 25 | IBK연금보험 | 공고 없음 (총 확인필요) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006](https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006) |
+| 25 | IBK연금보험 | 공고 없음 (총 1건) | - | 확인 불가 | 조회기간 내 공개목록 전수 1건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(ibki) | [https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006](https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006) |
 | 26 | 삼성화재 | 공고 없음 (총 0건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.samsungfire.com/vh/page/VH.HPIF0100.do](https://www.samsungfire.com/vh/page/VH.HPIF0100.do) |
-| 27 | DB손해보험 | 공고 없음 (총 2건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp](https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp) |
+| 27 | DB손해보험 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(dbins) | [https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp](https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp) |
 | 28 | 현대해상 | — | - | 확인 불가 |  | [https://www.hi.co.kr/serviceAction.do?menuId=200000](https://www.hi.co.kr/serviceAction.do?menuId=200000) |
-| 29 | KB손해보험 | 공고 없음 (총 2건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://sp.kbinsure.co.kr/splogin.jsp](https://sp.kbinsure.co.kr/splogin.jsp) |
+| 29 | KB손해보험 | 공고 없음 (총 9건) | - | 확인 불가 | 조회기간 내 공개목록 전수 9건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(kbinsure) | [https://sp.kbinsure.co.kr/splogin.jsp](https://sp.kbinsure.co.kr/splogin.jsp) |
 | 30 | 메리츠화재 | — | - | 확인 불가 |  | [https://www.meritzfire.com/footer/notice.do](https://www.meritzfire.com/footer/notice.do) |
 | 31 | 한화손해보험 | 전자공고 페이지 확인 (자동전수 미연동) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.hwgeneralins.com/intro/ir/general-list.do](https://www.hwgeneralins.com/intro/ir/general-list.do) |
-| 32 | 롯데손해보험 | 공개 게시판 미흡 · RFP PDF 게시 사례 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.lotteins.co.kr/web/C/D/cdl0220.jsp](https://www.lotteins.co.kr/web/C/D/cdl0220.jsp) |
+| 32 | 롯데손해보험 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(lotteins) | [https://www.lotteins.co.kr/web/C/D/cdl0220.jsp](https://www.lotteins.co.kr/web/C/D/cdl0220.jsp) |
 | 33 | 금융감독원 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(금감원) | [https://www.fss.or.kr/fss/bbs/B0000191/list.do?menuNo=200222](https://www.fss.or.kr/fss/bbs/B0000191/list.do?menuNo=200222) |
 | 34 | 금융위원회 | 공고 없음 (총 4건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.fsc.go.kr/no010104](https://www.fsc.go.kr/no010104) |
 | 35 | 한국은행 | 공고 없음 (총 6건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786](https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786) |
 | 36 | 한국거래소 | 공고 없음 (총 5건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://info.krx.co.kr/board/KRX06040000T3/bbs](https://info.krx.co.kr/board/KRX06040000T3/bbs) |
 | 37 | 금융결제원 | 공고 없음 (총 2건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kftc.or.kr/notice/bidAll](https://www.kftc.or.kr/notice/bidAll) |
 | 38 | 한국예탁결제원 | 공고 없음 (총 6건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice](https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice) |
-| 39 | 예금보험공사 | 공고 없음 (총 3건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do](https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do) |
-| 40 | 한국자산관리공사 | 공고 없음 (총 7건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480](https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480) |
-| 41 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-26 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) · 조회기간 2026-11-02~2026-12-02 · 수집우선: 공식게시판 · 조회기간 2026-11-03~2026-12-03 · 수집우선: 공식게시판 · 조회기간 2026-11-04~2026-12-04 · 수집우선: 공식게시판 · 조회기간 2026-11-05~2026-12-05 · 수집우선: 공식게시판 · 조회기간 2026-11-06~2026-12-06 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
+| 39 | 예금보험공사 | 공고 없음 (총 3건) | - | 확인 불가 | 조회기간 내 공개목록 전수 3건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(kdic) | [https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do](https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do) |
+| 40 | 한국자산관리공사 | 공고 없음 (총 1건) | - | 확인 불가 | 조회기간 내 공개목록 전수 1건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(kamco) | [https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480](https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480) |
+| 41 | 한국주택금융공사 | KHFC MBS 2026년 12월 발행분 신용평가사 선정(재공고) | 2026-11-19 | 2026-11-26 | 조회기간 내 공개목록 총 6건 중 목표분야 해당 (2026-11-02~2026-12-02) · 수집우선: 모두입찰(보조) · 나라장터(원문) · 조회기간 2026-11-02~2026-12-02 · 수집우선: 공식게시판 · 조회기간 2026-11-03~2026-12-03 · 수집우선: 공식게시판 · 조회기간 2026-11-04~2026-12-04 · 수집우선: 공식게시판 · 조회기간 2026-11-05~2026-12-05 · 수집우선: 공식게시판 · 조회기간 2026-11-06~2026-12-06 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 · 조회기간 2026-11-07~2026-12-07 · 수집우선: 공식게시판 | [https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000](https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000) |
 | 42 | 신용보증기금 | 공고 없음 (총 10건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030) |
 | 43 | 기술보증기금 | 공고 없음 (총 3건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030](https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030) |
 | 44 | 한국해양진흥공사 | 공고 없음 (총 확인필요) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kobc.or.kr/ebz/kor/bbs/list.do?mId=0603000000&ptIdx=264](https://www.kobc.or.kr/ebz/kor/bbs/list.do?mId=0603000000&ptIdx=264) |
-| 45 | 한국교직원공제회 | 공고 없음 (총 3건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
+| 45 | 한국교직원공제회 | 공고 없음 (총 2건) | - | 확인 불가 | 조회기간 내 공개목록 전수 2건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(ktcu) | [https://www.ktcu.or.kr/IN/IPW-INE-100201](https://www.ktcu.or.kr/IN/IPW-INE-100201) |
 | 46 | 은행연합회 | 공고 없음 (총 1건) | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kfb.or.kr/news/info_notice.php](https://www.kfb.or.kr/news/info_notice.php) |
 | 47 | 넥스트증권 | 파생 백오피스 고도화 구축 사업 공고 | 2026-11-24 | 2026-11-27 | 조회기간 내 공개목록 총 1건 중 목표분야 해당 (2026-11-07~2026-12-07) · 수집우선: 공식(넥스트증권) | [https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481](https://next-securities.com/board/boardDetail.do?content=4000503&bbsId=BBSMSTR_000000000531&searchType=&bbsCategory=&searchValue=&nttId=12481) |
 | 48 | LS증권 | — | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp](https://ir.ls-sec.co.kr/companykor/overview/bidInfo.jsp) |
-| 49 | 수협은행 | 공고 없음 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://suhyup.co.kr/bbs/suhyup/23/artclList.do](https://suhyup.co.kr/bbs/suhyup/23/artclList.do) |
+| 49 | 수협은행 | 공고 없음 (총 23건) | - | 확인 불가 | 조회기간 내 공개목록 전수 23건, 목표분야 미해당 (2026-11-07~2026-12-07) · 수집우선: 공식(suhyup) | [https://suhyup.co.kr/bbs/suhyup/23/artclList.do](https://suhyup.co.kr/bbs/suhyup/23/artclList.do) |
 | 50 | 신한카드 | — | - | 확인 불가 |  | [https://www.shinhancard.com](https://www.shinhancard.com) |
 | 51 | KB국민카드 | — | - | 확인 불가 |  | [https://card.kbcard.com/SVC/DVIEW/HSEMCXCRSCTC0001](https://card.kbcard.com/SVC/DVIEW/HSEMCXCRSCTC0001) |
 | 52 | KDB캐피탈 | 공고 없음 | - | 확인 불가 | 공식 게시판(수동전수 기준 유지). 중계사이트 미사용. 조회기간 2026-11-07~2026-12-07 | [https://www.kdbcap.co.kr](https://www.kdbcap.co.kr) |

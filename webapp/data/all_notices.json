@@ -1,11 +1,154 @@
 {
-  "updated_at": "2026-12-07 10:22:58",
+  "updated_at": "2026-12-07 10:39:23",
   "window_years": 6,
   "cutoff_date": "2020-12-07",
-  "added": 24,
-  "updated": 58,
-  "count": 166,
+  "added": 146,
+  "updated": 82,
+  "count": 312,
   "items": [
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)2027년 영업점 및 센터 사용자 통신장비 유지보수』 일반경쟁입찰 공고|2026-12-07",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)2027년 영업점 및 센터 사용자 통신장비 유지보수』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-07",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰공고] 2026년 e-branch 인프라 신규 도입(OS, DBMS)|2026-12-07",
+      "company": "IBK투자증권",
+      "title": "[입찰공고] 2026년 e-branch 인프라 신규 도입(OS, DBMS)",
+      "announce_date": "2026-12-07",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=7658bb4d-d559-4c55-99e7-309a14886097",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[POC공고] 2026년 e-branch 인프라 신규 도입(서버)|2026-12-07",
+      "company": "IBK투자증권",
+      "title": "[POC공고] 2026년 e-branch 인프라 신규 도입(서버)",
+      "announce_date": "2026-12-07",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=f1254cd9-86df-4398-9f9c-b5a7febabea7",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[POC공고] 2026년 e-branch 인프라 신규 도입(PC)|2026-12-07",
+      "company": "IBK투자증권",
+      "title": "[POC공고] 2026년 e-branch 인프라 신규 도입(PC)",
+      "announce_date": "2026-12-07",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=9a5bce72-0f0b-41da-b64b-a51557848ba5",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "하나금융그룹·하나은행|'네트워크 기기 도입' 입찰 공고|2026-12-04",
+      "company": "하나금융그룹·하나은행",
+      "title": "'네트워크 기기 도입' 입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.kebhana.com/cont/news/news01/1529906_115430.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "하나금융그룹·하나은행|'L3스위치 도입' 입찰 공고|2026-12-04",
+      "company": "하나금융그룹·하나은행",
+      "title": "'L3스위치 도입' 입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.kebhana.com/cont/news/news01/1529907_115430.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "하나금융그룹·하나은행|'EMC 스토리지 증설' 입찰 공고|2026-12-04",
+      "company": "하나금융그룹·하나은행",
+      "title": "'EMC 스토리지 증설' 입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.kebhana.com/cont/news/news01/1529909_115430.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|웹방화벽(WAF) 추가 구축을 위한 네트워크 스위치 증설의 건|2026-12-04",
+      "company": "신한투자증권",
+      "title": "웹방화벽(WAF) 추가 구축을 위한 네트워크 스위치 증설의 건",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|수협쇼핑 재해복구시스템 구축 입찰공고|2026-12-04",
+      "company": "수협은행",
+      "title": "수협쇼핑 재해복구시스템 구축 입찰공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17933/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|RedHat Subscription 구매 입찰공고|2026-12-04",
+      "company": "수협은행",
+      "title": "RedHat Subscription 구매 입찰공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17934/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협나주축산물공판장 우 부산물(두, 내장, 족) 판매 입찰 공고|2026-12-04",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협나주축산물공판장 우 부산물(두, 내장, 족) 판매 입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(저축은행)디지털뱅킹 방화벽 교체』 일반경쟁입찰 공고|2026-12-04",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(저축은행)디지털뱅킹 방화벽 교체』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|2027년도 새해인사 홍보물 공급|2026-12-04",
+      "company": "NH농협금융·NH농협은행",
+      "title": "2027년도 새해인사 홍보물 공급",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     {
       "id": "KB금융그룹·KB국민은행|[그룹공동] GPU 팜(Farm) 구축을 위한 NPU 서버 및 관련자원 구매 입찰|2026-12-04",
       "company": "KB금융그룹·KB국민은행",
@@ -13,6 +156,127 @@
       "announce_date": "2026-12-04",
       "deadline": "-",
       "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147609&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[제안요청 IBK투자증권 웹메일시스템 고도화|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[제안요청 재공고] IBK투자증권 웹메일시스템 고도화",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=6ac264b2-b295-436b-8463-560830a909f1",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[제안요청 IBK투자증권 메시징시스템 고도화|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[제안요청 재공고] IBK투자증권 메시징시스템 고도화",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=21a7c0f8-ea30-4c89-9d2b-83f33be30567",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰공고] 건보 DR 노후장비 교체 (보안장비)|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰공고] 건보 DR 노후장비 교체 (보안장비)",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=501b8d37-fd84-408f-bd95-7ec37b6000a4",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰공고] UiPath社 RPA솔루션 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰공고] UiPath社 RPA솔루션 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=0dec8858-f786-4a1f-a71a-aaf889d55ee7",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰공고] IBM 소프트웨어 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰공고] IBM 소프트웨어 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=90c03522-e345-4882-a8b3-4b83d32e1f59",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰 서브업무통합용 노후 스토리지 교체 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰 재공고] 서브업무통합용 노후 스토리지 교체 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=a3ef6a25-3adf-41a9-a5c2-3771d504546b",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰 국외 네트워크 확대에 따른 주 전산시스템 및 위성시스템 구축(서버) 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰 재공고] 국외 네트워크 확대에 따른 주 전산시스템 및 위성시스템 구축(서버) 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=a1008a7b-46e5-472d-8745-b7b462531794",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰 계정계 통신인프라 교체 및 카드 증설 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰 재공고] 계정계 통신인프라 교체 및 카드 증설 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=382eb961-6b09-48ea-9ba1-92d77e76c569",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰 IBK 클라우드 시스템(통신인프라) 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰 재공고] IBK 클라우드 시스템(통신인프라) 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=aa8c92d5-14ee-46b4-bf81-3b50e08e011f",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰 2020년 노후 IBM 통합서버 유지관리 2027 연장|2026-12-04",
+      "company": "IBK투자증권",
+      "title": "[입찰 재공고] 2020년 노후 IBM 통합서버 유지관리 2027 연장",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=b6921f67-fc5e-4970-8fb4-1fe8f4bfa91a",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK연금보험|업무용차량 임차계약 입찰 공고|2026-12-04",
+      "company": "IBK연금보험",
+      "title": "업무용차량 임차계약 입찰 공고",
+      "announce_date": "2026-12-04",
+      "deadline": "-",
+      "link": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
       "hit": false,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
@@ -26,6 +290,116 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875492&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-03",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "하나금융그룹·하나은행|'여신 심사서류 진위확인 시스템 구축'을 위한 제안 공고|2026-12-03",
+      "company": "하나금융그룹·하나은행",
+      "title": "'여신 심사서류 진위확인 시스템 구축'을 위한 제안 공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.kebhana.com/cont/news/news01/1529886_115430.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "우리금융그룹·우리은행|디노랩 베트남 위탁사 선정 제안요청 공고|2026-12-03",
+      "company": "우리금융그룹·우리은행",
+      "title": "디노랩 베트남 위탁사 선정 제안요청 공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=942",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "롯데손해보험|인터넷망 사용환경 변화에 따른 단말 보안 강화 사업(SASE) 입찰공고|2026-12-03",
+      "company": "롯데손해보험",
+      "title": "인터넷망 사용환경 변화에 따른 단말 보안 강화 사업(SASE) 입찰공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.lotteins.co.kr/web/C/D/cdl0220.jsp?seq=162",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH투자증권|『(증권)Linux OS 라이선스 구매(3년)』 일반경쟁입찰 공고|2026-12-03",
+      "company": "NH투자증권",
+      "title": "『(증권)Linux OS 라이선스 구매(3년)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|축산경제 사업장 안전보건경영시스템(KOSHA-MS) 인증 컨설팅 용역 공고|2026-12-03",
+      "company": "NH농협금융·NH농협은행",
+      "title": "축산경제 사업장 안전보건경영시스템(KOSHA-MS) 인증 컨설팅 용역 공고(재공고)",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권)Linux OS 라이선스 구매(3년)』 일반경쟁입찰 공고|2026-12-03",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권)Linux OS 라이선스 구매(3년)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)오라클 DBMS SW 구매(2026년 2차 시스템 SW 통합도입)』 일반경쟁입찰 공고|2026-12-03",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)오라클 DBMS SW 구매(2026년 2차 시스템 SW 통합도입)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|2026년 농협브랜드 소비자 인식 조사 입찰공고|2026-12-03",
+      "company": "NH농협금융·NH농협은행",
+      "title": "2026년 농협브랜드 소비자 인식 조사 입찰공고",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[입찰공고] IBK투자증권 노후장비 및 기술지원 종료 대응_서버부문 (HW)|2026-12-03",
+      "company": "IBK투자증권",
+      "title": "[입찰공고] IBK투자증권 노후장비 및 기술지원 종료 대응_서버부문 (HW)",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=ecbd02cc-bfae-480d-8d2c-55af230b5ddf",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "IBK투자증권|[POC공고] 전자서명 본인확인기관 지정심사 지적사항 개선 및 보안 강화 (2차인증)|2026-12-03",
+      "company": "IBK투자증권",
+      "title": "[POC공고] 전자서명 본인확인기관 지정심사 지적사항 개선 및 보안 강화 (2차인증)",
+      "announce_date": "2026-12-03",
+      "deadline": "-",
+      "link": "https://www.ibksystem.co.kr/board/read?brdId=BRD002&atclNo=2a8fe819-82bf-4ee2-90b7-687a04808ddc",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -71,6 +445,61 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "예금보험공사|(입찰공고) 2027년도 근로자지원프로그램 운영|2026-12-02",
+      "company": "예금보험공사",
+      "title": "(입찰공고) 2027년도 근로자지원프로그램 운영",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcView.do?ntcSn=60417",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)2026년 백업용 테이프(LTO) 구매』 일반경쟁입찰 공고|2026-12-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)2026년 백업용 테이프(LTO) 구매』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|(축산경제)‘27년 범농협 RPA 통합운영 UiPath S/W 구매입찰 공고|2026-12-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[재공고] (축산경제)‘27년 범농협 RPA 통합운영 UiPath S/W 구매입찰 공고",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH-OIL 농협주유소 근무복 입찰 공고|2026-12-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH-OIL 농협주유소 근무복 입찰 공고",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|2027년 농협중앙회 상호금융 해외ETF 거래증권사 선정 공고|2026-12-02",
+      "company": "NH농협금융·NH농협은행",
+      "title": "2027년 농협중앙회 상호금융 해외ETF 거래증권사 선정 공고",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|[KB국민은행]상담이슈·VOC관리 Agent 구축 구매 제안요청 공고|2026-12-02",
@@ -150,6 +579,17 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "수협은행|2027년 상반기 무역상담회 참가업체 모집공고(26.11.30~12.28)|2026-12-01",
+      "company": "수협은행",
+      "title": "2027년 상반기 무역상담회 참가업체 모집공고(26.11.30~12.28)",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17922/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "금융감독원|차량운반구(중형 승합_현대 이-카운티)매각|2026-12-01",
       "company": "금융감독원",
       "title": "차량운반구(중형 승합_현대 이-카운티)매각",
@@ -158,6 +598,50 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000191/view.do?nttId=250229&menuNo=200222&pageIndex=1",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협경제지주 삼송점 수수료매장(회코너) 입점업체 모집 공고|2026-12-01",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협경제지주 삼송점 수수료매장(회코너) 입점업체 모집 공고",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)2026년 8차 전산장비 도입(x86 이기종)』 일반경쟁입찰 공고|2026-12-01",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)2026년 8차 전산장비 도입(x86 이기종)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)티맥스 미들웨어(WebtoB, Jeus) 라이선스구매(2차 시스템SW 통합도입)』 일반경쟁입찰 공고|2026-12-01",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)티맥스 미들웨어(WebtoB, Jeus) 라이선스구매(2차 시스템SW 통합도입)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통) IT관제 SMS SW 구매 (2026년 2차 시스템SW 통합도입)』 일반경쟁입찰 공고|2026-12-01",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통) IT관제 SMS SW 구매 (2026년 2차 시스템SW 통합도입)』 일반경쟁입찰 공고",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -271,6 +755,17 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "한국교직원공제회|입찰공고 게시내역_11월(하)|2026-11-30",
+      "company": "한국교직원공제회",
+      "title": "입찰공고 게시내역_11월(하)",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.ktcu.or.kr/IN/IPW-INE-100201",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "한국거래소|제18회 금융투자인 마라톤대회(2027 Bulls Race) 대행 용역|2026-11-30",
       "company": "한국거래소",
       "title": "제18회 금융투자인 마라톤대회(2027 Bulls Race) 대행 용역",
@@ -280,6 +775,149 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "수협은행|「어업인 안전조업 온라인교육 플랫폼 유지보수 용역」 입찰|2026-11-30",
+      "company": "수협은행",
+      "title": "「어업인 안전조업 온라인교육 플랫폼 유지보수 용역」 입찰 재공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17921/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협안성농식품물류센터 DAS 분배시스템 설비 교체 입찰|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협안성농식품물류센터 DAS 분배시스템 설비 교체 입찰",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|고령축산물공판장 우 부산물(혈) 판매계약 입찰공고|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "고령축산물공판장 우 부산물(혈) 판매계약 입찰공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|고령축산물공판장 우 부산물(원피) 판매계약 입찰공고|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "고령축산물공판장 우 부산물(원피) 판매계약 입찰공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|고령축산물공판장 사업장 폐기물 위탁처리 용역 입찰 계약|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "고령축산물공판장 사업장 폐기물 위탁처리 용역 입찰 계약",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)2027년 브로드컴 Tanzu 플랫폼 SW 구독』 일반경쟁입찰 공고|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)2027년 브로드컴 Tanzu 플랫폼 SW 구독』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|「NH오픈비즈니스허브」'27년도 오픈이노베이션 운영사 선정 입찰 공고|2026-11-30",
+      "company": "NH농협금융·NH농협은행",
+      "title": "「NH오픈비즈니스허브」'27년도 오픈이노베이션 운영사 선정 입찰 공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|AI데이터관리체계 구축 입찰 공고|2026-11-30",
+      "company": "KB손해보험",
+      "title": "AI데이터관리체계 구축 입찰 공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 조직개편 공사 권열별 단가계약(4권역)|2026-11-30",
+      "company": "KB손해보험",
+      "title": "2027년 조직개편 공사 권열별 단가계약(4권역)",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 조직개편 공사 권역별 단가계약(3권역)|2026-11-30",
+      "company": "KB손해보험",
+      "title": "2027년 조직개편 공사 권역별 단가계약(3권역)",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 조직개편 공사 권역별 단가계약(2권역)|2026-11-30",
+      "company": "KB손해보험",
+      "title": "2027년 조직개편 공사 권역별 단가계약(2권역)",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 조직개편 공사 권역별 단가계약(1권역)|2026-11-30",
+      "company": "KB손해보험",
+      "title": "2027년 조직개편 공사 권역별 단가계약(1권역)",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 임직원 건강관리 플랫폼 서비스 업체 선정 입찰 공고|2026-11-30",
+      "company": "KB손해보험",
+      "title": "2027년 임직원 건강관리 플랫폼 서비스 업체 선정 입찰 공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|「AI·데이터 기반 고객관리 체계 구축」 컨설팅 업체 선정을 위한 제안요청 공고|2026-11-30",
@@ -370,6 +1008,160 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "우리금융그룹·우리은행|“24*365 보안관제” 제안요청|2026-11-27",
+      "company": "우리금융그룹·우리은행",
+      "title": "“24*365 보안관제” 제안요청 재공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=941",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|2027년 신한투자증권 공종별 협력사 적격성 평가 및 선정 입찰 공고|2026-11-27",
+      "company": "신한투자증권",
+      "title": "2027년 신한투자증권 공종별 협력사 적격성 평가 및 선정 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|양식수산물재해보험 보험요율산출 연구 용역 입찰 공고|2026-11-27",
+      "company": "수협은행",
+      "title": "양식수산물재해보험 보험요율산출 연구 용역 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17913/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|「2027년 상반기 Sh수협보험 정기판촉물(핸드워시) 구매」 입찰공고|2026-11-27",
+      "company": "수협은행",
+      "title": "「2027년 상반기 Sh수협보험 정기판촉물(핸드워시) 구매」 입찰공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17914/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|「2027년 상반기 Sh수협보험 정기판촉물(미용티슈) 구매」 입찰공고|2026-11-27",
+      "company": "수협은행",
+      "title": "「2027년 상반기 Sh수협보험 정기판촉물(미용티슈) 구매」 입찰공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17915/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|2027년 상반기 한국관 운영 국제박람회(보스턴·바르셀로나·방콕·도쿄) 참가업체 모집 공고|2026-11-27",
+      "company": "수협은행",
+      "title": "2027년 상반기 한국관 운영 국제박람회(보스턴·바르셀로나·방콕·도쿄) 참가업체 모집 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17916/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|2027년 상반기 무역지원센터 연계 국제박람회(오사카·호주 멜버른·케냐 나이로비) 참가업체|2026-11-27",
+      "company": "수협은행",
+      "title": "2027년 상반기 무역지원센터 연계 국제박람회(오사카·호주 멜버른·케냐 나이로비) 참가업체",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17917/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "롯데손해보험|27년 전자금융기반시설 취약점 분석평가 사업 공고|2026-11-27",
+      "company": "롯데손해보험",
+      "title": "27년 전자금융기반시설 취약점 분석평가 사업 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://www.lotteins.co.kr/web/C/D/cdl0220.jsp?seq=161",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|부천축산물공판장 우 혈 판매 입찰공고|2026-11-27",
+      "company": "NH농협금융·NH농협은행",
+      "title": "부천축산물공판장 우 혈 판매 입찰공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협나주축산물공판장 경매장 및 지육상차 도급 계약 입찰 공고|2026-11-27",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협나주축산물공판장 경매장 및 지육상차 도급 계약 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협 성남유통센터 수산(소매) 판매용역 도급업무 입찰공고|2026-11-27",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협 성남유통센터 수산(소매) 판매용역 도급업무 입찰공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 기초서류 확인업무 계리법인 선정 입찰 공고|2026-11-27",
+      "company": "KB손해보험",
+      "title": "2027년 기초서류 확인업무 계리법인 선정 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 고객관계관리 프로그램 사은품 납품사 선정 입찰 공고|2026-11-27",
+      "company": "KB손해보험",
+      "title": "2027년 고객관계관리 프로그램 사은품 납품사 선정 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB손해보험|2027년 갱신계약 검증업무 계리법인 선정 입찰 공고|2026-11-27",
+      "company": "KB손해보험",
+      "title": "2027년 갱신계약 검증업무 계리법인 선정 입찰 공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://sp.kbinsure.co.kr/splogin.jsp",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "KB금융그룹·KB국민은행|「DCP 콘텐츠 정제 및 저작 업무」용역 계약 선정 제안요청|2026-11-27",
       "company": "KB금융그룹·KB국민은행",
       "title": "「DCP 콘텐츠 정제 및 저작 업무」용역 계약 선정 제안요청 재공고",
@@ -422,6 +1214,28 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000191/view.do?nttId=250037&menuNo=200222&pageIndex=1",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권)x86서버 이기종 구매(백업시스템 재구축)』 일반경쟁입찰 공고|2026-11-26",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권)x86서버 이기종 구매(백업시스템 재구축)』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-26",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)MSSQL DBMS SW 구매(2차 시스템SW 통합도입)』 일반경쟁입찰 공고|2026-11-26",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)MSSQL DBMS SW 구매(2차 시스템SW 통합도입)』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-26",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -491,6 +1305,17 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "신한투자증권|신한투자증권 리서치본부 인쇄물 제작 외주 협력업체 선정 공고|2026-11-25",
+      "company": "신한투자증권",
+      "title": "신한투자증권 리서치본부 인쇄물 제작 외주 협력업체 선정 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신한금융그룹·신한은행|2027년 신한금융그룹 임직원 단체상해보험 계약 입찰 공고|2026-11-25",
       "company": "신한금융그룹·신한은행",
       "title": "2027년 신한금융그룹 임직원 단체상해보험 계약 입찰 공고",
@@ -511,6 +1336,83 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "수협은행|「예산회계시스템 재구축」 입찰공고|2026-11-25",
+      "company": "수협은행",
+      "title": "「예산회계시스템 재구축」 입찰공고(재공고)",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17903/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|음성축산물공판장 우혈 판매 입찰 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "음성축산물공판장 우혈 판매 입찰 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|무기질비료(일반) 입찰 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "무기질비료(일반) 입찰 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협은행 보유 부동산 매각 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협은행 보유 부동산 매각 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협나주축산물공판장 돈 부산물 전처리 도급 계약 입찰 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협나주축산물공판장 돈 부산물 전처리 도급 계약 입찰 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『 (증권) 2027년 보안관제 서비스 계약』 제한경쟁입찰 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『[재공고](증권) 2027년 보안관제 서비스 계약』 제한경쟁입찰 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|(축산경제) ‘27년 범농협 RPA 통합운영 UiPath S/W 구매입찰 공고|2026-11-25",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(축산경제) ‘27년 범농협 RPA 통합운영 UiPath S/W 구매입찰 공고",
+      "announce_date": "2026-11-25",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "IBK기업은행|2027년 중소기업은행 재산종합보험 입찰|2026-11-25",
@@ -554,6 +1456,17 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01835098&bidPbancOrd=001",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|홈쇼핑 생방송 DP 및 판넬(소품)제작 용역업체 입찰 공고|2026-11-24",
+      "company": "수협은행",
+      "title": "홈쇼핑 생방송 DP 및 판넬(소품)제작 용역업체 입찰 공고",
+      "announce_date": "2026-11-24",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17900/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -645,6 +1558,17 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "예금보험공사|(입찰 예금보험공사 결산 및 세무업무 지원 용역|2026-11-23",
+      "company": "예금보험공사",
+      "title": "(입찰 재공고) 예금보험공사 결산 및 세무업무 지원 용역",
+      "announce_date": "2026-11-23",
+      "deadline": "-",
+      "link": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcView.do?ntcSn=60395",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신한금융그룹·신한은행|2027년 신한금융지주 광고대행사 선정 입찰 공고|2026-11-23",
       "company": "신한금융그룹·신한은행",
       "title": "2027년 신한금융지주 광고대행사 선정 입찰 공고",
@@ -665,6 +1589,39 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|고령축산물공판장 우 부산물(두/족/내장) 구매자 모집공고(추첨)|2026-11-23",
+      "company": "NH농협금융·NH농협은행",
+      "title": "고령축산물공판장 우 부산물(두/족/내장) 구매자 모집공고(추첨)",
+      "announce_date": "2026-11-23",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH투자증권 x86서버OS백업솔루션 구축 입찰 공고|2026-11-23",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH투자증권 x86서버OS백업솔루션 구축 입찰 공고",
+      "announce_date": "2026-11-23",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협금융지주 스크랩(뉴스 저작물 이용) 서비스 업체 선정|2026-11-23",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협금융지주 스크랩(뉴스 저작물 이용) 서비스 업체 선정",
+      "announce_date": "2026-11-23",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|백업테이프 폐기 업체 선정관련 입찰|2026-11-23",
@@ -689,6 +1646,39 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "하나증권|대전 콜센터 위탁운영 도급 계약의 건|2026-11-20",
+      "company": "하나증권",
+      "title": "대전 콜센터 위탁운영 도급 계약의 건",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=323&startDate=00000000&endDate=20261207&searchType=&srchWord=&srchCate1=&srchCate2=&curPage=1",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|직원 인터넷망 NPB EoS 노후 교체를 위한 구매의 건|2026-11-20",
+      "company": "신한투자증권",
+      "title": "직원 인터넷망 NPB EoS 노후 교체를 위한 구매의 건",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|신한투자증권 안산/평촌 원상복구공사 입찰 공고|2026-11-20",
+      "company": "신한투자증권",
+      "title": "신한투자증권 안산/평촌 원상복구공사 입찰 공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신용보증기금|2027년 신용보증기금 직원 셔틀버스 운행 용역 대구 · 여객운송|2026-11-20",
       "company": "신용보증기금",
       "title": "2027년 신용보증기금 직원 셔틀버스 운행 용역 대구 · 여객운송",
@@ -698,6 +1688,39 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "수협은행|「2026 수협보험 및 상호금융 실적 우수자 해외연수」 대행 용역 입찰공고|2026-11-20",
+      "company": "수협은행",
+      "title": "「2026 수협보험 및 상호금융 실적 우수자 해외연수」 대행 용역 입찰공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17898/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)IT자산 패치 통합관리시스템 구축』 제한경쟁입찰 공고|2026-11-20",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)IT자산 패치 통합관리시스템 구축』 제한경쟁입찰 공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|「대면 상품판매 녹취 분석시스템」도입장비 및 설치·유지보수업체 선정 입찰 공고|2026-11-20",
+      "company": "NH농협금융·NH농협은행",
+      "title": "「대면 상품판매 녹취 분석시스템」도입장비 및 설치·유지보수업체 선정 입찰 공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|[KB국민은행]업무용 SAS 소프트웨어 라이선스 사용 입찰 공고|2026-11-20",
@@ -832,6 +1855,39 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "수협은행|수협 바다로 POS시스템 유지보수 용역 입찰공고|2026-11-19",
+      "company": "수협은행",
+      "title": "수협 바다로 POS시스템 유지보수 용역 입찰공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17897/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|「대형유통업체 수산물(선어냉동 등) 운송업체 선정」 입찰공고|2026-11-19",
+      "company": "수협은행",
+      "title": "「대형유통업체 수산물(선어냉동 등) 운송업체 선정」 입찰공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17895/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|「대형유통업체 수산물(건어 등) 운송업체 선정」 입찰공고|2026-11-19",
+      "company": "수협은행",
+      "title": "「대형유통업체 수산물(건어 등) 운송업체 선정」 입찰공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17896/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "KB금융그룹·KB국민은행|「DCP 콘텐츠 정제 및 저작 업무」용역 업체 선정 제안요청 공고|2026-11-19",
       "company": "KB금융그룹·KB국민은행",
       "title": "「DCP 콘텐츠 정제 및 저작 업무」용역 업체 선정 제안요청 공고",
@@ -898,6 +1954,28 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "DB손해보험|DB손해보험 무인방범서비스 제공업체 선정 공개 입찰 안내|2026-11-19",
+      "company": "DB손해보험",
+      "title": "DB손해보험 무인방범서비스 제공업체 선정 공개 입찰 안내",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://idbins.com/pc/bizxpress/cmy/pr/an/FWCOMV1685_20261120(1).shtm?tp=T&tx=&ct=3",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "DB손해보험|2027년 DB손해보험 골프대회 운영대행사 선정 입찰공고|2026-11-19",
+      "company": "DB손해보험",
+      "title": "2027년 DB손해보험 골프대회 운영대행사 선정 입찰공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://idbins.com/pc/bizxpress/cmy/pr/an/FWCOMV1685_20261119.shtm?tp=T&tx=&ct=6",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "한국자산관리공사|한국자산관리공사 MRO 구매대행 사업자 선정|2026-11-18",
       "company": "한국자산관리공사",
       "title": "한국자산관리공사 MRO 구매대행 사업자 선정 재공고",
@@ -931,6 +2009,17 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "우리금융그룹·우리은행|“24*365 보안관제” 제안요청 공고|2026-11-18",
+      "company": "우리금융그룹·우리은행",
+      "title": "“24*365 보안관제” 제안요청 공고",
+      "announce_date": "2026-11-18",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=940",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신용보증기금|홍보용 디스플레이 콘텐츠 공급 및 운용·관리 대행 용역|2026-11-18",
       "company": "신용보증기금",
       "title": "홍보용 디스플레이 콘텐츠 공급 및 운용·관리 대행 용역",
@@ -951,6 +2040,39 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "수협은행|수협 조업정보알리미 앱 유지보수 용역 입찰공고|2026-11-18",
+      "company": "수협은행",
+      "title": "수협 조업정보알리미 앱 유지보수 용역 입찰공고",
+      "announce_date": "2026-11-18",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17894/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)AI투자상품 모니터링 시스템 구축』 제한경쟁입찰 공고|2026-11-18",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)AI투자상품 모니터링 시스템 구축』 제한경쟁입찰 공고",
+      "announce_date": "2026-11-18",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)데이터 품질 통합 플랫폼 구축』 제한경쟁입찰 공고|2026-11-18",
+      "company": "NH농협금융·NH농협은행",
+      "title": "(재공고)『(은행)데이터 품질 통합 플랫폼 구축』 제한경쟁입찰 공고",
+      "announce_date": "2026-11-18",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "한국은행|총무업무지원 모듈 개발 PoC 사업|2026-11-17",
@@ -1041,6 +2163,72 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "수협은행|공과금수납시스템 재구축 입찰공고|2026-11-17",
+      "company": "수협은행",
+      "title": "공과금수납시스템 재구축 입찰공고",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17889/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|2026년 충남 수산식품 판촉 지원 사업 임산부 추가모집 공고|2026-11-17",
+      "company": "수협은행",
+      "title": "2026년 충남 수산식품 판촉 지원 사업 임산부 추가모집 공고",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17887/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "미래에셋증권|미래에셋증권 전산센터 노후 통신장비 교체(2차) 사업 입찰공고|2026-11-17",
+      "company": "미래에셋증권",
+      "title": "미래에셋증권 전산센터 노후 통신장비 교체(2차) 사업 입찰공고",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344315&categoryId=1959",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "메리츠증권|해외주식 양도소득세 신고대행|2026-11-17",
+      "company": "메리츠증권",
+      "title": "해외주식 양도소득세 신고대행",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://home.imeritz.com/bbs/BbsRead.go?bbsGrpId=bascGrp&bbsId=bidding&bbsCnttTurnNo=315&listCnt=10&pageNum=1&searchDiv=&searchText=",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)VDI 가상화 서비스 SW(Horizon 8) 구독(외부개발자용 VDI)』 일반경쟁입찰 공고|2026-11-17",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)VDI 가상화 서비스 SW(Horizon 8) 구독(외부개발자용 VDI)』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협 「범농협 독서경영」위탁교육기관 입찰 공고|2026-11-17",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[재공고] 농협 「범농협 독서경영」위탁교육기관 입찰 공고",
+      "announce_date": "2026-11-17",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "IBK기업은행|지속가능성 법정공시 대응체계 수립 및 지속가능경영보고서 발간 컨설팅|2026-11-17",
       "company": "IBK기업은행",
       "title": "지속가능성 법정공시 대응체계 수립 및 지속가능경영보고서 발간 컨설팅",
@@ -1096,6 +2284,39 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "한국교직원공제회|입찰공고 게시내역_11월(상)|2026-11-16",
+      "company": "한국교직원공제회",
+      "title": "입찰공고 게시내역_11월(상)",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.ktcu.or.kr/IN/IPW-INE-100201",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "우리금융그룹·우리은행|네트워크 PoC 실시 공고|2026-11-16",
+      "company": "우리금융그룹·우리은행",
+      "title": "네트워크 PoC 실시 공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=939",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|토큰증권 발행 플랫폼 구축을 위한 서버 구매의 건|2026-11-16",
+      "company": "신한투자증권",
+      "title": "토큰증권 발행 플랫폼 구축을 위한 서버 구매의 건",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신한금융그룹·신한은행|신한금융그룹 2026 ESG Value Index 측정 프로젝트 용역 입찰공고|2026-11-16",
       "company": "신한금융그룹·신한은행",
       "title": "신한금융그룹 2026 ESG Value Index 측정 프로젝트 용역 입찰공고",
@@ -1116,6 +2337,61 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|고령축산물공판장 LPG 구매 입찰 계약|2026-11-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "고령축산물공판장 LPG 구매 입찰 계약",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『농축협 컨설팅』 수행을 위한 외부용역 입찰공고|2026-11-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『농축협 컨설팅』 수행을 위한 외부용역 입찰공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권) 정보보호 관리체계 진단』제한경쟁입찰 공고|2026-11-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권) 정보보호 관리체계 진단』제한경쟁입찰 공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)26~28 HPE 스토리지 유지보수』 제한경쟁입찰 공고|2026-11-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)26~28 HPE 스토리지 유지보수』 제한경쟁입찰 공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|[(재단) 전동식 분무기 공급 계약]|2026-11-16",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[(재단) 전동식 분무기 공급 계약]",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|「2027 KB국민은행 오리지널 콘텐츠 제작 대행사」 선정 공고|2026-11-16",
@@ -1195,6 +2471,61 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "하나증권|SSL 인증서 통합관리솔루션 구축|2026-11-13",
+      "company": "하나증권",
+      "title": "SSL 인증서 통합관리솔루션 구축",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://www.hanaw.com/corebbs5/bidAnnuce/view/view.cmd?bbsSeq=322&startDate=00000000&endDate=20261207&searchType=&srchWord=&srchCate1=&srchCate2=&curPage=1",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|어선안전관리 통신망 유지보수 용역 입찰공고|2026-11-13",
+      "company": "수협은행",
+      "title": "어선안전관리 통신망 유지보수 용역 입찰공고",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17881/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|서울우유협동조합 (구)경인낙농기술센터 매각 입찰|2026-11-13",
+      "company": "NH농협금융·NH농협은행",
+      "title": "서울우유협동조합 (구)경인낙농기술센터 매각 입찰 재공고",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)프로젝트 NEO 서버 메모리 증설』 일반경쟁입찰 공고|2026-11-13",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)프로젝트 NEO 서버 메모리 증설』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(은행)2026년 정보계 CDC 서버 도입』 일반경쟁입찰 공고|2026-11-13",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(은행)2026년 정보계 CDC 서버 도입』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "KB금융그룹·KB국민은행|방카슈랑스 사은품(헤어 앤 바디 4종세트) 구매 입찰|2026-11-13",
       "company": "KB금융그룹·KB국민은행",
       "title": "방카슈랑스 사은품(헤어 앤 바디 4종세트) 구매 입찰 재공고",
@@ -1250,6 +2581,50 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "예금보험공사|(입찰공고) 파산재단 보유부동산 등 온비드 입찰 공고(입찰일자 11월 26일)|2026-11-12",
+      "company": "예금보험공사",
+      "title": "(입찰공고) 파산재단 보유부동산 등 온비드 입찰 공고(입찰일자 11월 26일)",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcView.do?ntcSn=60378",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|방화벽 정책관리 솔루션(FireMon) 업그레이드 도입|2026-11-12",
+      "company": "신한투자증권",
+      "title": "방화벽 정책관리 솔루션(FireMon) 업그레이드 도입",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|정책보험 시스템 현황 진단 및 발전 방안 연구용역 입찰 공고|2026-11-12",
+      "company": "수협은행",
+      "title": "정책보험 시스템 현황 진단 및 발전 방안 연구용역 입찰 공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17877/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|2026년 11월 양식수산물재해보험 품목별 적용가격 공시|2026-11-12",
+      "company": "수협은행",
+      "title": "2026년 11월 양식수산물재해보험 품목별 적용가격 공시",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17880/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "기술보증기금|스마트 테크브릿지 최적화 등의 유지관리 용역|2026-11-12",
       "company": "기술보증기금",
       "title": "스마트 테크브릿지 최적화 등의 유지관리 용역",
@@ -1270,6 +2645,50 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협 안성미양 통합저온물류센터 신축 및 중부자재유통센터 부속창고 증축공사(통신) 공고|2026-11-12",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협 안성미양 통합저온물류센터 신축 및 중부자재유통센터 부속창고 증축공사(통신) 공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협 성남유통센터 축산 소포장용역(소매·식자재) 도급업무 입찰 공고|2026-11-12",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협 성남유통센터 축산 소포장용역(소매·식자재) 도급업무 입찰 공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|[(증권)2026년 전산자산 매각] 일반경쟁입찰 공고|2026-11-12",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[(증권)2026년 전산자산 매각] 일반경쟁입찰 공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|NH농협은행 호치민지점 인가획득 및 베트남 IFC지점 진출 자문 입찰 공고|2026-11-12",
+      "company": "NH농협금융·NH농협은행",
+      "title": "NH농협은행 호치민지점 인가획득 및 베트남 IFC지점 진출 자문 입찰 공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|[KB국민은행]IBM 서버용 솔루션 유지보수 입찰|2026-11-12",
@@ -1371,6 +2790,28 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "우리금융그룹·우리은행|“SOAR 시스템 (통합보안 자동화 대응) 구축” 제안요청 공고|2026-11-11",
+      "company": "우리금융그룹·우리은행",
+      "title": "“SOAR 시스템 (통합보안 자동화 대응) 구축” 제안요청 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=937",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "우리금융그룹·우리은행|“SIEM 시스템 (통합보안 수집 및 분석) 구축” 제안요청 공고|2026-11-11",
+      "company": "우리금융그룹·우리은행",
+      "title": "“SIEM 시스템 (통합보안 수집 및 분석) 구축” 제안요청 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=938",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "신용보증기금|신용보증기금 「부동산 통합관리서비스」도입 용역|2026-11-11",
       "company": "신용보증기금",
       "title": "신용보증기금 「부동산 통합관리서비스」도입 용역",
@@ -1402,6 +2843,116 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협경제지주 부산공판장 시설운영 용역 입찰 공고|2026-11-11",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협경제지주 부산공판장 시설운영 용역 입찰 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권)x86 이기종 서버 구매(주문 공용 FEP 재구축)』 일반경쟁입찰 공고|2026-11-11",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권)x86 이기종 서버 구매(주문 공용 FEP 재구축)』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(손해)시스코(CISCO) 스위치(L2, L3) 구매(단말기 망분리 실시 네트워크 장비도입)』 일반경쟁입찰 공고|2026-11-11",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(손해)시스코(CISCO) 스위치(L2, L3) 구매(단말기 망분리 실시 네트워크 장비도입)』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|[스크랩(뉴스저작물 이용)서비스 업체 선정 공고]|2026-11-11",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[스크랩(뉴스저작물 이용)서비스 업체 선정 재입찰 공고]",
+      "announce_date": "2026-11-11",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "한국자산관리공사|「중앙전파관리소 증축」 건축공사 정기안전점검 수행기관 지정 공고|2026-11-10",
+      "company": "한국자산관리공사",
+      "title": "「중앙전파관리소 증축」 건축공사 정기안전점검 수행기관 지정 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|출자정보지원 재해복구시스템 구축 입찰공고(재게시)|2026-11-10",
+      "company": "수협은행",
+      "title": "출자정보지원 재해복구시스템 구축 입찰공고(재게시)",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17875/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "수협은행|수협 조업정보알리미 앱 DMZ망 L4 스위치 교체사업(2차|2026-11-10",
+      "company": "수협은행",
+      "title": "수협 조업정보알리미 앱 DMZ망 L4 스위치 교체사업(2차 재공고)",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://suhyup.co.kr/bbs/suhyup/23/17876/artclView.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|농협은행 퇴직연금 DM안내장 제작 및 공급 대행사 선정 제한경쟁입찰 공고|2026-11-10",
+      "company": "NH농협금융·NH농협은행",
+      "title": "농협은행 퇴직연금 DM안내장 제작 및 공급 대행사 선정 제한경쟁입찰 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)안랩 방화벽_침입차단 시스템 유지보수』 일반경쟁입찰 공고|2026-11-10",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)안랩 방화벽_침입차단 시스템 유지보수』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(공통)DB접근제어 및 원장변경기록관리시스템 유지보수』 일반경쟁입찰 공고|2026-11-10",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(공통)DB접근제어 및 원장변경기록관리시스템 유지보수』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|정보계(ADW) 데이터 이행을 위한 IT자원 구매 입찰 공고|2026-11-10",
@@ -1481,6 +3032,28 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "우리금융그룹·우리은행|“우리금융상암센터 통신 케이블 정리 공사” 입찰 공고|2026-11-09",
+      "company": "우리금융그룹·우리은행",
+      "title": "“우리금융상암센터 통신 케이블 정리 공사” 입찰 공고",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://www.woorifis.com/kor/company/announceDetail?boardId=936",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "신한투자증권|슈퍼SOL 증권 UIUX 전담반 운영 사업|2026-11-09",
+      "company": "신한투자증권",
+      "title": "슈퍼SOL 증권 UIUX 전담반 운영 사업",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
       "id": "금융위원회|27년도 특사경 디지털포렌식 SW 및 전문장비 유지보수 사업|2026-11-09",
       "company": "금융위원회",
       "title": "27년도 특사경 디지털포렌식 SW 및 전문장비 유지보수 사업",
@@ -1501,6 +3074,39 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|『(증권)정보보호포탈 시스템 재구축』 일반경쟁입찰 공고|2026-11-09",
+      "company": "NH농협금융·NH농협은행",
+      "title": "『(증권)정보보호포탈 시스템 재구축』 일반경쟁입찰 공고",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|(중앙회)데이터 분석시스템 고도화 개발|2026-11-09",
+      "company": "NH농협금융·NH농협은행",
+      "title": "[재공고](중앙회)데이터 분석시스템 고도화 개발",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "NH농협금융·NH농협은행|2026년도 농축협 퇴직직원 공로패 제작 입찰 공고|2026-11-09",
+      "company": "NH농협금융·NH농협은행",
+      "title": "2026년도 농축협 퇴직직원 공로패 제작 입찰 공고",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "KB금융그룹·KB국민은행|2027년「직무·디지털 분야」 위탁교육 업체 선정 제안요청 공고|2026-11-09",

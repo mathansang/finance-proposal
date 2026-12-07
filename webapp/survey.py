@@ -19,6 +19,8 @@ from urllib.parse import quote, urljoin
 import requests
 from bs4 import BeautifulSoup
 
+from board_fetchers import FETCHER_MAP
+
 DATA_PATH = Path(__file__).parent / "data" / "results.json"
 RESULTS_MD = Path(__file__).parent.parent / "results.md"
 
@@ -44,13 +46,16 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "fetcher": "shinhan",
     },
     "하나금융그룹·하나은행": {
-        "url": "https://banking.kebhana.com/cont/news/news01/index.jsp",
+        "url": "https://www.kebhana.com/cont/news/news01/index.jsp",
+        "fetcher": "hana",
     },
     "우리금융그룹·우리은행": {
         "url": "https://www.woorifis.com/kor/company/announceList",
+        "fetcher": "woori",
     },
     "NH농협금융·NH농협은행": {
         "url": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+        "fetcher": "nh",
     },
     "IBK기업은행": {
         "url": "https://www.ibk.co.kr/cyber/noticeListCyber.ibk?pageId=IR03010400",
@@ -70,33 +75,40 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     # 증권
     "미래에셋증권": {
         "url": "https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1959",
+        "fetcher": "mirae",
     },
     "한국투자증권": {
         "url": "https://securities.koreainvestment.com/main/customer/notice/Notice.jsp",
     },
     "NH투자증권": {
         "url": "https://www.nonghyup.com/ecenter/bid/bidList.do",
+        "fetcher": "nhsec",
     },
     "삼성증권": {
         "url": "https://www.samsungsecurities.co.kr/kor/invest/notice.do",
     },
     "KB증권": {
         "url": "https://bbs.kbsec.com/BBS/45",
+        "fetcher": "kbsec",
     },
     "신한투자증권": {
         "url": "https://bbs2.shinhansec.com/board/message/list.do?boardName=itbusiness&gubun=new_ir",
+        "fetcher": "shinhansec",
     },
     "하나증권": {
         "url": "https://www.hanaw.com/corebbs5/bidAnnuce/list/list.cmd",
+        "fetcher": "hanaw",
     },
     "키움증권": {
         "url": "https://www3.kiwoom.com/h/ir/info/VAnnounceInfoView",
     },
     "메리츠증권": {
         "url": "https://home.imeritz.com/bbs/BbsList.go?bbsGrpId=bascGrp&bbsId=bidding",
+        "fetcher": "meritzsec",
     },
     "IBK투자증권": {
         "url": "https://www.ibksystem.co.kr/board?brdId=BRD002",
+        "fetcher": "ibksystem",
     },
     "넥스트증권": {
         "url": "https://next-securities.com/content/Getcontent.do?content=4000503",
@@ -127,12 +139,14 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     },
     "IBK연금보험": {
         "url": "https://www.ibki.co.kr/process/HP_PBANO_MGMT_PEL_LIST?pbano_sctn_cod=0006",
+        "fetcher": "ibki",
         "prefer_g2b": True,
     },
     # 카드·캐피탈·상호금융·공공금융
     "수협은행": {
         "url": "https://suhyup.co.kr/bbs/suhyup/23/artclList.do",
         "org_key": "수협은행",
+        "fetcher": "suhyup",
         "prefer_g2b": True,
     },
     "신한카드": {
@@ -168,12 +182,14 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     },
     "DB손해보험": {
         "url": "https://idbins.com/pc/bizxpress/contentTemplet/cmy/pr/an/list.jsp",
+        "fetcher": "dbins",
     },
     "현대해상": {
         "url": "https://www.hi.co.kr/serviceAction.do?menuId=200000",
     },
     "KB손해보험": {
         "url": "https://sp.kbinsure.co.kr/splogin.jsp",
+        "fetcher": "kbinsure",
     },
     "메리츠화재": {
         "url": "https://www.meritzfire.com/footer/notice.do",
@@ -183,6 +199,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     },
     "롯데손해보험": {
         "url": "https://www.lotteins.co.kr/web/C/D/cdl0220.jsp",
+        "fetcher": "lotteins",
     },
     # 공공·유관
     "금융감독원": {
@@ -193,6 +210,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     "금융위원회": {
         "url": "https://www.fsc.go.kr/no010104",
         "org_key": "금융위원회",
+        "fetcher": "fsc",
         "prefer_g2b": True,
     },
     "한국은행": {
@@ -218,11 +236,13 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     "예금보험공사": {
         "url": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do",
         "org_key": "예금보험공사",
+        "fetcher": "kdic",
         "prefer_g2b": True,
     },
     "한국자산관리공사": {
         "url": "https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480",
         "org_key": "한국자산관리공사",
+        "fetcher": "kamco",
         "prefer_g2b": True,
     },
     "한국주택금융공사": {
@@ -249,6 +269,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     "한국교직원공제회": {
         "url": "https://www.ktcu.or.kr/IN/IPW-INE-100201",
         "org_key": "한국교직원공제회",
+        "fetcher": "ktcu",
         "prefer_g2b": True,
     },
     "은행연합회": {
@@ -452,12 +473,27 @@ def _is_target(title: str) -> bool:
 
 def fetch_modoobid(org_name: str) -> list[dict[str, Any]]:
     """기관 공개목록에서 개별 공고 상세 URL(/bid/…)을 추출."""
+    import time as _time
+
     list_url = f"https://www.modoobid.co.kr/bid/org/{quote(org_name)}"
-    try:
-        resp = requests.get(list_url, headers=HEADERS, timeout=25)
-        resp.raise_for_status()
-    except requests.RequestException as e:
-        return [{"error": str(e), "title": "", "posted": None}]
+    last_err: Exception | None = None
+    resp = None
+    for attempt in range(4):
+        try:
+            resp = requests.get(list_url, headers=HEADERS, timeout=25)
+            if resp.status_code == 429:
+                _time.sleep(1.5 * (attempt + 1))
+                continue
+            resp.raise_for_status()
+            break
+        except requests.RequestException as e:
+            last_err = e
+            _time.sleep(1.0 * (attempt + 1))
+            resp = None
+    else:
+        return [{"error": str(last_err or "modoobid 429"), "title": "", "posted": None}]
+    if resp is None:
+        return [{"error": str(last_err or "modoobid 실패"), "title": "", "posted": None}]
 
     soup = BeautifulSoup(resp.text, "lxml")
     items: list[dict[str, Any]] = []
@@ -490,6 +526,7 @@ def fetch_modoobid(org_name: str) -> list[dict[str, Any]]:
             "link": detail,
         })
 
+    _time.sleep(0.35)
     return items
 
 
@@ -1362,12 +1399,16 @@ def refresh_survey() -> dict[str, Any]:
         elif fetcher == "lssec":
             official_notices = filter_period(fetch_lssec_notices(), start, end)
             channels.append("공식(LS증권)")
+        elif fetcher in FETCHER_MAP:
+            official_notices = filter_period(FETCHER_MAP[str(fetcher)](), start, end)
+            channels.append(f"공식({fetcher})")
         elif base.get("source") == "board" and not is_aggregator_url(base_link):
             channels.append("공식게시판")
 
         # 2) 모두입찰 등 중계는 후순위
         #    - 순수 공식게시판(은행·증권 등 수동 유지)은 중계로 덮지 않음
         #    - 공식 fetcher hit가 있으면 중계 생략, 없을 때만 보조 수집
+        #    - org_key/prefer_g2b 있으면 공식 미연동이어도 중계 허용
         official_has_target = any(
             _is_target(str(n.get("title") or "")) for n in official_notices
         )
@@ -1375,6 +1416,8 @@ def refresh_survey() -> dict[str, Any]:
             base.get("source") == "board"
             and not is_aggregator_url(base_link)
             and not fetcher
+            and not org_keys
+            and not prefer_g2b
         )
         use_secondary = bool(org_keys) and not pure_board and not official_has_target
 
