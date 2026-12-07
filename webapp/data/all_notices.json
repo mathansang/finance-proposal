@@ -1,11 +1,22 @@
 {
-  "updated_at": "2026-12-07 10:39:23",
+  "updated_at": "2026-12-07 10:55:21",
   "window_years": 6,
   "cutoff_date": "2020-12-07",
-  "added": 146,
-  "updated": 82,
-  "count": 312,
+  "added": 1,
+  "updated": 228,
+  "count": 313,
   "items": [
+    {
+      "id": "한국수출입은행|「튀르키예 이즈미르 북동부 순환도로 PPP 사업」타당성 조사(F/S) 용역|2026-12-07",
+      "company": "한국수출입은행",
+      "title": "「튀르키예 이즈미르 북동부 순환도로 PPP 사업」타당성 조사(F/S) 용역",
+      "announce_date": "2026-12-07",
+      "deadline": "2027-01-19",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868082&bidPbancOrd=000",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     {
       "id": "NH농협금융·NH농협은행|『(공통)2027년 영업점 및 센터 사용자 통신장비 유지보수』 일반경쟁입찰 공고|2026-12-07",
       "company": "NH농협금융·NH농협은행",
@@ -980,7 +991,7 @@
       "title": "(2026/27 KSP-AfDB 공동컨설팅) 탄자니아 깨끗한 잔지바르를 위한 폐기물 분리 체계 강화",
       "announce_date": "2026-11-27",
       "deadline": "2026-12-14",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854147&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2611S01854147000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-07"
