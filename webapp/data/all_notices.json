@@ -1,84 +1,18 @@
 {
-  "updated_at": "2026-12-07 07:47:45",
+  "updated_at": "2026-12-07 10:22:58",
   "window_years": 6,
   "cutoff_date": "2020-12-07",
-  "added": 8,
-  "updated": 105,
-  "count": 150,
+  "added": 24,
+  "updated": 58,
+  "count": 166,
   "items": [
     {
-      "id": "한국주택금융공사|취소2027년 한국주택금융공사 정보화사업 원가계산 용역|2026-12-04",
-      "company": "한국주택금융공사",
-      "title": "취소2027년 한국주택금융공사 정보화사업 원가계산 용역",
+      "id": "KB금융그룹·KB국민은행|[그룹공동] GPU 팜(Farm) 구축을 위한 NPU 서버 및 관련자원 구매 입찰|2026-12-04",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[그룹공동] GPU 팜(Farm) 구축을 위한 NPU 서버 및 관련자원 구매 입찰 재공고",
       "announce_date": "2026-12-04",
       "deadline": "-",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01877861&bidPbancOrd=001",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "한국주택금융공사|2027년 한국주택금융공사 정보화사업 원가계산 용역|2026-12-04",
-      "company": "한국주택금융공사",
-      "title": "2027년 한국주택금융공사 정보화사업 원가계산 용역",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-15",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879848&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "한국교직원공제회|데이터 플랫폼 구축 사업|2026-12-04",
-      "company": "한국교직원공제회",
-      "title": "데이터 플랫폼 구축 사업",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876012&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "한국거래소|2027년도 한국거래소 펀드 성과평가 및 투자관리 용역|2026-12-04",
-      "company": "한국거래소",
-      "title": "2027년도 한국거래소 펀드 성과평가 및 투자관리 용역",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-15",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880029&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "한국거래소|2027년도 한국거래소 자금운용계획 수립 용역|2026-12-04",
-      "company": "한국거래소",
-      "title": "2027년도 한국거래소 자금운용계획 수립 용역",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-15",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880105&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "신용보증기금|신용보증기금 업무시스템 유지관리|2026-12-04",
-      "company": "신용보증기금",
-      "title": "신용보증기금 업무시스템 유지관리",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879214&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "신용보증기금|2027년도 신용보증기금 직원 채용 대행 용역업체 선정|2026-12-04",
-      "company": "신용보증기금",
-      "title": "2027년도 신용보증기금 직원 채용 대행 용역업체 선정",
-      "announce_date": "2026-12-04",
-      "deadline": "2026-12-21",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880387&bidPbancOrd=000",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147609&bbsMode=view",
       "hit": false,
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
@@ -92,17 +26,6 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01875492&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "기술보증기금|2027년도 기술보증기금 사보 제작 용역|2026-12-03",
-      "company": "기술보증기금",
-      "title": "2027년도 기술보증기금 사보 제작 용역",
-      "announce_date": "2026-12-03",
-      "deadline": "2026-12-14",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01876191&bidPbancOrd=000",
-      "hit": false,
-      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -125,7 +48,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01871016&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국수출입은행|(2026/27 KSP 정책자문) 튀르키예 핵심 광물 로드맵|2026-12-02",
@@ -144,9 +67,31 @@
       "title": "2027년도 근로자지원프로그램 운영",
       "announce_date": "2026-12-02",
       "deadline": "2026-12-15",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873155&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2612S01873155000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행]상담이슈·VOC관리 Agent 구축 구매 제안요청 공고|2026-12-02",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행]상담이슈·VOC관리 Agent 구축 구매 제안요청 공고",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147659&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|KB리브모바일 통신업 영업보고서 작성지원용역 모집|2026-12-02",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "KB리브모바일 통신업 영업보고서 작성지원용역 모집(재공고)",
+      "announce_date": "2026-12-02",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147663&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -198,11 +143,11 @@
       "company": "신용보증기금",
       "title": "신용보증기금 기술평가 자문인력 용역계약",
       "announce_date": "2026-12-01",
-      "deadline": "2026-12-17",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01868207&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2612S01868207000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융감독원|차량운반구(중형 승합_현대 이-카운티)매각|2026-12-01",
@@ -213,6 +158,17 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000191/view.do?nttId=250229&menuNo=200222&pageIndex=1",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|전자등기시스템 노후 서버 교체 및 이중화 구축 구매 입찰 공고|2026-12-01",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "전자등기시스템 노후 서버 교체 및 이중화 구축 구매 입찰 공고",
+      "announce_date": "2026-12-01",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147575&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -242,11 +198,11 @@
       "company": "한국주택금융공사",
       "title": "한국주택금융공사 2027년도 업무용차량 보험 가입",
       "announce_date": "2026-11-30",
-      "deadline": "2026-12-07",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864216&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01864216000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국은행|한국은행 2027년도 신문 저작권 및 스크랩 용역|2026-11-30",
@@ -257,7 +213,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864037&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국은행|2027년 한국은행 경제연구원 국제컨퍼런스 행사대행 용역(긴급)|2026-11-30",
@@ -268,7 +224,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864029&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국수출입은행|「필리핀 Pasay 360 스마트시티 지능형 물순환 인프라 구축 사업」타당성조사(F/S) 용역|2026-11-30",
@@ -323,6 +279,17 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01864288&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「AI·데이터 기반 고객관리 체계 구축」 컨설팅 업체 선정을 위한 제안요청 공고|2026-11-30",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「AI·데이터 기반 고객관리 체계 구축」 컨설팅 업체 선정을 위한 제안요청 공고",
+      "announce_date": "2026-11-30",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147340&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -341,11 +308,11 @@
       "company": "한국자산관리공사",
       "title": "캠코인재개발원 액화석유가스(LPG) 구매 입찰 충남 · 고압가스관련/액화가스",
       "announce_date": "2026-11-27",
-      "deadline": "2026-12-07",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01842058&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611P01842058000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국수출입은행|(2026/27 KSP-EBRD 공동컨설팅) 이집트 수에즈운하 경제구역(SCZone) 발전을 위한 디지털화 및 제도 개혁|2026-11-27",
@@ -364,7 +331,7 @@
       "title": "(2026/27 KSP-CAF 공동컨설팅) 아르헨티나 네우켄 지역의 지속 가능한 스마트 위생관리 모델 구축: 폐기물 제로 슬러지 전환",
       "announce_date": "2026-11-27",
       "deadline": "2026-12-15",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855929&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2611S01855929000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-07"
@@ -400,6 +367,17 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862629&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「DCP 콘텐츠 정제 및 저작 업무」용역 계약 선정 제안요청|2026-11-27",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「DCP 콘텐츠 정제 및 저작 업무」용역 계약 선정 제안요청 재공고",
+      "announce_date": "2026-11-27",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147323&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -433,7 +411,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859978&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융감독원|노후 SW 업그레이드 및 서버 운영환경 개선사업|2026-11-26",
@@ -444,6 +422,39 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000191/view.do?nttId=250037&menuNo=200222&pageIndex=1",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「KB국민은행 시설공사(호남지역) 협력업체 모집」 공고|2026-11-26",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「KB국민은행 시설공사(호남지역) 협력업체 모집」 공고",
+      "announce_date": "2026-11-26",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147444&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「KB국민은행 시설공사(충청지역) 협력업체 모집」 공고|2026-11-26",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「KB국민은행 시설공사(충청지역) 협력업체 모집」 공고",
+      "announce_date": "2026-11-26",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147443&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행] [그룹공동] GPU 팜(Farm) 구축을 위한 NPU 서버 및 관련자원 구매 입찰 공고|2026-11-26",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행] [그룹공동] GPU 팜(Farm) 구축을 위한 NPU 서버 및 관련자원 구매 입찰 공고",
+      "announce_date": "2026-11-26",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147442&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -477,7 +488,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855248&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "신한금융그룹·신한은행|2027년 신한금융그룹 임직원 단체상해보험 계약 입찰 공고|2026-11-25",
@@ -495,11 +506,11 @@
       "company": "신용보증기금",
       "title": "신용보증기금 SNS채널 콘텐츠 기획·제작 및 운영·관리대행 용역",
       "announce_date": "2026-11-25",
-      "deadline": "2026-12-10",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854683&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01854683000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "IBK기업은행|2027년 중소기업은행 재산종합보험 입찰|2026-11-25",
@@ -517,22 +528,22 @@
       "company": "한국주택금융공사",
       "title": "뉴스저작물 통합이용시스템 이용 및 스크랩 대행 용역(긴급)",
       "announce_date": "2026-11-24",
-      "deadline": "2026-12-07",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851014&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01851014000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국자산관리공사|2027년 한국자산관리공사 뉴스저작물 이용 및 스크랩대행·미디어리포트 용역|2026-11-24",
       "company": "한국자산관리공사",
       "title": "2027년 한국자산관리공사 뉴스저작물 이용 및 스크랩대행·미디어리포트 용역",
       "announce_date": "2026-11-24",
-      "deadline": "2026-12-09",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01851289&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01851289000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국산업은행|Brity Automation 솔루션 유상 유지보수 추진|2026-11-24",
@@ -572,22 +583,22 @@
       "company": "한국주택금융공사",
       "title": "2026년 통계소프트웨어(SAS) 연장 계약",
       "announce_date": "2026-11-23",
-      "deadline": "2026-11-30",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847637&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611P01847637000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국자산관리공사|나라키움 천안통합청사 건물종합관리용역|2026-11-23",
       "company": "한국자산관리공사",
       "title": "나라키움 천안통합청사 건물종합관리용역",
       "announce_date": "2026-11-23",
-      "deadline": "2026-12-03",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848640&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01848640000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국예탁결제원|전화녹취장비 구매|2026-11-23",
@@ -598,40 +609,40 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01848921&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국교직원공제회|2027년 한국교직원공제회 기념품 구매(제급여용)|2026-11-23",
       "company": "한국교직원공제회",
       "title": "2027년 한국교직원공제회 기념품 구매(제급여용)",
       "announce_date": "2026-11-23",
-      "deadline": "2026-12-01",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847595&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611P01847595000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국교직원공제회|2027년 한국교직원공제회 기념품 구매(신규임용교원 및 대형분회 홍보용)|2026-11-23",
       "company": "한국교직원공제회",
       "title": "2027년 한국교직원공제회 기념품 구매(신규임용교원 및 대형분회 홍보용)",
       "announce_date": "2026-11-23",
-      "deadline": "2026-12-01",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847557&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611P01847557000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "예금보험공사|예금보험공사 결산 및 세무업무 지원 용역|2026-11-23",
       "company": "예금보험공사",
       "title": "예금보험공사 결산 및 세무업무 지원 용역",
       "announce_date": "2026-11-23",
-      "deadline": "2026-12-04",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847784&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01847784000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "신한금융그룹·신한은행|2027년 신한금융지주 광고대행사 선정 입찰 공고|2026-11-23",
@@ -649,10 +660,21 @@
       "company": "신용보증기금",
       "title": "2027년 뉴스저작물 이용 및 스크랩 대행 용역",
       "announce_date": "2026-11-23",
-      "deadline": "2026-12-09",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01847771&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01847771000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|백업테이프 폐기 업체 선정관련 입찰|2026-11-23",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "백업테이프 폐기 업체 선정관련 입찰 재공고",
+      "announce_date": "2026-11-23",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147404&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -671,10 +693,32 @@
       "company": "신용보증기금",
       "title": "2027년 신용보증기금 직원 셔틀버스 운행 용역 대구 · 여객운송",
       "announce_date": "2026-11-20",
-      "deadline": "2026-11-30",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01844214&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01844214000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행]업무용 SAS 소프트웨어 라이선스 사용 입찰 공고|2026-11-20",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행]업무용 SAS 소프트웨어 라이선스 사용 입찰 공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147277&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|2026 회계연도 KB 리브모바일 영업보고서 작성지원 용역 공고|2026-11-20",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "2026 회계연도 KB 리브모바일 영업보고서 작성지원 용역 공고",
+      "announce_date": "2026-11-20",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147397&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -752,7 +796,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01841412&bidPbancOrd=000",
       "hit": true,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국수출입은행|(긴급)「이집트 PMA(Project Management Advisor)」파견 용역|2026-11-19",
@@ -760,7 +804,7 @@
       "title": "(재공고)(긴급)「이집트 PMA(Project Management Advisor)」파견 용역",
       "announce_date": "2026-11-19",
       "deadline": "2026-12-01",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840056&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2611S01840056000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-07"
@@ -786,6 +830,39 @@
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「DCP 콘텐츠 정제 및 저작 업무」용역 업체 선정 제안요청 공고|2026-11-19",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「DCP 콘텐츠 정제 및 저작 업무」용역 업체 선정 제안요청 공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147382&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행]SAS 소프트웨어 라이선스 사용 입찰|2026-11-19",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행]SAS 소프트웨어 라이선스 사용 입찰 재공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147268&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|2027년 「전행 영업력강화 프로그램」 포상 운영을 위한 경품(순금휘장) 구매 관련 입찰|2026-11-19",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "2027년 「전행 영업력강화 프로그램」 포상 운영을 위한 경품(순금휘장) 구매 관련 입찰 재공고",
+      "announce_date": "2026-11-19",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147383&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     {
       "id": "IBK기업은행|신평동지점 이전에 따른 구점포 원상복구 건축공사|2026-11-19",
@@ -825,11 +902,11 @@
       "company": "한국자산관리공사",
       "title": "한국자산관리공사 MRO 구매대행 사업자 선정 재공고",
       "announce_date": "2026-11-18",
-      "deadline": "2026-11-30",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01838375&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01838375000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국은행|한국은행 PC용 SAS임차|2026-11-18",
@@ -840,7 +917,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839779&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국산업은행|한국산업은행 상시 회계자문 용역|2026-11-18",
@@ -858,22 +935,22 @@
       "company": "신용보증기금",
       "title": "홍보용 디스플레이 콘텐츠 공급 및 운용·관리 대행 용역",
       "announce_date": "2026-11-18",
-      "deadline": "2026-12-03",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01840336&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01840336000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "신용보증기금|신용보증기금 탄소중립 기여도 평가 건설팅|2026-11-18",
       "company": "신용보증기금",
       "title": "신용보증기금 탄소중립 기여도 평가 건설팅",
       "announce_date": "2026-11-18",
-      "deadline": "2026-12-03",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01839280&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01839280000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국은행|총무업무지원 모듈 개발 PoC 사업|2026-11-17",
@@ -884,7 +961,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836523&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국은행|2027년도 한국은행 도서관 국내외 도서구입|2026-11-17",
@@ -895,7 +972,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834738&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국산업은행|한국산업은행 노원지점 이전공사(전기공사)|2026-11-17",
@@ -957,11 +1034,11 @@
       "company": "신용보증기금",
       "title": "신용보증기금 본점 웰니스공간 조성공사",
       "announce_date": "2026-11-17",
-      "deadline": "2026-11-25",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01836637&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611C01836637000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "IBK기업은행|지속가능성 법정공시 대응체계 수립 및 지속가능경영보고서 발간 컨설팅|2026-11-17",
@@ -994,7 +1071,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01832853&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국산업은행|자체 BIS비율 산출시스템 개발 위탁감리|2026-11-16",
@@ -1034,10 +1111,32 @@
       "company": "기술보증기금",
       "title": "2027년 뉴스저작물 통합 이용시스템 용역",
       "announce_date": "2026-11-16",
-      "deadline": "2026-11-30",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01831860&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01831860000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|「2027 KB국민은행 오리지널 콘텐츠 제작 대행사」 선정 공고|2026-11-16",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "「2027 KB국민은행 오리지널 콘텐츠 제작 대행사」 선정 공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147359&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행] 소유부동산 매각 공고|2026-11-16",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행] 소유부동산 매각 공고",
+      "announce_date": "2026-11-16",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147253&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -1067,11 +1166,11 @@
       "company": "한국자산관리공사",
       "title": "주택공급 촉진을 위한 PF사업장 정상화 지원 법무자문",
       "announce_date": "2026-11-13",
-      "deadline": "2026-11-24",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828487&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01828487000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국예탁결제원|2027년 사보(KSDian) 제작 용역|2026-11-13",
@@ -1082,7 +1181,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01828441&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국거래소|탄소크레딧시장 도입 및 장내 탄소크레딧 거래 부가가치세 면제 필요성 연구용역|2026-11-13",
@@ -1093,6 +1192,17 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01829291&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|방카슈랑스 사은품(헤어 앤 바디 4종세트) 구매 입찰|2026-11-13",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "방카슈랑스 사은품(헤어 앤 바디 4종세트) 구매 입찰 재공고",
+      "announce_date": "2026-11-13",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147099&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -1122,43 +1232,54 @@
       "company": "한국해양진흥공사",
       "title": "2026년 금융자산 평가용역",
       "announce_date": "2026-11-12",
-      "deadline": "2026-11-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01823665&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01823665000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국자산관리공사|부산전산센터 방수 천장 공사|2026-11-12",
       "company": "한국자산관리공사",
       "title": "부산전산센터 방수 천장 공사",
       "announce_date": "2026-11-12",
-      "deadline": "2026-11-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01826258&bidPbancOrd=001",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611C01826258001/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "기술보증기금|스마트 테크브릿지 최적화 등의 유지관리 용역|2026-11-12",
       "company": "기술보증기금",
       "title": "스마트 테크브릿지 최적화 등의 유지관리 용역",
       "announce_date": "2026-11-12",
-      "deadline": "2026-12-23",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01826498&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01826498000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "기술보증기금|기업승계 M&A 매칭시스템 최적화 등의 유지관리 용역|2026-11-12",
       "company": "기술보증기금",
       "title": "기업승계 M&A 매칭시스템 최적화 등의 유지관리 용역",
       "announce_date": "2026-11-12",
-      "deadline": "2026-12-23",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01827002&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01827002000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|[KB국민은행]IBM 서버용 솔루션 유지보수 입찰|2026-11-12",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "[KB국민은행]IBM 서버용 솔루션 유지보수 입찰 재공고",
+      "announce_date": "2026-11-12",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147152&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -1225,7 +1346,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01822854&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국수출입은행|우즈베키스탄 고속철도차량 추가구매사업 F/S(타당성조사) 용역|2026-11-11",
@@ -1233,7 +1354,7 @@
       "title": "우즈베키스탄 고속철도차량 추가구매사업 F/S(타당성조사) 용역",
       "announce_date": "2026-11-11",
       "deadline": "2026-11-24",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01823046&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2611S01823046000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-07"
@@ -1244,7 +1365,7 @@
       "title": "(재공고)(긴급) 노후 정보보호 인프라 교체",
       "announce_date": "2026-11-11",
       "deadline": "2026-11-24",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01820874&bidPbancOrd=000",
+      "link": "https://www.modoobid.co.kr/bid/2611S01820874000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-07"
@@ -1254,11 +1375,11 @@
       "company": "신용보증기금",
       "title": "신용보증기금 「부동산 통합관리서비스」도입 용역",
       "announce_date": "2026-11-11",
-      "deadline": "2026-11-26",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01824007&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01824007000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융위원회|27년도 불공정거래조사시스템 유지보수 사업|2026-11-11",
@@ -1269,7 +1390,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01823657&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융결제원|금융결제원 AI 지원 환경 강화 관련 전산기기 도입|2026-11-11",
@@ -1280,6 +1401,50 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01824080&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|정보계(ADW) 데이터 이행을 위한 IT자원 구매 입찰 공고|2026-11-10",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "정보계(ADW) 데이터 이행을 위한 IT자원 구매 입찰 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147069&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|백업테이프 폐기 업체 선정관련 입찰공고|2026-11-10",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "백업테이프 폐기 업체 선정관련 입찰공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147070&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|KB리브모바일 멤버십 서비스 모바일 쿠폰 업체 공고|2026-11-10",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "KB리브모바일 멤버십 서비스 모바일 쿠폰 업체 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147068&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|2027년 「전행 영업력강화 프로그램」 포상 운영을 위한 경품(순금휘장) 구매 관련 입찰 공고|2026-11-10",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "2027년 「전행 영업력강화 프로그램」 포상 운영을 위한 경품(순금휘장) 구매 관련 입찰 공고",
+      "announce_date": "2026-11-10",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147065&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {
@@ -1298,22 +1463,22 @@
       "company": "한국주택금융공사",
       "title": "KHFC MBS 2026년 12월 발행분 전자입찰사 선정",
       "announce_date": "2026-11-09",
-      "deadline": "2026-11-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01818321&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01818321000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "한국자산관리공사|기업지원 통합 전산시스템 구축 개인정보영향평가 용역|2026-11-09",
       "company": "한국자산관리공사",
       "title": "기업지원 통합 전산시스템 구축 개인정보영향평가 용역",
       "announce_date": "2026-11-09",
-      "deadline": "2026-11-16",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01818843&bidPbancOrd=000",
+      "deadline": "-",
+      "link": "https://www.modoobid.co.kr/bid/2611S01818843000/2026",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융위원회|27년도 특사경 디지털포렌식 SW 및 전문장비 유지보수 사업|2026-11-09",
@@ -1324,7 +1489,7 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817444&bidPbancOrd=000",
       "hit": false,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-02"
     },
     {
       "id": "금융위원회|27년도 디지털포렌식 유지보수 사업|2026-11-09",
@@ -1335,6 +1500,17 @@
       "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01817427&bidPbancOrd=001",
       "hit": false,
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "KB금융그룹·KB국민은행|2027년「직무·디지털 분야」 위탁교육 업체 선정 제안요청 공고|2026-11-09",
+      "company": "KB금융그룹·KB국민은행",
+      "title": "2027년「직무·디지털 분야」 위탁교육 업체 선정 제안요청 공고",
+      "announce_date": "2026-11-09",
+      "deadline": "-",
+      "link": "https://omoney.kbstar.com/quics?page=C018592&boardId=648&compId=b031439&articleId=147025&bbsMode=view",
+      "hit": false,
+      "first_seen": "2026-12-07",
       "last_seen": "2026-12-07"
     },
     {

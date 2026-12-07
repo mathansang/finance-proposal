@@ -37,6 +37,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     # 은행·지주
     "KB금융그룹·KB국민은행": {
         "url": "https://omoney.kbstar.com/quics?page=C018592",
+        "fetcher": "kb",
     },
     "신한금융그룹·신한은행": {
         "url": "https://www.shinhangroup.com/kr/pr/notice",
@@ -724,6 +725,88 @@ def fetch_kfb_notices() -> list[dict[str, Any]]:
     return items
 
 
+def fetch_kb_notices() -> list[dict[str, Any]]:
+    """KB국민은행 공지사항(omoney) 목록 — 페이지 순회, 키워드 미필터(전수)."""
+    post_url = "https://omoney.kbstar.com/quics?page=C018592&CC=b031439:b031439"
+    list_base = "https://omoney.kbstar.com/quics?page=C018592"
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    # 최근 1개월 커버용 (10건/페이지). 오래된 날짜가 나오면 중단.
+    oldest_keep = period_last_month()[0] - timedelta(days=7)
+
+    for page in range(1, 12):
+        payload = {
+            "listPage": "quics?page=C018592",
+            "boardId": "648",
+            "compId": "b031439",
+            "bbsMode": "list",
+            "viewPage": str(page),
+            "searchCondition": "title",
+            "searchStr": "",
+        }
+        try:
+            resp = requests.post(post_url, headers=HEADERS, data=payload, timeout=25)
+            resp.raise_for_status()
+        except requests.RequestException as e:
+            if not items:
+                return [{"error": str(e), "title": "", "posted": None}]
+            break
+
+        soup = BeautifulSoup(resp.text, "lxml")
+        table = soup.select_one("table.tbl_list")
+        rows = (table.find_all("tr") if table else [])[1:]
+        if not rows:
+            break
+
+        page_oldest: date | None = None
+        page_added = 0
+        for tr in rows:
+            tds = tr.find_all("td")
+            if len(tds) < 3:
+                continue
+            a = tds[1].find("a", href=True)
+            if not a:
+                continue
+            title = " ".join((a.get_text() or "").split()).strip()
+            if len(title) < 4:
+                continue
+            date_text = " ".join(tds[2].get_text(" ", strip=True).split())
+            posted_d = _parse_date(date_text.replace(".", "-"))
+            if not posted_d:
+                continue
+            if page_oldest is None or posted_d < page_oldest:
+                page_oldest = posted_d
+            href = str(a.get("href") or "").strip()
+            m = re.search(r"articleId=(\d+)", href)
+            if m:
+                link = (
+                    f"{list_base}&boardId=648&compId=b031439"
+                    f"&articleId={m.group(1)}&bbsMode=view"
+                )
+            elif href.startswith("quics"):
+                link = urljoin("https://omoney.kbstar.com/", href)
+            else:
+                link = list_base
+            key = f"{posted_d.isoformat()}|{title}"
+            if key in seen:
+                continue
+            seen.add(key)
+            items.append({
+                "title": title[:200],
+                "posted": posted_d.isoformat(),
+                "link": link,
+                "source": "official",
+            })
+            page_added += 1
+
+        if page_added == 0:
+            break
+        if page_oldest and page_oldest < oldest_keep:
+            break
+
+    return items
+
+
 def fetch_shinhan_notices() -> list[dict[str, Any]]:
     """신한금융그룹 PR 공지 API → 상세(boardNo) 링크."""
     api = "https://www.shinhangroup.com/api/v1/pr/notice/list"
@@ -1260,6 +1343,10 @@ def refresh_survey() -> dict[str, Any]:
             official_notices = filter_period(fetch_shinhan_notices(), start, end)
             official_url = official_url or "https://www.shinhangroup.com/kr/pr/notice"
             channels.append("공식(신한)")
+        elif fetcher == "kb" or "omoney.kbstar.com" in base_link:
+            official_notices = filter_period(fetch_kb_notices(), start, end)
+            official_url = official_url or "https://omoney.kbstar.com/quics?page=C018592"
+            channels.append("공식(KB)")
         elif fetcher == "fss":
             official_notices = filter_period(fetch_fss_notices(), start, end)
             channels.append("공식(금감원)")
