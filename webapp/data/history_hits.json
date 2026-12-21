@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-21 04:51:48",
+  "updated_at": "2026-12-22 07:56:45",
   "window_years": 6,
-  "cutoff_date": "2020-12-21",
-  "added": 0,
+  "cutoff_date": "2020-12-22",
+  "added": 1,
   "updated": 2,
-  "count": 149,
+  "count": 150,
   "items": [
+    {
+      "id": "IBK기업은행|[소매 신용평가모형 재구축] 사업 외주 감리|2026-12-21",
+      "company": "IBK기업은행",
+      "title": "[소매 신용평가모형 재구축] 사업 외주 감리",
+      "announce_date": "2026-12-21",
+      "deadline": "2027-01-11",
+      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01916100&bidPbancOrd=000",
+      "keywords": [
+        "신용평가"
+      ],
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
     {
       "id": "한국주택금융공사|KHFC MBS 2027년 1월 발행분 신용평가사 선정|2026-12-18",
       "company": "한국주택금융공사",
@@ -17,7 +30,7 @@
         "신용평가"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "한국주택금융공사|KHFC MBS 2027년 1월 발행분 신용평가사 선정|2026-12-09",
@@ -43,7 +56,7 @@
         "파생"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "한국주택금융공사|KHFC MBS 2026년 12월 발행분 신용평가사 선정|2026-11-19",
