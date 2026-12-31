@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31 06:54:23",
+  "updated_at": "2026-12-31 11:34:55",
   "window_years": 6,
   "cutoff_date": "2020-12-31",
-  "added": 0,
-  "updated": 2,
-  "count": 150,
+  "added": 1,
+  "updated": 0,
+  "count": 148,
   "items": [
     {
       "id": "IBK기업은행|[소매 신용평가모형 재구축] 사업 외주 감리|2026-12-21",
@@ -16,34 +16,8 @@
       "keywords": [
         "신용평가"
       ],
-      "first_seen": "2026-12-22",
+      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31"
-    },
-    {
-      "id": "한국주택금융공사|KHFC MBS 2027년 1월 발행분 신용평가사 선정|2026-12-18",
-      "company": "한국주택금융공사",
-      "title": "KHFC MBS 2027년 1월 발행분 신용평가사 선정(재공고)",
-      "announce_date": "2026-12-18",
-      "deadline": "2026-12-28",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914539&bidPbancOrd=000",
-      "keywords": [
-        "신용평가"
-      ],
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "한국주택금융공사|KHFC MBS 2027년 1월 발행분 신용평가사 선정|2026-12-09",
-      "company": "한국주택금융공사",
-      "title": "KHFC MBS 2027년 1월 발행분 신용평가사 선정",
-      "announce_date": "2026-12-09",
-      "deadline": "2026-12-18",
-      "link": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01891651&bidPbancOrd=000",
-      "keywords": [
-        "신용평가"
-      ],
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18"
     },
     {
       "id": "넥스트증권|파생 백오피스 고도화 구축 사업 공고|2026-11-24",
@@ -56,7 +30,7 @@
         "파생"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "한국주택금융공사|KHFC MBS 2026년 12월 발행분 신용평가사 선정|2026-11-19",
@@ -69,7 +43,7 @@
         "신용평가"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "신한금융그룹·신한은행|신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역 입찰 공고|2026-11-17",
@@ -82,7 +56,7 @@
         "공정가치"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "신한금융그룹·신한은행|신한금융그룹 비시장성유가증권 공정가치평가 적정성 검토 용역|2026-11-17",
@@ -108,7 +82,7 @@
         "여신포트폴리오"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "넥스트증권|파생 백오피스 고도화 구축 사업 공고|2026-11-11",
@@ -1337,6 +1311,7 @@
       "deadline": "-",
       "link": "https://www.nonghyup.com/ecenter/bid/bidList.do?pageIndex=86",
       "keywords": [
+        "FX",
         "파생"
       ],
       "first_seen": "2026-11-30",

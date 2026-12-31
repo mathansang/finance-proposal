@@ -372,6 +372,8 @@ def upgrade_target_notices_to_g2b(notices: list[dict[str, Any]]) -> list[dict[st
 TARGET_KEYWORDS = [
     "시장리스크", "FRTB", "RWA", "위험가중자산", "ALM", "K-ICS", "KICS", "IFRS", "RMS", "리스크관리",
     "리스크맵", "Risk-Map", "Risk Map",
+    "외환", "FX", "환율", "환리스크", "통화위험", "외화위험",
+    "외환헤지", "환헤지", "헤지정책", "헤지 전략",
     "헤지회계", "위험회피", "FVO", "파생", "공정가치", "가격평가",
     "산금채", "자기자본비율", "자본규제",
     "신용리스크", "신용평가", "IRB", "PD", "LGD", "EAD",
@@ -381,6 +383,8 @@ TARGET_KEYWORDS = [
 # UI 표기용 (검색 동의어 KICS·스트레스 테스트 공백형은 숨김)
 TARGET_KEYWORDS_DISPLAY = [
     "시장리스크", "FRTB", "RWA", "ALM", "K-ICS", "IFRS", "RMS", "리스크관리",
+    "외환", "FX", "환율", "환리스크", "통화위험", "외화위험",
+    "외환헤지", "환헤지", "헤지정책", "헤지 전략",
     "헤지회계", "위험회피", "FVO", "파생", "공정가치", "가격평가",
     "산금채", "자기자본비율", "자본규제",
     "신용리스크", "신용평가", "IRB", "PD", "LGD", "EAD",
@@ -1371,6 +1375,7 @@ def refresh_survey() -> dict[str, Any]:
 
         official_notices: list[dict[str, Any]] = []
         secondary_notices: list[dict[str, Any]] = []
+        secondary_errors: list[str] = []
         channels: list[str] = []
 
         # 1) 공식·계열·정부 게시판 우선
@@ -1423,7 +1428,11 @@ def refresh_survey() -> dict[str, Any]:
 
         if use_secondary:
             for k in org_keys:
-                secondary_notices.extend(filter_period(fetch_modoobid(k), start, end))
+                fetched = fetch_modoobid(k)
+                secondary_errors.extend(
+                    str(n["error"]) for n in fetched if n.get("error")
+                )
+                secondary_notices.extend(filter_period(fetched, start, end))
             if secondary_notices:
                 channels.append("모두입찰(보조)")
                 # 공공기관: 중계 공고 전부 → 나라장터 원문 링크로 승격
@@ -1474,6 +1483,36 @@ def refresh_survey() -> dict[str, Any]:
                 _annotate(row)
             new_rows.extend(built)
             all_notices.extend(raw_notices)
+            continue
+
+        if use_secondary and secondary_errors:
+            row = deepcopy(base)
+            row["title"] = "공고 조회 실패 (모두입찰)"
+            row["hit"] = False
+            row["note"] = "공개목록 조회 실패: " + "; ".join(dict.fromkeys(secondary_errors))
+            row["list_link"] = (
+                f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
+                if org_keys
+                else base_link
+            )
+            row["link"] = row["list_link"]
+            new_rows.append(row)
+            continue
+
+        if use_secondary:
+            row = deepcopy(base)
+            row["title"] = "공고 없음 (총 0건)"
+            row["hit"] = False
+            row["note"] = (
+                f"조회기간 내 공개목록 0건 ({start}~{end}) · 수집우선: 모두입찰(보조)"
+            )
+            row["list_link"] = (
+                f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
+                if org_keys
+                else base_link
+            )
+            row["link"] = row["list_link"]
+            new_rows.append(row)
             continue
 
         # 공식 자동수집 미연동 게시판: 기존 집계 유지 (중계로 대체하지 않음)
