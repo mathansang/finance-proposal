@@ -886,7 +886,11 @@
       "source": "board",
       "hit": false,
       "org_key": "삼성중공업",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "eVCP 업체 등록 안내는 공개되지만 입찰·견적·계약은 등록 업체 로그인 필요",
+      "official_link": "https://partners.sevcp.com/ko/partners/repository"
     },
     {
       "no": "57",
@@ -901,7 +905,10 @@
       "source": "board",
       "hit": false,
       "org_key": "HD한국조선해양",
-      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91"
+      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%95%9C%EA%B5%AD%EC%A1%B0%EC%84%A0%ED%95%B4%EC%96%91",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "58",
@@ -916,7 +923,10 @@
       "source": "board",
       "hit": false,
       "org_key": "HD현대중공업",
-      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "59",
@@ -931,7 +941,11 @@
       "source": "board",
       "hit": false,
       "org_key": "한화오션",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "iCOPS가 로그인 화면으로 연결되어 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://icops.hanwhaocean.com/"
     },
     {
       "no": "60",
@@ -946,7 +960,11 @@
       "source": "board",
       "hit": false,
       "org_key": "현대자동차",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "현대자동차그룹 구매·공급 포털이며 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://www.vaatz.com/vmp/common/login/ma008/aboutmp.do"
     },
     {
       "no": "61",
@@ -961,7 +979,11 @@
       "source": "board",
       "hit": false,
       "org_key": "기아",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EA%B8%B0%EC%95%84"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EA%B8%B0%EC%95%84",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "현대자동차그룹 구매·공급 포털이며 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://www.vaatz.com/vmp/common/login/ma008/aboutmp.do"
     },
     {
       "no": "62",
@@ -976,7 +998,11 @@
       "source": "board",
       "hit": false,
       "org_key": "삼성전자",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "공개 페이지는 신규 비즈니스 제안(오픈소싱) 안내이며 입찰 공고목록은 아님",
+      "official_link": "https://www.secbuy.com/"
     },
     {
       "no": "63",
@@ -991,7 +1017,11 @@
       "source": "board",
       "hit": false,
       "org_key": "SK하이닉스",
-      "list_link": "https://www.modoobid.co.kr/bid/org/SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
+      "list_link": "https://www.modoobid.co.kr/bid/org/SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "협력·지원 프로그램 안내와 시스템 공지는 공개되나 입찰 공고목록은 확인되지 않음",
+      "official_link": "https://bizpartner.skhynix.com/apps/partner-collaboration"
     },
     {
       "no": "64",
@@ -1006,7 +1036,11 @@
       "source": "board",
       "hit": false,
       "org_key": "LG전자",
-      "list_link": "https://www.modoobid.co.kr/bid/org/LG%EC%A0%84%EC%9E%90"
+      "list_link": "https://www.modoobid.co.kr/bid/org/LG%EC%A0%84%EC%9E%90",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "시스템 가입 절차만 공개되며 구매 시스템은 업체 승인 후 이용",
+      "official_link": "https://www.lgesuppliers.com/user/UserInfo/retrieveJoinProcessInfo.dev"
     },
     {
       "no": "65",
@@ -1021,7 +1055,10 @@
       "source": "board",
       "hit": false,
       "org_key": "포스코홀딩스",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%99%80%EB%94%A9%EC%8A%A4"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%8F%AC%EC%8A%A4%EC%BD%94%ED%99%80%EB%94%A9%EC%8A%A4",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "66",
@@ -1036,7 +1073,10 @@
       "source": "board",
       "hit": false,
       "org_key": "현대제철",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "67",
@@ -1051,7 +1091,10 @@
       "source": "board",
       "hit": false,
       "org_key": "LG화학",
-      "list_link": "https://www.modoobid.co.kr/bid/org/LG%ED%99%94%ED%95%99"
+      "list_link": "https://www.modoobid.co.kr/bid/org/LG%ED%99%94%ED%95%99",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "68",
@@ -1066,7 +1109,10 @@
       "source": "board",
       "hit": false,
       "org_key": "롯데케미칼",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EB%A1%AF%EB%8D%B0%EC%BC%80%EB%AF%B8%EC%B9%BC"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EB%A1%AF%EB%8D%B0%EC%BC%80%EB%AF%B8%EC%B9%BC",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "69",
@@ -1081,7 +1127,10 @@
       "source": "board",
       "hit": false,
       "org_key": "SK이노베이션",
-      "list_link": "https://www.modoobid.co.kr/bid/org/SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+      "list_link": "https://www.modoobid.co.kr/bid/org/SK%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "70",
@@ -1096,7 +1145,11 @@
       "source": "board",
       "hit": false,
       "org_key": "S-OIL",
-      "list_link": "https://www.modoobid.co.kr/bid/org/S-OIL"
+      "list_link": "https://www.modoobid.co.kr/bid/org/S-OIL",
+      "procurement_status": "portal_no_public_list",
+      "procurement_status_label": "공개 공고목록 미확인",
+      "procurement_note": "공식 e-Biz 로그인은 확인했으나 조달 기능과 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://ebiz.s-oil.com/"
     },
     {
       "no": "71",
@@ -1111,7 +1164,11 @@
       "source": "board",
       "hit": false,
       "org_key": "금호석유화학",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EA%B8%88%ED%98%B8%EC%84%9D%EC%9C%A0%ED%99%94%ED%95%99"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EA%B8%88%ED%98%B8%EC%84%9D%EC%9C%A0%ED%99%94%ED%95%99",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "협력사 동반성장·거래 원칙 안내는 공개되나 입찰 공고목록은 확인되지 않음",
+      "official_link": "https://www.kkpc.com/kor/winwin/winwin/sharedGrowth/"
     },
     {
       "no": "72",
@@ -1126,7 +1183,11 @@
       "source": "board",
       "hit": false,
       "org_key": "한화솔루션",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "공식 Partner Portal 로그인 화면이며 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://partner.hanwhasolutions.com/portal/page.do"
     },
     {
       "no": "73",
@@ -1141,7 +1202,11 @@
       "source": "board",
       "hit": false,
       "org_key": "GS칼텍스",
-      "list_link": "https://www.modoobid.co.kr/bid/org/GS%EC%B9%BC%ED%85%8D%EC%8A%A4"
+      "list_link": "https://www.modoobid.co.kr/bid/org/GS%EC%B9%BC%ED%85%8D%EC%8A%A4",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "공식 파트너 안내에서 연결되는 협력사 구매 포털이며 로그인 화면으로 연결",
+      "official_link": "https://supplier.gscaltex.co.kr/"
     },
     {
       "no": "74",
@@ -1156,7 +1221,11 @@
       "source": "board",
       "hit": false,
       "org_key": "HD현대오일뱅크",
-      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC"
+      "list_link": "https://www.modoobid.co.kr/bid/org/HD%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "공식 협력사 안내는 확인되나 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://www.oilbank.co.kr/contentsid/734/index.do?linkTab"
     },
     {
       "no": "75",
@@ -1171,7 +1240,11 @@
       "source": "board",
       "hit": false,
       "org_key": "포스코",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%8F%AC%EC%8A%A4%EC%BD%94"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%8F%AC%EC%8A%A4%EC%BD%94",
+      "procurement_status": "portal_no_public_list",
+      "procurement_status_label": "공개 공고목록 미확인",
+      "procurement_note": "Smart 구매 포털은 확인했으나 익명 공개 입찰목록은 확인되지 않음",
+      "official_link": "https://www.steel-n.com/common/p1af01-front/"
     },
     {
       "no": "76",
@@ -1186,7 +1259,10 @@
       "source": "board",
       "hit": false,
       "org_key": "롯데정밀화학",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%EB%A1%AF%EB%8D%B0%EC%A0%95%EB%B0%80%ED%99%94%ED%95%99"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%EB%A1%AF%EB%8D%B0%EC%A0%95%EB%B0%80%ED%99%94%ED%95%99",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "77",
@@ -1201,7 +1277,10 @@
       "source": "board",
       "hit": false,
       "org_key": "SK지오센트릭",
-      "list_link": "https://www.modoobid.co.kr/bid/org/SK%EC%A7%80%EC%98%A4%EC%84%BC%ED%8A%B8%EB%A6%AD"
+      "list_link": "https://www.modoobid.co.kr/bid/org/SK%EC%A7%80%EC%98%A4%EC%84%BC%ED%8A%B8%EB%A6%AD",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "78",
@@ -1216,7 +1295,11 @@
       "source": "board",
       "hit": false,
       "org_key": "한화토탈에너지스",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%ED%86%A0%ED%83%88%EC%97%90%EB%84%88%EC%A7%80%EC%8A%A4"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%95%9C%ED%99%94%ED%86%A0%ED%83%88%EC%97%90%EB%84%88%EC%A7%80%EC%8A%A4",
+      "procurement_status": "login_required",
+      "procurement_status_label": "조달 포털 로그인 필요",
+      "procurement_note": "공식 구매 안내에 SRM-ePro는 내부 등록 공급업체 대상이라고 명시",
+      "official_link": "https://www.htpchem.com/support/procurement"
     },
     {
       "no": "79",
@@ -1231,7 +1314,11 @@
       "source": "board",
       "hit": false,
       "org_key": "효성화학",
-      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%9A%A8%EC%84%B1%ED%99%94%ED%95%99"
+      "list_link": "https://www.modoobid.co.kr/bid/org/%ED%9A%A8%EC%84%B1%ED%99%94%ED%95%99",
+      "procurement_status": "public_info_only",
+      "procurement_status_label": "공개 안내만 확인",
+      "procurement_note": "전자구매·협력사 등록 안내는 공개되나 입찰 공고목록은 확인되지 않음",
+      "official_link": "https://www.hyosungchemical.com/kr/sustainability/social/winwin-supply_risk"
     },
     {
       "no": "80",
@@ -1246,7 +1333,10 @@
       "source": "board",
       "hit": false,
       "org_key": "OCI",
-      "list_link": "https://www.modoobid.co.kr/bid/org/OCI"
+      "list_link": "https://www.modoobid.co.kr/bid/org/OCI",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     },
     {
       "no": "81",
@@ -1261,7 +1351,10 @@
       "source": "board",
       "hit": false,
       "org_key": "DL케미칼",
-      "list_link": "https://www.modoobid.co.kr/bid/org/DL%EC%BC%80%EB%AF%B8%EC%B9%BC"
+      "list_link": "https://www.modoobid.co.kr/bid/org/DL%EC%BC%80%EB%AF%B8%EC%B9%BC",
+      "procurement_status": "not_verified",
+      "procurement_status_label": "공식 공개 게시판 미확인",
+      "procurement_note": "공식 공개 조달 공고 게시판을 확인하지 못함"
     }
   ],
   "all_notices": [
@@ -4498,6 +4591,6 @@
     "여신포트폴리오",
     "스트레스테스트"
   ],
-  "page_updated_at": "2026-12-31 11:36:00 KST",
-  "page_version": "2ed607e-20261231113600"
+  "page_updated_at": "2026-12-31 11:55:03 KST",
+  "page_version": "6d5213e-20261231115503"
 }
