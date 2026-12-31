@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
@@ -132,28 +132,6 @@
     .inst-link a {
       word-break: break-all;
       font-size: 0.88rem;
-    }
-    .source-status {
-      display: inline-block;
-      margin-right: 0.45rem;
-      padding: 0.08rem 0.48rem 0.12rem;
-      border: 1px solid #d9d0c3;
-      border-radius: 999px;
-      color: #6f6458;
-      background: #f4efe7;
-      font-size: 0.72rem;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-    .source-status.login_required {
-      color: #8b4a18;
-      background: #fbf0e6;
-      border-color: #e9c9a9;
-    }
-    .source-status.public_info_only {
-      color: #0b5c55;
-      background: #e9f5f2;
-      border-color: #b8ded5;
     }
     section {
       background: var(--card);
@@ -575,31 +553,14 @@
               <span class="inst-name">{{ row.company }}</span>
             </div>
             <div class="inst-row">
-              <span class="inst-link-label">공식 조달</span>
-              <span class="inst-link">
-                <span
-                  v-if="row.procurement_status_label"
-                  class="source-status"
-                  :class="row.procurement_status"
-                >{{ row.procurement_status_label }}</span>
-                <a
-                  v-if="institutionOfficialLink(row)"
-                  :href="institutionOfficialLink(row)"
-                  target="_blank"
-                  rel="noopener"
-                >사이트</a>
-                <template v-if="!row.procurement_status_label && !institutionOfficialLink(row)">—</template>
-              </span>
-            </div>
-            <div class="inst-row">
-              <span class="inst-link-label">공고/보조</span>
+              <span class="inst-link-label">링크</span>
               <span class="inst-link">
                 <a
-                  v-if="institutionResultLink(row)"
-                  :href="institutionResultLink(row)"
+                  v-if="institutionLink(row)"
+                  :href="institutionLink(row)"
                   target="_blank"
                   rel="noopener"
-                >{{ institutionResultLabel(row) }}</a>
+                >{{ siteHost(institutionLink(row)) || institutionLink(row) }}</a>
                 <template v-else>—</template>
               </span>
             </div>
@@ -731,40 +692,17 @@
           return deadline.getTime() < today.getTime();
         }
 
-        function isAggregatorUrl(link) {
-          return /modoobid\.co\.kr|00data\.kr|narais\.com|bidpro\.co\.kr|sankun\.com|jodaln\.com/i.test(
-            String(link || "")
-          );
-        }
-
-        function institutionOfficialLink(row) {
+        function institutionLink(row) {
           const official = String(row?.official_link || "").trim();
           if (official) return official;
           const listLink = String(row?.list_link || "").trim();
-          if (listLink && !isAggregatorUrl(listLink)) return listLink;
+          if (listLink) return listLink;
           const link = String(row?.link || "").trim();
           if (!link) return "";
           if (link.includes("redirect-shinhan")) {
             return "https://www.shinhangroup.com/kr/pr/notice";
           }
-          return isAggregatorUrl(link) ? "" : link;
-        }
-
-        function institutionResultLink(row) {
-          const official = String(row?.official_link || "").trim();
-          const direct = String(row?.link || "").trim();
-          if (direct && direct !== official) return direct;
-          const listLink = String(row?.list_link || "").trim();
-          return listLink && listLink !== official ? listLink : "";
-        }
-
-        function institutionResultLabel(row) {
-          if (row?.source === "modoobid" || isAggregatorUrl(institutionResultLink(row))) {
-            return "모두입찰(보조)";
-          }
-          if (row?.source === "g2b") return "나라장터 공고";
-          if (row?.hit) return "공고 상세";
-          return "조회 결과";
+          return link;
         }
 
         function siteHost(link) {
@@ -810,9 +748,7 @@
           asof,
           displayDeadline,
           isClosed,
-          institutionOfficialLink,
-          institutionResultLink,
-          institutionResultLabel,
+          institutionLink,
           siteHost,
           siteIcon,
           onIconError,

@@ -279,135 +279,6 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
     },
 }
 
-CORPORATE_PROCUREMENT_SOURCES: dict[str, dict[str, str]] = {
-    "삼성중공업": {
-        "url": "https://partners.sevcp.com/ko/partners/repository",
-        "status": "login_required",
-        "note": "eVCP 업체 등록 안내는 공개되지만 입찰·견적·계약은 등록 업체 로그인 필요",
-    },
-    "HD한국조선해양": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "HD현대중공업": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "한화오션": {
-        "url": "https://icops.hanwhaocean.com/",
-        "status": "login_required",
-        "note": "iCOPS가 로그인 화면으로 연결되어 공개 입찰목록은 확인되지 않음",
-    },
-    "현대자동차": {
-        "url": "https://www.vaatz.com/vmp/common/login/ma008/aboutmp.do",
-        "status": "login_required",
-        "note": "현대자동차그룹 구매·공급 포털이며 공개 입찰목록은 확인되지 않음",
-    },
-    "기아": {
-        "url": "https://www.vaatz.com/vmp/common/login/ma008/aboutmp.do",
-        "status": "login_required",
-        "note": "현대자동차그룹 구매·공급 포털이며 공개 입찰목록은 확인되지 않음",
-    },
-    "삼성전자": {
-        "url": "https://www.secbuy.com/",
-        "status": "public_info_only",
-        "note": "공개 페이지는 신규 비즈니스 제안(오픈소싱) 안내이며 입찰 공고목록은 아님",
-    },
-    "SK하이닉스": {
-        "url": "https://bizpartner.skhynix.com/apps/partner-collaboration",
-        "status": "public_info_only",
-        "note": "협력·지원 프로그램 안내와 시스템 공지는 공개되나 입찰 공고목록은 확인되지 않음",
-    },
-    "LG전자": {
-        "url": "https://www.lgesuppliers.com/user/UserInfo/retrieveJoinProcessInfo.dev",
-        "status": "public_info_only",
-        "note": "시스템 가입 절차만 공개되며 구매 시스템은 업체 승인 후 이용",
-    },
-    "포스코홀딩스": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "현대제철": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "LG화학": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "롯데케미칼": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "SK이노베이션": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "S-OIL": {
-        "url": "https://ebiz.s-oil.com/",
-        "status": "portal_no_public_list",
-        "note": "공식 e-Biz 로그인은 확인했으나 조달 기능과 공개 입찰목록은 확인되지 않음",
-    },
-    "금호석유화학": {
-        "url": "https://www.kkpc.com/kor/winwin/winwin/sharedGrowth/",
-        "status": "public_info_only",
-        "note": "협력사 동반성장·거래 원칙 안내는 공개되나 입찰 공고목록은 확인되지 않음",
-    },
-    "한화솔루션": {
-        "url": "https://partner.hanwhasolutions.com/portal/page.do",
-        "status": "login_required",
-        "note": "공식 Partner Portal 로그인 화면이며 공개 입찰목록은 확인되지 않음",
-    },
-    "GS칼텍스": {
-        "url": "https://supplier.gscaltex.co.kr/",
-        "status": "login_required",
-        "note": "공식 파트너 안내에서 연결되는 협력사 구매 포털이며 로그인 화면으로 연결",
-    },
-    "HD현대오일뱅크": {
-        "url": "https://www.oilbank.co.kr/contentsid/734/index.do?linkTab",
-        "status": "public_info_only",
-        "note": "공식 협력사 안내는 확인되나 공개 입찰목록은 확인되지 않음",
-    },
-    "포스코": {
-        "url": "https://www.steel-n.com/common/p1af01-front/",
-        "status": "portal_no_public_list",
-        "note": "Smart 구매 포털은 확인했으나 익명 공개 입찰목록은 확인되지 않음",
-    },
-    "롯데정밀화학": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "SK지오센트릭": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "한화토탈에너지스": {
-        "url": "https://www.htpchem.com/support/procurement",
-        "status": "login_required",
-        "note": "공식 구매 안내에 SRM-ePro는 내부 등록 공급업체 대상이라고 명시",
-    },
-    "효성화학": {
-        "url": "https://www.hyosungchemical.com/kr/sustainability/social/winwin-supply_risk",
-        "status": "public_info_only",
-        "note": "전자구매·협력사 등록 안내는 공개되나 입찰 공고목록은 확인되지 않음",
-    },
-    "OCI": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-    "DL케미칼": {
-        "status": "not_verified",
-        "note": "공식 공개 조달 공고 게시판을 확인하지 못함",
-    },
-}
-
-PROCUREMENT_STATUS_LABELS = {
-    "login_required": "조달 포털 로그인 필요",
-    "public_info_only": "공개 안내만 확인",
-    "portal_no_public_list": "공개 공고목록 미확인",
-    "not_verified": "공식 공개 게시판 미확인",
-}
-
 BID_NO_RE = re.compile(r"(R\d{2}[A-Z]{2}\d{5,})(?:-(\d{3}))?")
 
 
@@ -549,23 +420,7 @@ def _set_state(**kwargs: Any) -> None:
 
 def load_data() -> dict[str, Any]:
     with DATA_PATH.open(encoding="utf-8") as f:
-        data = json.load(f)
-    for row in data.get("rows", []):
-        _apply_procurement_source(row)
-    return data
-
-
-def _apply_procurement_source(row: dict[str, Any]) -> dict[str, str]:
-    source = CORPORATE_PROCUREMENT_SOURCES.get(str(row.get("company") or ""))
-    if not source:
-        return {}
-    status = source["status"]
-    row["procurement_status"] = status
-    row["procurement_status_label"] = PROCUREMENT_STATUS_LABELS[status]
-    row["procurement_note"] = source["note"]
-    if source.get("url"):
-        row["official_link"] = source["url"]
-    return source
+        return json.load(f)
 
 
 def save_data(data: dict[str, Any]) -> None:
@@ -1493,10 +1348,7 @@ def refresh_survey() -> dict[str, Any]:
         _set_state(progress=idx, message=f"조회 중: {company} ({idx}/{len(order)})")
 
         official_cfg = OFFICIAL_BOARDS.get(company) or {}
-        procurement_cfg = _apply_procurement_source(base)
-        official_url = str(
-            official_cfg.get("url") or procurement_cfg.get("url") or ""
-        ).strip()
+        official_url = str(official_cfg.get("url") or "").strip()
         base_link = str(base.get("link") or "").strip()
         if not official_url and base_link and not is_aggregator_url(base_link):
             official_url = base_link
@@ -1580,13 +1432,7 @@ def refresh_survey() -> dict[str, Any]:
                 secondary_errors.extend(
                     str(n["error"]) for n in fetched if n.get("error")
                 )
-                secondary_notices.extend(
-                    {
-                        **notice,
-                        "source": notice.get("source") or "modoobid",
-                    }
-                    for notice in filter_period(fetched, start, end)
-                )
+                secondary_notices.extend(filter_period(fetched, start, end))
             if secondary_notices:
                 channels.append("모두입찰(보조)")
                 # 공공기관: 중계 공고 전부 → 나라장터 원문 링크로 승격
@@ -1630,8 +1476,6 @@ def refresh_survey() -> dict[str, Any]:
                 row["note"] = (row.get("note") or "") + f" · 수집우선: {channel_note}"
                 if official_url:
                     row["official_link"] = official_url
-                if row.get("procurement_note"):
-                    row["note"] += f" · {row['procurement_note']}"
 
             for row in built:
                 _annotate(row)
@@ -1645,18 +1489,13 @@ def refresh_survey() -> dict[str, Any]:
             row = deepcopy(base)
             row["title"] = "공고 조회 실패 (모두입찰)"
             row["hit"] = False
-            row["source"] = "modoobid"
             row["note"] = "공개목록 조회 실패: " + "; ".join(dict.fromkeys(secondary_errors))
-            if row.get("procurement_note"):
-                row["note"] += f" · {row['procurement_note']}"
             row["list_link"] = (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
                 if org_keys
                 else base_link
             )
             row["link"] = row["list_link"]
-            if official_url:
-                row["official_link"] = official_url
             new_rows.append(row)
             continue
 
@@ -1664,20 +1503,15 @@ def refresh_survey() -> dict[str, Any]:
             row = deepcopy(base)
             row["title"] = "공고 없음 (총 0건)"
             row["hit"] = False
-            row["source"] = "modoobid"
             row["note"] = (
                 f"조회기간 내 공개목록 0건 ({start}~{end}) · 수집우선: 모두입찰(보조)"
             )
-            if row.get("procurement_note"):
-                row["note"] += f" · {row['procurement_note']}"
             row["list_link"] = (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
                 if org_keys
                 else base_link
             )
             row["link"] = row["list_link"]
-            if official_url:
-                row["official_link"] = official_url
             new_rows.append(row)
             continue
 
@@ -1723,8 +1557,6 @@ def refresh_survey() -> dict[str, Any]:
                 f"공식 게시판(수동전수 기준 유지). "
                 f"중계사이트 미사용. 조회기간 {start}~{end}"
             )
-        if row.get("procurement_note"):
-            row["note"] = (row.get("note") or "") + f" · {row['procurement_note']}"
         new_rows.append(row)
 
     data["period_start"] = start.isoformat()

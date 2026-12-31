@@ -56,32 +56,19 @@
           : !r.title
             ? "title-empty"
             : "";
-        const procurementStatus = r.procurement_status_label
-          ? `<span class="source-status ${escapeHtml(r.procurement_status || "")}">${escapeHtml(r.procurement_status_label)}</span>`
-          : "—";
-        const links = [
-          r.official_link && r.official_link !== r.link
-            ? `<a class="link" href="${escapeHtml(r.official_link)}" target="_blank" rel="noopener">공식 조달</a>`
-            : "",
-          r.link
-            ? `<a class="link" href="${escapeHtml(r.link)}" target="_blank" rel="noopener">${
-                r.hit ? "공고 상세" : r.source === "modoobid" ? "모두입찰(보조)" : "열기"
-              }</a>`
-            : "",
-        ]
-          .filter(Boolean)
-          .join(" ");
+        const link = r.link
+          ? `<a class="link" href="${escapeHtml(r.link)}" target="_blank" rel="noopener">열기</a>`
+          : "";
         return `<tr class="${cls}">
           <td class="num">${escapeHtml(r.no)}</td>
           <td class="company">${escapeHtml(r.company)}</td>
           <td><span class="badge ${(r.public_list || "").toLowerCase()}">${escapeHtml(r.public_list)}</span></td>
-          <td class="procurement">${procurementStatus}</td>
           <td class="${titleCls}">${escapeHtml(r.title || "")}</td>
           <td>${escapeHtml(r.announce_date || "-")}</td>
           <td>${escapeHtml(r.deadline || "-")}</td>
           <td>${escapeHtml(r.budget || "-")}</td>
           <td class="note">${escapeHtml(r.note || "")}</td>
-          <td>${links}</td>
+          <td>${link}</td>
         </tr>`;
       })
       .join("");

@@ -317,27 +317,6 @@ tbody tr.no-public {
   color: var(--muted);
 }
 
-.source-status {
-  display: inline-block;
-  padding: 3px 7px;
-  border-radius: 6px;
-  background: rgba(12, 31, 46, 0.08);
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.source-status.login_required {
-  background: rgba(176, 92, 28, 0.12);
-  color: #8b4a18;
-}
-
-.source-status.public_info_only {
-  background: rgba(15, 110, 106, 0.12);
-  color: var(--accent);
-}
-
 .title-hit {
   color: var(--ink);
   font-weight: 650;

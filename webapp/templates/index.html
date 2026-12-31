@@ -67,7 +67,6 @@
               <th>번호</th>
               <th>회사명</th>
               <th>공개목록</th>
-              <th>공식 조달 접근</th>
               <th>사업명</th>
               <th>공고일</th>
               <th>마감일</th>
@@ -84,11 +83,6 @@
               <td>
                 <span class="badge {{ r.public_list|lower }}">{{ r.public_list }}</span>
               </td>
-              <td class="procurement">
-                {% if r.procurement_status_label %}
-                <span class="source-status {{ r.procurement_status }}">{{ r.procurement_status_label }}</span>
-                {% else %}—{% endif %}
-              </td>
               <td class="{% if r.hit %}title-hit{% elif not r.title %}title-empty{% endif %}">
                 {{ r.title }}
               </td>
@@ -97,13 +91,8 @@
               <td>{{ r.budget }}</td>
               <td class="note">{{ r.note }}</td>
               <td>
-                {% if r.official_link and r.link and r.official_link != r.link %}
-                <a class="link" href="{{ r.official_link }}" target="_blank" rel="noopener">공식 조달</a>
-                {% endif %}
                 {% if r.link %}
-                <a class="link" href="{{ r.link }}" target="_blank" rel="noopener">
-                  {% if r.hit %}공고 상세{% elif r.source == 'modoobid' %}모두입찰(보조){% else %}열기{% endif %}
-                </a>
+                <a class="link" href="{{ r.link }}" target="_blank" rel="noopener">열기</a>
                 {% endif %}
               </td>
             </tr>

@@ -111,7 +111,7 @@ def build_markdown(data: dict[str, Any]) -> str:
         "|---|---|",
         f"| 조사 기준일 | {survey_date} |",
         f"| 조사 대상 기관 수 | {n_companies} |",
-        "| 검색 방식 | 공식 게시판 우선 조회, 공식 목표 공고가 없을 때 모두입찰을 보조 조회 |",
+        "| 검색 방식 | 모두입찰(modoobid) 공개목록 + 기존 홈페이지 게시판 집계 유지 |",
         f"| 목표분야 hit 공고 수 | **{len(hits)}** |",
         f"| 목표분야 미해당(공고 없음 표기) | {n_closed_public} |",
         "| 목표분야 | 시장·신용리스크, ALM, K-ICS, IFRS, 파생·공정가치 등 |",
@@ -176,25 +176,15 @@ def build_markdown(data: dict[str, Any]) -> str:
             "",
             "## 9.4 조사 기관 전체 목록",
             "",
-            "| 번호 | 기관 | 공식 조달 접근 | 공식 링크 | 조회/보조 링크 |",
-            "|---:|---|---|---|---|",
+            "| 번호 | 기관 | 조사 링크 |",
+            "|---:|---|---|",
         ]
     )
 
     for i, r in enumerate(_unique_institutions(rows), start=1):
-        official_link = (r.get("official_link") or "").strip()
-        result_link = (r.get("link") or "").strip()
-        official_cell = f"[공식 사이트]({official_link})" if official_link else "—"
-        result_cell = (
-            f"[조회 결과]({result_link})"
-            if result_link and result_link != official_link
-            else "—"
-        )
-        lines.append(
-            f"| {i} | {r.get('company', '')} | "
-            f"{r.get('procurement_status_label') or '—'} | "
-            f"{official_cell} | {result_cell} |"
-        )
+        link = (r.get("link") or "").strip()
+        link_cell = f"[{link}]({link})" if link else "—"
+        lines.append(f"| {i} | {r.get('company', '')} | {link_cell} |")
 
     lines.extend(
         [
