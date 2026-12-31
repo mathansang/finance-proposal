@@ -61,16 +61,19 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://www.ibk.co.kr/cyber/noticeListCyber.ibk?pageId=IR03010400",
         "org_key": "중소기업은행",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국산업은행": {
         "url": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0210&reportFormRootNo=B1030",
         "org_key": "한국산업은행",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국수출입은행": {
         "url": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0223&reportFormRootNo=B1030",
         "org_key": "한국수출입은행",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     # 증권
     "미래에셋증권": {
@@ -148,6 +151,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "org_key": "수협은행",
         "fetcher": "suhyup",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "신한카드": {
         "url": "https://www.shinhancard.com",
@@ -161,6 +165,7 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://www.kdbcap.co.kr",
         "org_key": "KDB캐피탈",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "우리금융지주": {
         "url": "https://www.woorifg.com",
@@ -170,11 +175,13 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://www.kinfa.or.kr",
         "org_key": "서민금융진흥원",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "우정사업조달센터": {
         "url": "https://www.g2b.go.kr",
         "org_key": "우정사업조달센터",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     # 손해
     "삼성화재": {
@@ -206,71 +213,84 @@ OFFICIAL_BOARDS: dict[str, dict[str, Any]] = {
         "url": "https://www.fss.or.kr/fss/bbs/B0000191/list.do?menuNo=200222",
         "fetcher": "fss",
         "org_key": "금융감독원",
+        "g2b_direct": True,
     },
     "금융위원회": {
         "url": "https://www.fsc.go.kr/no010104",
         "org_key": "금융위원회",
         "fetcher": "fsc",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국은행": {
         "url": "https://www.bok.or.kr/portal/bbs/B0000235/list.do?menuNo=200786",
         "org_key": "한국은행",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국거래소": {
         "url": "https://info.krx.co.kr/board/KRX06040000T3/bbs",
         "org_key": "(주)한국거래소",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "금융결제원": {
         "url": "https://www.kftc.or.kr/notice/bidAll",
         "org_key": "금융결제원",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국예탁결제원": {
         "url": "https://www.ksd.or.kr/ko/about-ksd/ksd-news/bid-notice",
         "org_key": "한국예탁결제원",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "예금보험공사": {
         "url": "https://www.kdic.or.kr/di/pbcr/selectPbcrNtcList.do",
         "org_key": "예금보험공사",
         "fetcher": "kdic",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국자산관리공사": {
         "url": "https://www.kamco.or.kr/portal/bbs/list.do?mId=0701020000&ptIdx=480",
         "org_key": "한국자산관리공사",
         "fetcher": "kamco",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국주택금융공사": {
         "url": "https://www.hf.go.kr/ko/sub05/sub05_06.do",
         "org_key": "한국주택금융공사",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "신용보증기금": {
         "url": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0091&reportFormRootNo=B1030",
         "org_key": "신용보증기금",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "기술보증기금": {
         "url": "https://www.alio.go.kr/item/itemOrganList.do?apbaId=C0038&reportFormRootNo=B1030",
         "org_key": "기술보증기금",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국해양진흥공사": {
         "url": "https://www.kobc.or.kr/ebz/kor/bbs/list.do?mId=0603000000&ptIdx=264",
         "org_key": "한국해양진흥공사",
         "fetcher": "kobc",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "한국교직원공제회": {
         "url": "https://www.ktcu.or.kr/IN/IPW-INE-100201",
         "org_key": "한국교직원공제회",
         "fetcher": "ktcu",
         "prefer_g2b": True,
+        "g2b_direct": True,
     },
     "은행연합회": {
         "url": "https://www.kfb.or.kr/news/info_notice.php",
@@ -531,6 +551,112 @@ def fetch_modoobid(org_name: str) -> list[dict[str, Any]]:
         })
 
     _time.sleep(0.35)
+    return items
+
+
+def fetch_g2b_notices(org_name: str, start: date, end: date) -> list[dict[str, Any]]:
+    """나라장터 공개 입찰공고 화면의 검색 요청을 직접 호출한다 (API 키 불필요)."""
+    endpoint = "https://www.g2b.go.kr/pn/pnp/pnpe/BidPbac/selectBidPbacScrollTypeList.do"
+    session = requests.Session()
+    try:
+        session.get("https://www.g2b.go.kr/", headers=HEADERS, timeout=25).raise_for_status()
+    except requests.RequestException as exc:
+        return [{"error": f"나라장터 접속 실패: {exc}", "title": "", "posted": None}]
+
+    headers = {
+        **HEADERS,
+        "Accept": "application/json",
+        "Content-Type": "application/json;charset=UTF-8",
+        "Origin": "https://www.g2b.go.kr",
+        "Referer": "https://www.g2b.go.kr/",
+        "menu-info": '{"menuNo":"01175","menuCangVal":"PNPE001_01",'
+        '"bsneClsfCd":"%EC%97%85130026","scrnNo":"00941"}',
+    }
+    items: list[dict[str, Any]] = []
+    seen: set[tuple[str, str]] = set()
+    chunk_start = start
+    while chunk_start <= end:
+        chunk_end = min(chunk_start + timedelta(days=6), end)
+        start_index = 1
+        seen_pages: set[tuple[tuple[str, str], ...]] = set()
+        while start_index <= 2001:
+            query = {
+                "untyBidPbancNo": "", "bidPbancNo": "", "bidPbancOrd": "",
+                "prcmBsneUntyNoOrd": "",
+                "prcmBsneSeCd": "0000 조070001 조070002 조070003 조070004 조070005 민079999",
+                "bidPbancNm": "", "pbancPstgDt": "", "ldocNoVal": "",
+                "bidPrspPrce": "", "ctrtDmndRcptNo": "", "dmstcOvrsSeCd": "",
+                "pbancKndCd": "공440002", "ctrtTyCd": "", "bidCtrtMthdCd": "",
+                "scsbdMthdCd": "", "fromBidDt": chunk_start.strftime("%Y%m%d"),
+                "toBidDt": chunk_end.strftime("%Y%m%d"), "minBidPrspPrce": "",
+                "maxBidPrspPrce": "", "bsneAllYn": "Y", "frcpYn": "Y",
+                "rsrvYn": "Y", "laseYn": "Y", "untyGrpGb": "", "dmstNm": org_name,
+                "pbancPicNm": "", "odnLmtLgdngCd": "", "odnLmtLgdngNm": "",
+                "intpCd": "", "intpNm": "", "dtlsPrnmNo": "", "dtlsPrnmNm": "",
+                "slprRcptDdlnYn": "", "lcrtTyCd": "", "isMas": "", "isElpdt": "",
+                "oderInstUntyGrpNo": "", "esdacYn": "", "infoSysCd": "정010029",
+                "contxtSeCd": "콘010006", "bidDateType": "R", "brcoOrgnCd": "",
+                "deptOrgnCd": "", "isShop": "", "srchTy": "0", "cangParmVal": "",
+                "currentPage": "", "recordCountPerPage": "100",
+                "startIndex": start_index, "endIndex": start_index + 99,
+            }
+            try:
+                response = session.post(
+                    endpoint,
+                    json={"dlBidPbancLstM": query},
+                    headers=headers,
+                    timeout=15,
+                )
+                response.raise_for_status()
+                payload = response.json()
+                if payload.get("ErrorCode") not in (None, 0, "0"):
+                    raise ValueError(payload.get("ErrorMsg") or "나라장터 검색 오류")
+            except (requests.RequestException, ValueError, json.JSONDecodeError) as exc:
+                return [{"error": f"나라장터 검색 실패: {exc}", "title": "", "posted": None}]
+            rows = payload.get("result") or []
+            page_signature = tuple(
+                (str(raw.get("bidPbancNo") or ""), str(raw.get("bidPbancNm") or ""))
+                for raw in rows
+            )
+            if page_signature in seen_pages:
+                break
+            seen_pages.add(page_signature)
+            for raw in rows:
+                bid_no = str(raw.get("bidPbancNo") or raw.get("untyBidPbancNo") or "").strip()
+                bid_ord = str(raw.get("bidPbancOrd") or "000").strip().zfill(3)
+                title = str(raw.get("bidPbancNm") or "").strip()
+                if not title:
+                    continue
+                agency = " ".join(str(raw.get(k) or "").strip() for k in (
+                    "dmstNm", "dminstNm", "dminsttNm", "ntceInsttNm", "ntceInstNm",
+                    "oderInstNm", "orderInsttNm", "insttNm",
+                ))
+                norm_org = re.sub(r"[\s()·㈜주식회사]+", "", org_name).lower()
+                norm_agency = re.sub(r"[\s()·㈜주식회사]+", "", agency).lower()
+                if norm_org and (
+                    not norm_agency
+                    or (norm_org not in norm_agency and norm_agency not in norm_org)
+                ):
+                    continue
+                posted_raw = str(raw.get("pbancPstgDt") or raw.get("bidNtceDt") or "")
+                identity = (bid_no, bid_ord) if bid_no else (title, posted_raw)
+                if identity in seen:
+                    continue
+                seen.add(identity)
+                posted = posted_raw[:10].replace(".", "-") if posted_raw else None
+                items.append({
+                    "title": title,
+                    "posted": posted,
+                    "deadline": str(raw.get("bidClseDt") or raw.get("bidEndDt") or "").replace(".", "-") or None,
+                    "bid_no": bid_no,
+                    "bid_ord": bid_ord,
+                    "link": g2b_notice_url(bid_no, bid_ord) if bid_no else endpoint,
+                    "source": "g2b",
+                })
+            if len(rows) < 100:
+                break
+            start_index += 100
+        chunk_start = chunk_end + timedelta(days=1)
     return items
 
 
@@ -1381,31 +1507,39 @@ def refresh_survey() -> dict[str, Any]:
         # 1) 공식·계열·정부 게시판 우선
         fetcher = official_cfg.get("fetcher")
         prefer_g2b = bool(official_cfg.get("prefer_g2b"))
+        g2b_error: str | None = None
+        if official_cfg.get("g2b_direct") and org_keys:
+            g2b_rows = fetch_g2b_notices(str(org_keys[0]), start, end)
+            g2b_error_rows = [n for n in g2b_rows if n.get("error")]
+            g2b_error = "; ".join(str(n["error"]) for n in g2b_error_rows) or None
+            official_notices.extend(filter_period([n for n in g2b_rows if not n.get("error")], start, end))
+            if not g2b_error:
+                channels.append("나라장터(직접)")
         if fetcher == "shinhan" or "신한금융" in company or "shinhangroup.com/kr/pr/notice" in base_link:
-            official_notices = filter_period(fetch_shinhan_notices(), start, end)
+            official_notices.extend(filter_period(fetch_shinhan_notices(), start, end))
             official_url = official_url or "https://www.shinhangroup.com/kr/pr/notice"
             channels.append("공식(신한)")
         elif fetcher == "kb" or "omoney.kbstar.com" in base_link:
-            official_notices = filter_period(fetch_kb_notices(), start, end)
+            official_notices.extend(filter_period(fetch_kb_notices(), start, end))
             official_url = official_url or "https://omoney.kbstar.com/quics?page=C018592"
             channels.append("공식(KB)")
         elif fetcher == "fss":
-            official_notices = filter_period(fetch_fss_notices(), start, end)
+            official_notices.extend(filter_period(fetch_fss_notices(), start, end))
             channels.append("공식(금감원)")
         elif fetcher == "kobc":
-            official_notices = filter_period(fetch_kobc_notices(), start, end)
+            official_notices.extend(filter_period(fetch_kobc_notices(), start, end))
             channels.append("공식(해양진흥)")
         elif fetcher == "kfb":
-            official_notices = filter_period(fetch_kfb_notices(), start, end)
+            official_notices.extend(filter_period(fetch_kfb_notices(), start, end))
             channels.append("공식(은행연합회)")
         elif fetcher == "nextsec":
-            official_notices = filter_period(fetch_nextsec_notices(), start, end)
+            official_notices.extend(filter_period(fetch_nextsec_notices(), start, end))
             channels.append("공식(넥스트증권)")
         elif fetcher == "lssec":
-            official_notices = filter_period(fetch_lssec_notices(), start, end)
+            official_notices.extend(filter_period(fetch_lssec_notices(), start, end))
             channels.append("공식(LS증권)")
         elif fetcher in FETCHER_MAP:
-            official_notices = filter_period(FETCHER_MAP[str(fetcher)](), start, end)
+            official_notices.extend(filter_period(FETCHER_MAP[str(fetcher)](), start, end))
             channels.append(f"공식({fetcher})")
         elif base.get("source") == "board" and not is_aggregator_url(base_link):
             channels.append("공식게시판")
@@ -1444,7 +1578,7 @@ def refresh_survey() -> dict[str, Any]:
         if official_notices or secondary_notices:
             notices = merge_notices_prefer_official(official_notices, secondary_notices)
             built, raw_notices = build_rows_for_company(base, notices, start, end)
-            list_link = official_url or (
+            list_link = ("https://www.g2b.go.kr" if "나라장터(직접)" in channels else None) or official_url or (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}" if org_keys else base_link
             )
             channel_note = " · ".join(channels) if channels else "수집"
@@ -1487,9 +1621,11 @@ def refresh_survey() -> dict[str, Any]:
 
         if use_secondary and secondary_errors:
             row = deepcopy(base)
-            row["title"] = "공고 조회 실패 (모두입찰)"
+            row["title"] = "공고 조회 실패 (나라장터·모두입찰)" if g2b_error else "공고 조회 실패 (모두입찰)"
             row["hit"] = False
             row["note"] = "공개목록 조회 실패: " + "; ".join(dict.fromkeys(secondary_errors))
+            if g2b_error:
+                row["note"] += f"; 나라장터 직접 조회 실패: {g2b_error}"
             row["list_link"] = (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
                 if org_keys
@@ -1506,6 +1642,8 @@ def refresh_survey() -> dict[str, Any]:
             row["note"] = (
                 f"조회기간 내 공개목록 0건 ({start}~{end}) · 수집우선: 모두입찰(보조)"
             )
+            if g2b_error:
+                row["note"] += f" · 나라장터 직접 조회 실패: {g2b_error}"
             row["list_link"] = (
                 f"https://www.modoobid.co.kr/bid/org/{quote(org_keys[0])}"
                 if org_keys
